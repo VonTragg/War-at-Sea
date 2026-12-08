@@ -573,7 +573,7 @@ navy = {
 navy = {
 	name = "Ottoman Black Sea Navy"
 	location = "Sinope"
-	leader = "Bekir"
+	leader = "Bekir Bey"
 
 	squadron = {
 		name = "Selimier Sq."

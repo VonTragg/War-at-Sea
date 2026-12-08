@@ -39,7 +39,7 @@ army = {
 	}
 
 	flank_leader = {
-		leader="Conde de Cartaojal"
+		leader="Tomás de Morla Conde de Cartaojal"
 		flank = center
 	}
 
@@ -116,7 +116,7 @@ army = {
 	leader = "Jose Palafox y Melci"
 
 	flank_leader = {
-		leader = "Marques de Camposagrado"
+		leader = "F. de Quiros de Camposagrado"
 		flank = left
 	}
 	
@@ -605,7 +605,7 @@ army = {
 navy = {
 	name = "Escuadra de Cádiz"
 	location = "Cádiz"
-	leader = "Don Federico Gravina"
+	leader = "Federico Carlos Gravina y Nápoli"
 
 	squadron = {
 		name = "S. Trinidad Sq."

@@ -22,7 +22,7 @@
 army = {
 	name = "Sicilian Army"
 	location = "Napoli"
-	leader = "Conde de Damas"
+	leader = "Conde Roger de Damas"
 
 	reserves = {
 		name = "AKN Train 1"
