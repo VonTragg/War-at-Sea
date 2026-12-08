@@ -85,7 +85,7 @@ army = {
 	}
 	
 	center = {
-		name = "Aspre Reintende Bte"
+		name = "Aspre Reitende Bte"
 		type = AUS_Horse_Artillery_Brigade_1805
 		experience = 0
 	}
@@ -233,7 +233,7 @@ army = {
 	}
 	
 	reserves = {
-		name = "Bayern Nachstub"
+		name = "Bayern Nachschub"
 		type = AUS_Supply_Brigade_1805
 		experience = 0
 	}
@@ -876,7 +876,7 @@ army = {
 	location = "Bistritz"
 
 	reserves = {
-		name = "17. Zweite Wallachishe"
+		name = "17. Zweite Wallachische"
 		type = AUS_Grenzer_Brigade_1805
 		experience = 10
 	}

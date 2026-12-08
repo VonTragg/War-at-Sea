@@ -7,7 +7,7 @@
 # Army 
 
 army = {
-	name = "Walkeren Camp"
+	name = "Walcheren Camp"
 	location = "Antwerpen"
 	leader = "Julius van Zuylen van Nijevelt"
 
@@ -68,13 +68,13 @@ navy = {
 	}
 
 	squadron = {
-		name = "Korteneaer Sq."
+		name = "Kortenaer Sq."
 		type = NED_Third_Rank_SOL_1805
 		experience = 10
 	}
 
 	squadron = {
-		name = "Korteneaer Sq."
+		name = "Kortenaer Sq."
 		type = NED_Fourth_Rank_SOL_1805
 		experience = 10
 	}
@@ -167,7 +167,7 @@ garrison_unit = {
 	location = "Breda"
 
 	reserves = {
-		name = "Brigade Duisberg"
+		name = "Brigade Duisburg"
 		type = NED_Fortress_Line_Brigade_1805
 		experience = 0
 	}

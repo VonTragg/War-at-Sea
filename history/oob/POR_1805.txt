@@ -30,7 +30,7 @@ army = {
 	}
 
 	flank_leader = {
-		leader = "Manuel Baccelar"
+		leader = "Manuel Pinto de Morais Bacelar"
 		flank = center
 	}
 

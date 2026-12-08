@@ -1500,19 +1500,19 @@ army = {
 	}
 
 	right = {
-		name = "2nd Hussar Regimet"
+		name = "2nd Hussar Regiment"
 		type = FRA_Hussars_Brigade_1805
 		experience = 0
 	}
 
 	right = {
-		name = "4th Hussar Regimet"
+		name = "4th Hussar Regiment"
 		type = FRA_Hussars_Brigade_1805
 		experience = 0
 	}
 
 	right = {
-		name = "5th Hussar Regimet"
+		name = "5th Hussar Regiment"
 		type = FRA_Hussars_Brigade_1805
 		experience = 0
 	}
@@ -1598,7 +1598,7 @@ navy = {
 	}
 
 	squadron = {
-		name = "Gronoble Sq."
+		name = "Grenoble Sq."
 		type = FRA_Fourth_Rank_SOL_1805
 		experience = 10
 	}
@@ -1616,7 +1616,7 @@ navy = {
 		experience = 30
 	}
 	squadron = {
-		name = "Phillipa Sq."
+		name = "Philippa Sq."
 		type = FRA_Frigate_1805
 		experience = 20
 	}
@@ -1656,7 +1656,7 @@ navy = {
 		experience = 10
 	}
 	squadron = {
-		name = "Phelomena Sq."
+		name = "Philomena Sq."
 		type = FRA_Frigate_1805
 		experience = 10
 	}

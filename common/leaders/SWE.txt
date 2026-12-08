@@ -315,7 +315,7 @@ leader={
 }
 leader={
 	id=57029
-	name="ohan Henrik Nauckhoff"
+	name="Johan Henrik Nauckhoff"
 	type=sea
 	#5
 	maneuver=4

@@ -34,9 +34,9 @@ naval_dominance = 1422 #Tallin
 naval_dominance = 1432 #Kronstadt
 
 ship_names = { 
-	"Prins Adolf Frederik" "Gotha Lejon" "Gustav III" "Wladislaff" "Konig Gustav IV" "Hertig Ferdinand" "Frederik Adolf" "Dristighet" "Riksenstander" "Rättuisan" "Ära" "Försigtighet" "Tapperheit" "Manlighet" "Konprins Gustav Adolf" "Gustav IV Adolf" "Fädernesland" "Frederika Amelia"
-	"Grip" "Uppland" "Bellona" "Diana" "Minerva" "Venus" "Camilla" "Froya" "Thetis" "Zemine" "Euridice" "Galathea" "Af Chapman" "Swart Orn" "Jarammas"  
-	"Prins Fredrik Adolph" "Konung Adolph Fredrik" "Konung Gustaf III" "Wasa" "Ömheten" "Stockholm" "Bremen" "Sophia" "Jägare" "Snaresvend"
+	"Prins Adolf Frederik" "Gotha Lejon" "Gustav III" "Wladislaff" "Konig Gustav IV" "Hertig Ferdinand" "Frederik Adolf" "Dristighet" "Riksens Ständer" "Rättvisan" "Ära" "Försigtighet" "Tapperheit" "Manlighet" "Kronprins Gustav Adolf" "Gustav IV Adolf" "Fädernesland" "Frederika Amelia"
+	"Grip" "Uppland" "Bellona" "Diana" "Minerva" "Venus" "Camilla" "Froya" "Thetis" "Zemine" "Euridice" "Galathea" "Af Chapman" "Swart Orn" "Jarramas"  
+	"Prins Fredrik Adolph" "Konung Adolph Fredrik" "Konung Gustaf III" "Wasa" "Ömheten" "Stockholm" "Bremen" "Sophia" "Jägare" "Snarensvend"
 	"Trolle" "Ulla Fersen" "Hook" "Illerim" "Mercurius" "Phoenix" "Södermanland" "Falk" "Pommern" "Dygd"
 }
 

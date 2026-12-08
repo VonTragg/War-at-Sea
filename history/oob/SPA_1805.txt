@@ -368,7 +368,7 @@ army = {
 	leader = "Francisco Ballesteros"
 
 	reserves = {
-		name = "Fixo de Zeuta"
+		name = "Fixo de Ceuta"
 		type = SPA_Infantry_Brigade_1805
 		experience = 0
 	}
@@ -1096,7 +1096,7 @@ garrison_unit = {
 	location = "Palma"
 
 	reserves = {
-		name = "Mallorcal Gar."
+		name = "Mallorca Gar."
 		type = SPA_Fortress_Militia_Brigade_1805
 		experience = 0
 	}

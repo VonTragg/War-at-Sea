@@ -28,7 +28,7 @@ army = {
 	}
 
 	center = {
-		name = "Reuterfkiold's Brigad"
+		name = "Reuterskiöld's Brigad"
 		type = SWE_Infantry_Brigade_1805
 	}
 
@@ -142,7 +142,7 @@ army = {
 	}
 
 	center = {
-		name = "Aldercreutz Brigad"
+		name = "Adlercreutz Brigad"
 		type = SWE_Dragoon_Brigade_1805
 	}
 
@@ -174,7 +174,7 @@ army = {
 }
 
 army = {
-	name = "Pommeranian Corps"
+	name = "Pomeranian Corps"
 	location = "Stralsund"
 	leader = "Kurt von Stedingk"
 

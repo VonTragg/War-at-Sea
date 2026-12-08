@@ -1,6 +1,6 @@
 leader={
 	id=30001
-	name="Whilhelm von Dörnberg"
+	name="Wilhelm von Dörnberg"
 	type=land
 	#45
 	maneuver=5

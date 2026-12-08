@@ -75,7 +75,7 @@ army = {
 # Navy
 
 navy = {
-	name = "Morrocan Fleet"
+	name = "Moroccan Fleet"
 	location = "Tanger"
 	leader = "Caïd Ed-doukhan"
 
@@ -117,7 +117,7 @@ navy = {
 	}
 }
 navy = {
-	name = "Marrocan Transport"
+	name = "Moroccan Transport"
 	location = "Tanger"
 	squadron = {
 		name = "El-Transporte Sq."

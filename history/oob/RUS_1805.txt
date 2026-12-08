@@ -873,7 +873,7 @@ army = {
 	}
 
 	left = {
-		name = "Gangeblov rigade"
+		name = "Gangeblov Brigade"
 		type = RUS_Jaeger_Brigade_1805
 		experience = 0
 	}
@@ -1530,7 +1530,7 @@ garrison_unit = {
 	location = "Novgorod"
 
 	reserves = {
-		name = "Novogorod Garnizon Battalion"
+		name = "Novgorod Garnizon Battalion"
 		type = RUS_Fortress_Line_Brigade_1805
 		experience = 0
 	}

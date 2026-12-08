@@ -7,7 +7,7 @@
 # Army 
 
 army = {
-	name = "Tuniz Army"
+	name = "Tunis Army"
 	location = "Bizerte"
 	leader = "Slimane-Kahia"
 
@@ -67,7 +67,7 @@ army = {
 }
 
 army = {
-	name = "Tunizian Garnison"
+	name = "Tunisian Garnison"
 	location = "Tunis"
 	leader = "Youssof Sahab-el-Taba"
 
@@ -91,7 +91,7 @@ army = {
 }
 
 army = {
-	name = "Tuniz Reinforcements"
+	name = "Tunis Reinforcements"
 	location = "Tunis"
 	leader = "Moustafa-Englitz-bey"
 

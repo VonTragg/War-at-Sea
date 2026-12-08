@@ -171,7 +171,7 @@ army = {
 }
 
 army = {
-	name = "Bolgaria"
+	name = "Bulgaria"
 	location = "Sofya"
 
 	reserves = {
@@ -380,7 +380,7 @@ army = {
 }
 
 army = {
-	name = "Trapzon"
+	name = "Trabzon"
 	location = "Trapzon"
 
 	reserves = {

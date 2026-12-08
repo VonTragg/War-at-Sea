@@ -38,7 +38,7 @@ leader={
 }
 leader={
 	id=26007
-	name="Lord William Bentick"
+	name="Lord William Bentinck"
 	type=land
 	#16
 	maneuver=3

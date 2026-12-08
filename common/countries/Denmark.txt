@@ -41,12 +41,12 @@ naval_dominance = 1426 #Rugodiv
 naval_dominance = 129 #Gibraltar
 
 ship_names = { 
-	"Christian VII" "Waldemaar" "Neptunos" "Nordsjerna" "Wenden" "Norske Love" "Elephanten" "Frederika" 
-	"Justitia" "Prindsesse Sophia Frederica" "Aveprinds Frederick" "Konprinds Frederick" "Oresund" 
-	"Sjaelland" "Fyen" "Odin" "Trekoner" "Konprindsesse Maria" "Danemark" "Prindsesse Caroline"
+	"Christian VII" "Waldemaar" "Neptunos" "Nordstjernen" "Wenden" "Norske Love" "Elephanten" "Frederika" 
+	"Justitia" "Prindsesse Sophia Frederica" "Arveprinds Frederick" "Kronprinds Frederick" "Oresund" 
+	"Sjaelland" "Fyen" "Odin" "Trekroner" "Kronprindsesse Maria" "Danemark" "Prindsesse Caroline"
 	"Skjold" "Norge" "Prinds Christian Frederick" "Prindsesse Sophia Magdalena" 
-	"Prindsesse Wilhemina Carolina" "Island" "Prindsesse Louisa Augusta" "Conqueror" 
-	"Danebrogge" "Holstein" "Wagrien" "Infodstretten" "Ditmarschen" "Mars" "Seijeren" "Ebentzer" "Walkyrie" 
+	"Prindsesse Wilhelmina Carolina" "Island" "Prindsesse Louisa Augusta" "Conqueror" 
+	"Dannebroge" "Holstein" "Wagrien" "Indfødsretten" "Ditmarschen" "Mars" "Sejeren" "Ebenezer" "Walkyrie" 
 	"Jylland" "Proevesteen" "Najad" "Marie" "Perlen" "Housewife" "Liberte" "Disco" "Freya" "Iris" "Rota" 
 	"Sirene" "Thetis" "Najaden" "Bornholm" "Frederickscoam" "Frederickwaern" "Moen" "Nymphen" "Virel" 
 	"Havfru" "Venus" "Doque" "Falster" "Christina" "Falself" "Furie" "Tranquebar" "Frederickstein" 

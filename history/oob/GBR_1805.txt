@@ -183,7 +183,7 @@ army = {
 army = {
 	name = "Harwich Force"
 	location = "Yarmouth"
-	leader = "Lord William Bentick"
+	leader = "Lord William Bentinck"
 
 	left = {
 		name = "Anstruther's Brigade"
@@ -407,7 +407,7 @@ army = {
 	leader = "Sir William Erskine"
 
 	left = {
-		name = "Bentick's Brigade"
+		name = "Bentinck's Brigade"
 		type = GBR_Infantry_Brigade_1805
 		experience = 10
 	}
@@ -646,7 +646,7 @@ army = {
 }
 
 army = {
-	name = "Hull Divison"
+	name = "Hull Division"
 	location = "Hull"
 
 	left = {
@@ -699,7 +699,7 @@ army = {
 }
 
 army = {
-	name = "Norwich Divison"
+	name = "Norwich Division"
 	location = "Norwich"
 
 	reserves = {
@@ -739,7 +739,7 @@ army = {
 }
 
 army = {
-	name = "Plymouth Divison"
+	name = "Plymouth Division"
 	location = "Plymouth"
 
 	left = {
@@ -803,7 +803,7 @@ army = {
 }
 
 army = {
-	name = "London Divison"
+	name = "London Division"
 	location = "London"
 
 	left = {

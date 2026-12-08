@@ -58,7 +58,7 @@ leader={
 }
 leader={
 	id=61006
-	name="Mustifa Bey"
+	name="Mustafa Bey"
 	type=sea
 	#30
 	maneuver=2
