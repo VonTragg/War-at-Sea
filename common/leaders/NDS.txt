@@ -2,7 +2,7 @@
 # War at Sea - Leaders: Kingdom of Two Sicilies (NDS)
 #
 # Replaces the base game's common/leaders/NDS.txt.
-# 5 land leader(s) (generals) and 1 sea leader(s) (admirals). IDs 40001-40010.
+# 7 land leader(s) (generals) and 1 sea leader(s) (admirals). IDs 40001-40011.
 #
 #   id         - unique leader ID; must not repeat in any leaders file.
 #   name       - shown in game. history/oob files assign leaders by this
@@ -92,7 +92,7 @@ leader={
 leader={
 	id=40010
 	name="Michele Pezza"
-	type=army
+	type=land
 	#45
 	maneuver=5
 	offensive=2
@@ -103,9 +103,9 @@ leader={
 	enable=yes
 }
 leader={
-	id=40010
+	id=40011
 	name="Louis von Hesse-Philippsthal"
-	type=army
+	type=land
 	#45
 	maneuver=3
 	offensive=3
