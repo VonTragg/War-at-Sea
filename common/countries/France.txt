@@ -1,4 +1,16 @@
-#Country Name: Please see filename.
+##############################################################################
+# War at Sea - Country setup: France (FRA)
+#
+# Replaces the base game's common/countries/France.txt.
+#
+#   color             - map colour (R G B).
+#   graphical_culture - art set used for this nation's units.
+#   land_dominance    - province IDs counted towards this nation's land
+#                       dominance goal (province name in the comment).
+#   naval_dominance   - province IDs counted towards its naval dominance goal.
+#   ship_names / army_names / fleet_names - names given to new units.
+##############################################################################
+
 
 color = { 50  39  210 }
 
@@ -53,6 +65,7 @@ naval_dominance = 1339 # Alexandria
 naval_dominance = 2029 #Oran
 
 
+# Names given to newly built ships, used in order.
 ship_names = { 
 	"Bourgogne" "Montagne" "Océan" "Héros" "Vengeur" "Impérial" "Orient" "Austerlitz" "Wagram" "Montebello" "Bretagne" "Invincible" "Terrible" "Majestueux" "Paris" "Angouleme" "Iéna" "Peuple" "Caton" "St Esprit"
 	"Scipion" "Languedoc" "Victoire" "Auguste" "Triomphant" "Juste" "Tonnant" "Indomptable" "Sans Pareil" "Formidable" "Guillaume Tell" "Franklin" "Foudroyant" "Indivisible" "Alexandre" "Neptune" "Bucentaure" "Robuste" "Illustre" "Danzig"
@@ -78,10 +91,12 @@ ship_names = {
 	"Fougueux" "Mont-Blanc" "Duguay-Trouin" "Swiftsure" "Achilles" "Berwick" "Hortense" "Dijon" "Nevers" "Toulon" "Invincible" "Cornette" "Républicain" "Félicité" "Jean-Bart" "Ulysses" "Wattigny" "Indienne" "Ardent" "Violent" "Preste" "Blois" "Honorable" "Flamande" "Médée" "Cygne" "Nisus" "Vénus" "Sémillante" "Canonnière"
 }
 
+# Names given to newly raised armies.
 army_names = { 
 	"Grande Armée" "Armée d'Italie" "Armée d'Allemagne" "Armée du Nord" "Armée du Sud" "Armée d'Espagne" "Armée de Dalmatie" "Aile Droite" "Aile Gauche" "Garde Imperiale"
 }
 
+# Names given to newly formed fleets.
 fleet_names = { 
 	"Flotte de l'Atlantique" "Flotte de Méditerranée" "Escadre du Levant" "Escadre du Ponant" "Escade des Antilles" "Flotille de Boulogne" "Escadre de Rochefort" "Escadre de Brest" "Escadre de Toulon"
 }

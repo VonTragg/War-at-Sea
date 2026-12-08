@@ -1,4 +1,19 @@
+##############################################################################
+# War at Sea - Unit templates: generic garrison template (shared)
+#
+# Replaces the base game's common/brigades/Garrison.txt.
+# Contains 1 land brigade(s) and 0 naval squadron(s).
+#
+# Each template has:
+#   name    - template ID. history/oob files use it as 'type = ...', and
+#             localisation/WaS.csv uses it as the display-name key.
+#   type    - base unit defined in common/units (e.g. infantry_brigade, frigate).
+#   count   - size of the unit when built.
+#   picture - unit picture in gfx/.
+##############################################################################
+
 --- = {
+	# --- Land brigades ---
 	brigade = {
 		name = Garrison
 		count = 3000

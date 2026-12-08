@@ -1,25 +1,33 @@
+##############################################################################
+# War at Sea - Naval unit: Xebec (xebec)
+#
+# New file added by War at Sea (no base-game equivalent).
+# Brigade templates in common/brigades use this as 'type = xebec'.
+# All values are War at Sea's own.
+##############################################################################
+
 xebec = {
-	type = galley
+	type = galley                  # unit class
 
-	build_cost = 30
-	build_cost_manpower = 150
-	build_time = 150
-	speed = 8.5
+	build_cost = 30                # money to build
+	build_cost_manpower = 150      # manpower to build
+	build_time = 150               # days to build
+	speed = 8.5                    # movement speed
 	
-	attack_bombard = 35
-	attack_combat = 35
+	attack_bombard = 35            # attack, bombard (long-range fire) phase
+	attack_combat = 35             # attack, combat (close action) phase
 	
-	defense_bombard = 35
-	defense_combat = 35
+	defense_bombard = 35           # defence, bombard phase
+	defense_combat = 35            # defence, combat phase
 	
-	initiative_bombard = 3
-	initiative_combat = 1
+	initiative_bombard = 3         # initiative, bombard phase
+	initiative_combat = 1          # initiative, combat phase
 	
-	rate_of_fire_bombard = 1
-	rate_of_fire_combat = 1
+	rate_of_fire_bombard = 1       # rate of fire, bombard phase
+	rate_of_fire_combat = 1        # rate of fire, combat phase
 
-	morale = 17
+	morale = 17                    # morale
 	frontage = 0.5					#used for positioning cap in navies.
 
-	evasion = 10
+	evasion = 10                   # evasion
 }

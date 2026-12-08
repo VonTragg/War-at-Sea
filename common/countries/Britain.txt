@@ -1,4 +1,16 @@
-#Country Name: Please see filename.
+##############################################################################
+# War at Sea - Country setup: Britain (GBR)
+#
+# Replaces the base game's common/countries/Britain.txt.
+#
+#   color             - map colour (R G B).
+#   graphical_culture - art set used for this nation's units.
+#   land_dominance    - province IDs counted towards this nation's land
+#                       dominance goal (province name in the comment).
+#   naval_dominance   - province IDs counted towards its naval dominance goal.
+#   ship_names / army_names / fleet_names - names given to new units.
+##############################################################################
+
 
 color = { 225  23  32 }
 
@@ -44,6 +56,7 @@ naval_dominance = 1083 #Corfu
 naval_dominance = 2094 #Magusa
 land_dominance = 1339 #Alexandria
 
+# Names given to newly built ships, used in order.
 ship_names = { 
 	"Hibernia" "Ocean" "Caledonia" "Howe" "Victory" "Royal Sovereign" "Royal George" "Queen Charlotte" "Impregnable" "Boyne" "Union" "Britannia" "Princess Royal" "London" "Barfleur" "Queen" "Prince George" "Duke" "Formidable" "Atlas"
 	"St George" "Glory" "Prince" "Windsor Castle" "Prince of Wales" "Neptune" "Temeraire" "Dreadnought" "Namur" "Sandwich" "Blenheim" "Caesar" "Foudroyant" "Rochfort" "Cambridge" "Valiant" "Triumph" "Mars" "Centaur" "Kent"
@@ -83,10 +96,12 @@ ship_names = {
 	"Solar" "Danube" "Saint Albans" "Dover" "Pembroke" "Nereid" "Catwalk" "Virginia" "Saint George" "Whale" "Tempest" "Skull" "Boston" "Raisonnable" "Northumberland" "Perseus" "Archimedes" "Eryx" "Cambrian" "Chichester" "Colchester" "Norwich" "Cassiopea" "Brittany" "Flanders" "Exeter" "Westminster" "Hastings" "Caldwell" "Monmouth" "Vigilant" "Altea" "Daphne" "Cliff" "Conqueror" "Malabar" "Glatton" "Weymouth" "Coromandel" "Sonia" "Trivandrum" "Piémontaise" "Wolseley" "Cheltenham" "Weymouth" "Galway" "Wexford" "Londonderry" "Gosport" "Gorgon" "Impétueuse" "Moon" "Altair" "Resistante" "Doniphan" "Sunderland" "Brighton" "Bornemouth" "Kirkwall" "Surrey" "Téméraire" "Athena" "Dreadnought" "Wolf" "Agamemnon" "Jonas" "Ballinock" "Dorset" "Lindum" "Gordon" "Wentworth"
 }
 
+# Names given to newly raised armies.
 army_names = { 
 	"English Home Army" "Peninsular Army" "Anglo Allied Army" "British Army"
 }
 
+# Names given to newly formed fleets.
 fleet_names = { 
 	"Home Fleet" "Channel Fleet" "Irish Fleet" "Mediterranean Fleet" "American Squadron" "West Indies Squadron" "Indian Squadron" "North Sea Squadron" "Blue Squadron" "White Squadron" "Red Squadron" "Atlantic Fleet" "Thames Fleet" "Medway Fleet"
 }

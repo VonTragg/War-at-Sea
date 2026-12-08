@@ -1,25 +1,33 @@
+##############################################################################
+# War at Sea - Naval unit: Third-rate ship of the line (third_rank_sol)
+#
+# New file added by War at Sea (no base-game equivalent).
+# Brigade templates in common/brigades use this as 'type = third_rank_sol'.
+# All values are War at Sea's own.
+##############################################################################
+
 third_rank_sol = {
-	type = big_ship
+	type = big_ship                # unit class
 
-	build_cost = 80
-	build_cost_manpower = 575
-	build_time = 240
-	speed = 4
+	build_cost = 80                # money to build
+	build_cost_manpower = 575      # manpower to build
+	build_time = 240               # days to build
+	speed = 4                      # movement speed
 		
-	attack_bombard = 80
-	attack_combat = 80
+	attack_bombard = 80            # attack, bombard (long-range fire) phase
+	attack_combat = 80             # attack, combat (close action) phase
 	
-	defense_bombard = 40
-	defense_combat = 40
+	defense_bombard = 40           # defence, bombard phase
+	defense_combat = 40            # defence, combat phase
 	
-	rate_of_fire_bombard = 1
-	rate_of_fire_combat = 1
+	rate_of_fire_bombard = 1       # rate of fire, bombard phase
+	rate_of_fire_combat = 1        # rate of fire, combat phase
 
-	initiative_bombard = 2
-	initiative_combat = 2
+	initiative_bombard = 2         # initiative, bombard phase
+	initiative_combat = 2          # initiative, combat phase
 
-	morale = 35
+	morale = 35                    # morale
 	frontage = 0.80				#used for positioning cap in navies.
 
-	evasion = 5
+	evasion = 5                    # evasion
 }

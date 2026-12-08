@@ -1,25 +1,33 @@
+##############################################################################
+# War at Sea - Naval unit: Galley (galley_ship)
+#
+# Replaces the base game's common/units/galley.txt.
+# Brigade templates in common/brigades use this as 'type = galley_ship'.
+# Comments show the base-game value wherever War at Sea changes it.
+##############################################################################
+
 galley_ship = {
-	type = galley
+	type = galley                  # unit class
 
-	build_cost = 20
-	build_cost_manpower = 350
-	build_time = 90
-	speed = 2
+	build_cost = 20                # money to build
+	build_cost_manpower = 350      # manpower to build (base game: 0)
+	build_time = 90                # days to build
+	speed = 2                      # movement speed (base game: 30)
 	
-	attack_bombard = 15
-	attack_combat = 25
+	attack_bombard = 15            # attack, bombard (long-range fire) phase (base game: 0)
+	attack_combat = 25             # attack, combat (close action) phase (base game: 35)
 	
-	defense_bombard = 20
-	defense_combat = 25
+	defense_bombard = 20           # defence, bombard phase
+	defense_combat = 25            # defence, combat phase
 	
-	rate_of_fire_bombard = 1
-	rate_of_fire_combat = 1
+	rate_of_fire_bombard = 1       # rate of fire, bombard phase
+	rate_of_fire_combat = 1        # rate of fire, combat phase
 
-	initiative_bombard = 0
-	initiative_combat = 1
+	initiative_bombard = 0         # initiative, bombard phase
+	initiative_combat = 1          # initiative, combat phase
 
-	morale = 20
+	morale = 20                    # morale
 	frontage = 0.25					#used for positioning cap in navies.
 
-	evasion = 4
+	evasion = 4                    # evasion (base game: 10)
 }

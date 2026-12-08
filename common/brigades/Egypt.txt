@@ -1,4 +1,19 @@
+##############################################################################
+# War at Sea - Unit templates: Egypt (EGY)
+#
+# Replaces the base game's common/brigades/Egypt.txt.
+# Contains 9 land brigade(s) and 8 naval squadron(s).
+#
+# Each template has:
+#   name    - template ID. history/oob files use it as 'type = ...', and
+#             localisation/WaS.csv uses it as the display-name key.
+#   type    - base unit defined in common/units (e.g. infantry_brigade, frigate).
+#   count   - size of the unit when built.
+#   picture - unit picture in gfx/.
+##############################################################################
+
 EGY = {
+	# --- Land brigades ---
 	brigade={
 		name="EGY_Janissary_Brigade_1805"
 		type=infantry_brigade
@@ -53,6 +68,8 @@ EGY = {
 		count=1000
 		picture="Army_EGY_Supply"
 	}
+
+	# --- Naval squadrons ---
 	squadron={
 		name="EGY_First_Rank_SOL_1805"
 		type=first_rank_sol

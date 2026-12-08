@@ -1,4 +1,16 @@
-#Country Name: Bavaria - BAV
+##############################################################################
+# War at Sea - Country setup: Bavaria (BAV)
+#
+# Replaces the base game's common/countries/Bavaria.txt.
+#
+#   color             - map colour (R G B).
+#   graphical_culture - art set used for this nation's units.
+#   land_dominance    - province IDs counted towards this nation's land
+#                       dominance goal (province name in the comment).
+#   naval_dominance   - province IDs counted towards its naval dominance goal.
+#   ship_names / army_names / fleet_names - names given to new units.
+##############################################################################
+
 
 color = { 83  151  213 }
 
@@ -40,10 +52,13 @@ naval_dominance = 394 #Valetta
 naval_dominance = 1083 #Corfu
 naval_dominance = 2092 #Rodos
 
+# Names given to newly raised armies.
 army_names = { "Bayern Armee" }
 
+# Names given to newly formed fleets.
 fleet_names = { "Bayern Flotte" }
 
+# Names given to newly built ships, used in order.
 ship_names = {
 	"Imperator" "Potosi" "Passat" "Pamir" "Pangani" "Petschili" "Peking" "Priwall" "Pola" "Padua"
 	"Preussen" "Pisagua" "Placilla" "Ponape" "Parma" "Mneme" "Eos" "Baden" "Ägir"

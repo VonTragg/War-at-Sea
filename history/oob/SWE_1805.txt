@@ -1,4 +1,19 @@
-# Sweden 1805
+##############################################################################
+# War at Sea - Starting forces (1805): Sweden (SWE)
+#
+# Replaces the base game's history/oob/SWE_1805.txt.
+# 4 army(ies), 5 navy(ies), 4 garrison(s).
+#
+#   army / navy    - field force: name, location (province name) and
+#                    leader (must match a name in common/leaders exactly).
+#   flank_leader   - sub-commander for the left or right flank.
+#   left / center / right - army positions; each holds one brigade.
+#   squadron       - naval unit in a navy.
+#   garrison_unit  - fortress garrison in a province.
+#   type           - template ID from common/brigades.
+#   experience     - starting experience.
+##############################################################################
+
 
 # Previous Treaties (access rights - in addition to allies and vassals)
 HRE = { military_access = yes }

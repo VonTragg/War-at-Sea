@@ -1,3 +1,19 @@
+##############################################################################
+# War at Sea - Leaders: Britain (GBR)
+#
+# Replaces the base game's common/leaders/GBR.txt.
+# 36 land leader(s) (generals) and 20 sea leader(s) (admirals). IDs 26001-26145.
+#
+#   id         - unique leader ID; must not repeat in any leaders file.
+#   name       - shown in game. history/oob files assign leaders by this
+#                exact name, so change both together.
+#   type       - land (general) or sea (admiral).
+#   maneuver / offensive / defensive - skill ratings.
+#   add_trait  - optional trait; lines starting with # are switched off.
+#   picture    - portrait in gfx/portraits.
+#   enable     - yes = available in game, no = disabled.
+##############################################################################
+
 leader={
 	id=26001
 	name="Carl von Alten"

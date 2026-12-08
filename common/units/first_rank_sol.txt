@@ -1,25 +1,33 @@
+##############################################################################
+# War at Sea - Naval unit: First-rate ship of the line (first_rank_sol)
+#
+# Replaces the base game's common/units/first_rank_sol.txt.
+# Brigade templates in common/brigades use this as 'type = first_rank_sol'.
+# Comments show the base-game value wherever War at Sea changes it.
+##############################################################################
+
 first_rank_sol = {
-	type = big_ship
+	type = big_ship                # unit class
 
-	build_cost = 200
-	build_cost_manpower = 860
-	build_time = 360
-	speed = 2
+	build_cost = 200               # money to build
+	build_cost_manpower = 860      # manpower to build (base game: 0)
+	build_time = 360               # days to build
+	speed = 2                      # movement speed (base game: 40)
 	
-	attack_bombard = 120
-	attack_combat = 120
+	attack_bombard = 120           # attack, bombard (long-range fire) phase
+	attack_combat = 120            # attack, combat (close action) phase
 	
-	defense_bombard = 60
-	defense_combat = 60
+	defense_bombard = 60           # defence, bombard phase
+	defense_combat = 60            # defence, combat phase
 
-	rate_of_fire_bombard = 1
-	rate_of_fire_combat = 1
+	rate_of_fire_bombard = 1       # rate of fire, bombard phase
+	rate_of_fire_combat = 1        # rate of fire, combat phase
 	
-	initiative_bombard = 3
-	initiative_combat = 3
+	initiative_bombard = 3         # initiative, bombard phase
+	initiative_combat = 3          # initiative, combat phase
 	
-	morale = 50
+	morale = 50                    # morale
 	frontage = 1.5			#used for positioning cap in navies.
 	
-	evasion = 1
+	evasion = 1                    # evasion (base game: 10)
 }

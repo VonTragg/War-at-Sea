@@ -1,4 +1,16 @@
-#Country Name: Persia - PER
+##############################################################################
+# War at Sea - Country setup: Persia (PER)
+#
+# Replaces the base game's common/countries/Persia.txt.
+#
+#   color             - map colour (R G B).
+#   graphical_culture - art set used for this nation's units.
+#   land_dominance    - province IDs counted towards this nation's land
+#                       dominance goal (province name in the comment).
+#   naval_dominance   - province IDs counted towards its naval dominance goal.
+#   ship_names / army_names / fleet_names - names given to new units.
+##############################################################################
+
 
 color = { 158  206  0 }
 
@@ -43,10 +55,13 @@ naval_dominance = 1900 #Astrakhan
 
 graphical_culture = muslimgfx
 
+# Names given to newly raised armies.
 army_names = { "Persian Army" }
 
+# Names given to newly formed fleets.
 fleet_names = { "Persian Fleet" }
 
+# Names given to newly built ships, used in order.
 ship_names = {
 	"Agas" "Ahurani" "Allatum" "Anahita" "Apam-natat" "Armaiti" "Asto Vidatu" "Bahram" "Camros" "Dahhak" "Drug" "Drvaspa" "Gao-kerena" "Geus-Urvan" "Hvar" "Izha" "Kavi" "Mah" "Manuchihir" "Menog" "Neriosang" "Rapithwin" "Simurgh" "Tawrich" "Vanant" "Vouruskasha" "Yezidi" "Zam-Armatay"
 	"Abathur" "Ahriman" "Aka Manah" "Amashaspan" "Angra Mainyu" "Apaosa" "Arsaces" "Astvat-Ereta"

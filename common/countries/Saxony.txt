@@ -1,4 +1,16 @@
-#Country Name: Saxony - SAX
+##############################################################################
+# War at Sea - Country setup: Saxony (SAX)
+#
+# Replaces the base game's common/countries/Saxony.txt.
+#
+#   color             - map colour (R G B).
+#   graphical_culture - art set used for this nation's units.
+#   land_dominance    - province IDs counted towards this nation's land
+#                       dominance goal (province name in the comment).
+#   naval_dominance   - province IDs counted towards its naval dominance goal.
+#   ship_names / army_names / fleet_names - names given to new units.
+##############################################################################
+
 
 color = { 255  255  50 }
 
@@ -6,10 +18,13 @@ graphical_culture = northerngfx
 
 
 
+# Names given to newly raised armies.
 army_names = { "Sachsen Armee" }
 
+# Names given to newly formed fleets.
 fleet_names = { "Sachsen Flotte" }
 
+# Names given to newly built ships, used in order.
 ship_names = {
 	"Widukind" "Edberg" "Wichman" "Billing" "Liedolf"
 	"Brun" "Otto I" "Heinrich I" "Bernhard I"

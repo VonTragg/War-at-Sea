@@ -1,4 +1,16 @@
-#Country Name: Sweden - SWE
+##############################################################################
+# War at Sea - Country setup: Sweden (SWE)
+#
+# Replaces the base game's common/countries/Sweden.txt.
+#
+#   color             - map colour (R G B).
+#   graphical_culture - art set used for this nation's units.
+#   land_dominance    - province IDs counted towards this nation's land
+#                       dominance goal (province name in the comment).
+#   naval_dominance   - province IDs counted towards its naval dominance goal.
+#   ship_names / army_names / fleet_names - names given to new units.
+##############################################################################
+
 color = { 8  82  165 }
 
 graphical_culture = northerngfx
@@ -33,6 +45,7 @@ naval_dominance = 1409 #Ossel
 naval_dominance = 1422 #Tallin
 naval_dominance = 1432 #Kronstadt
 
+# Names given to newly built ships, used in order.
 ship_names = { 
 	"Prins Adolf Frederik" "Gotha Lejon" "Gustav III" "Wladislaff" "Konig Gustav IV" "Hertig Ferdinand" "Frederik Adolf" "Dristighet" "Riksens Ständer" "Rättvisan" "Ära" "Försigtighet" "Tapperheit" "Manlighet" "Kronprins Gustav Adolf" "Gustav IV Adolf" "Fädernesland" "Frederika Amelia"
 	"Grip" "Uppland" "Bellona" "Diana" "Minerva" "Venus" "Camilla" "Froya" "Thetis" "Zemine" "Euridice" "Galathea" "Af Chapman" "Swart Orn" "Jarramas"  
@@ -40,8 +53,10 @@ ship_names = {
 	"Trolle" "Ulla Fersen" "Hook" "Illerim" "Mercurius" "Phoenix" "Södermanland" "Falk" "Pommern" "Dygd"
 }
 
+# Names given to newly raised armies.
 army_names = { 
 	"Svenska Armén" "Finska Armén"
 }
 
+# Names given to newly formed fleets.
 fleet_names = { "Svenska Flottan" }

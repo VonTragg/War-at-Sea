@@ -1,4 +1,16 @@
-#Country Name: Prussia - PRU
+##############################################################################
+# War at Sea - Country setup: Prussia (PRU)
+#
+# Replaces the base game's common/countries/Prussia.txt.
+#
+#   color             - map colour (R G B).
+#   graphical_culture - art set used for this nation's units.
+#   land_dominance    - province IDs counted towards this nation's land
+#                       dominance goal (province name in the comment).
+#   naval_dominance   - province IDs counted towards its naval dominance goal.
+#   ship_names / army_names / fleet_names - names given to new units.
+##############################################################################
+
 
 color = { 90  89  85 }
 
@@ -52,13 +64,16 @@ naval_dominance = 71 #Norwich
 
 
 
+# Names given to newly built ships, used in order.
 ship_names = {
 	"Stettin" "Hamburg" "Kustrin" "Kolberg" "Kœnig von Preussen" "Prinz von Preussen" "Kœnig Heinrich" "Kœnig Wilhelm" "Jupiter" "Mars" "Neptunus" "Merkurius" "Lübeck" "Franklin" "Eckernförde" "Barbarossa" "Frankfurt" "Hansa" "Diana"
 }
 
+# Names given to newly raised armies.
 army_names = { 
 	"Preußen Armee" "Elbe Armee" "Schlesien Armee" "Nord Armee" "Niederrhein Armee"
 }
 
+# Names given to newly formed fleets.
 fleet_names = { "Nordsee Schwadron" "Ostsee Flotte" }
 

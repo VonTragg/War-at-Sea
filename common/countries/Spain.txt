@@ -1,4 +1,16 @@
-#Country Name: Please see filename.
+##############################################################################
+# War at Sea - Country setup: Spain (SPA)
+#
+# Replaces the base game's common/countries/Spain.txt.
+#
+#   color             - map colour (R G B).
+#   graphical_culture - art set used for this nation's units.
+#   land_dominance    - province IDs counted towards this nation's land
+#                       dominance goal (province name in the comment).
+#   naval_dominance   - province IDs counted towards its naval dominance goal.
+#   ship_names / army_names / fleet_names - names given to new units.
+##############################################################################
+
 
 color = { 250  236  50 }
 
@@ -56,6 +68,7 @@ naval_dominance = 338 #Genoa
 #Former Territories
 naval_dominance = 433 #Amsterdam
 
+# Names given to newly built ships, used in order.
 ship_names = { 
 	"Santissima Trinidad" "Real Carlos" "Purissima Conception" "San Joseph" "Santa Anna" "Condé de Regla" "Mexicano" "Salvador del Mondo" "Hermenegildo" "Reina Louisa" "Principe de Asturias" "San Carlos" "Real Familia" "San Fernando" "Rayo" "San Vicente" "Argonauta" "Neptunio" "Oriente" "Terrible" "San Augustino" "San Juan Nepomuceno" "San Nicholas" "San Rafael" "San Eugenio" "Ferma" "Bahama" "Monarca" "Galicia" "Africa" "Atalante" "Arrogante" "Firme" "Magnanimo" "Serio" "Atlas" "Aquiles" "Glorioso" "Guerrero" "Vencedor" "Moro" "San Felipe" "Brillante" "Dichoso" "Hector" "Triunfante" "Ponderoso" "Superba" "Vittorioso" "Elephante" "Gujon" "Nueva Princessa" "Vigoroso" "Velasco" "San Pasqual" "San Francisco d'Assis" "Santa Isabella" "San Lorenzo" "Neptuna" "San Damasco" "San Ysidro" "San Pedro Apostol" "San Pablo" "Soberano" "San Juan Bautista" "San Gabriel" "San Joachim" "Gallardo" "San Justo" "Conquistador" "San Fermin" "San Sebastian" "San Antonio" "San Ildefonso" "San Francisco de Paulo" "San Telmo" "Europa" "Intrepido" "Infante de Pelayo" "Montanez" "Santa Isabel" "Constante" "Espana" "Asturia" "Campion" "San Ferdinando" "Tridente" "San Genaro" "Diamante" "San Geronimo" "San Fulgencio" "San Ramon" "Castilla" "San Felipo Apostol" "San Julien"
 	"Santo Domingo" "San Pedro" "Alcantara" "Asia" "Fuerte" "Peruano" "Minho" "Volante"
@@ -64,10 +77,12 @@ ship_names = {
 	"Neptuno" "America" "San Juan Nepomuceno" "San Francisco de Asis" "Montans" "Arun" "Tolosa" "Silicea" "Bormio" "San Hipolito" "Conde de Regal" "Reina Luisa" "Nueva Africa" "Nueva Aragon" "Valencia" "Burgos" "Santander" "San Pedro Alcántara" "Ángel de la Guarda" "N. S. de la Asunción" "N. S. de la O" "Zamora" "Cartagena de Indias" "Vera Cruz" "Santiago de Cuba"
 }
 
+# Names given to newly raised armies.
 army_names = { 
 	"Ejercito de España" "Ejercito del Rey" "Ejercito de Galícia" "Ejercito de Andalucia" "Ejercito de Castilla" "Guardia Real"
 }
 
+# Names given to newly formed fleets.
 fleet_names = { 
 	"Armada de Atlantico" "Armada de Mediterraneo" "Armada de America"
 }

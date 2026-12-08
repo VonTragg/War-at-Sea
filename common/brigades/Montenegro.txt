@@ -1,4 +1,19 @@
+##############################################################################
+# War at Sea - Unit templates: Montenegro (MON)
+#
+# New file added by War at Sea (no base-game equivalent).
+# Contains 2 land brigade(s) and 2 naval squadron(s).
+#
+# Each template has:
+#   name    - template ID. history/oob files use it as 'type = ...', and
+#             localisation/WaS.csv uses it as the display-name key.
+#   type    - base unit defined in common/units (e.g. infantry_brigade, frigate).
+#   count   - size of the unit when built.
+#   picture - unit picture in gfx/.
+##############################################################################
+
 MON = {
+	# --- Land brigades ---
 	brigade={
 		name="MON_Mountaineers_Brigade_1805"
 		type=light_infantry_brigade
@@ -11,6 +26,8 @@ MON = {
 		count=500
 		picture="Army_GRK_Cavalry1"
 	}
+
+	# --- Naval squadrons ---
 	squadron={
 		name="MON_Xebec_1805"
 		type=xebec

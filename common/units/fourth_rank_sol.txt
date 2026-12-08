@@ -1,25 +1,33 @@
+##############################################################################
+# War at Sea - Naval unit: Fourth-rate ship of the line (fourth_rank_sol)
+#
+# New file added by War at Sea (no base-game equivalent).
+# Brigade templates in common/brigades use this as 'type = fourth_rank_sol'.
+# All values are War at Sea's own.
+##############################################################################
+
 fourth_rank_sol = {
-	type = light_ship
+	type = light_ship              # unit class
 
-	build_cost = 50
-	build_cost_manpower = 370
-	build_time = 200
-	speed = 5
+	build_cost = 50                # money to build
+	build_cost_manpower = 370      # manpower to build
+	build_time = 200               # days to build
+	speed = 5                      # movement speed
 		
-	attack_bombard = 60
-	attack_combat = 60
+	attack_bombard = 60            # attack, bombard (long-range fire) phase
+	attack_combat = 60             # attack, combat (close action) phase
 	
-	defense_bombard = 30
-	defense_combat = 30
+	defense_bombard = 30           # defence, bombard phase
+	defense_combat = 30            # defence, combat phase
 	
-	rate_of_fire_bombard = 1
-	rate_of_fire_combat = 1
+	rate_of_fire_bombard = 1       # rate of fire, bombard phase
+	rate_of_fire_combat = 1        # rate of fire, combat phase
 
-	initiative_bombard = 2
-	initiative_combat = 1
+	initiative_bombard = 2         # initiative, bombard phase
+	initiative_combat = 1          # initiative, combat phase
 
-	morale = 25
+	morale = 25                    # morale
 	frontage = 0.6				#used for positioning cap in navies.
 
-	evasion = 7
+	evasion = 7                    # evasion
 }
