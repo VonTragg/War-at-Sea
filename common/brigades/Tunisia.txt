@@ -49,7 +49,7 @@ TUN = {
 	}
 	squadron={
 		name="TUN_Fourth_Rank_SOL_1805"
-		type=sfourth_rank_sol
+		type=fourth_rank_sol
 		count=1
 		picture="Fleet_CMN_War60"
 	}
