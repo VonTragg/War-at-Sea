@@ -2,7 +2,7 @@
 # War at Sea - Leaders: Ottoman Empire (TUR)
 #
 # Replaces the base game's common/leaders/TUR.txt.
-# 22 land leader(s) (generals) and 9 sea leader(s) (admirals). IDs 63005-63054.
+# 24 land leader(s) (generals) and 9 sea leader(s) (admirals). IDs 63005-63056.
 #
 #   id         - unique leader ID; must not repeat in any leaders file.
 #   name       - shown in game. history/oob files assign leaders by this
@@ -339,6 +339,26 @@ leader={
 	offensive=1
 	defensive=1
 	picture="Unit_TUR_General7"
+	enable=yes
+}
+leader={
+	id=63055 # added: named in history/oob (Bosna army)
+	name="Hadzi-Mustafa"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_General8"
+	enable=yes
+}
+leader={
+	id=63056 # added: named in history/oob (Serbia army)
+	name="Mehmet Pasha"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_General9"
 	enable=yes
 }
  

@@ -2,7 +2,7 @@
 # War at Sea - Leaders: Spain (SPA)
 #
 # Replaces the base game's common/leaders/SPA.txt.
-# 49 land leader(s) (generals) and 13 sea leader(s) (admirals). IDs 55001-55201.
+# 50 land leader(s) (generals) and 13 sea leader(s) (admirals). IDs 55001-55202.
 #
 #   id         - unique leader ID; must not repeat in any leaders file.
 #   name       - shown in game. history/oob files assign leaders by this
@@ -744,5 +744,15 @@ leader={
 	offensive=3
 	defensive=3
 	picture="Unit_SPA_FranciscoXavier"
+	enable=yes
+}
+leader={
+	id=55202 # added: named in history/oob (Valencia garrison)
+	name="Conde de Cervellon"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_SPA_Cervellon"
 	enable=yes
 }

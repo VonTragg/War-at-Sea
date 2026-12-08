@@ -1,7 +1,7 @@
 # War at Sea – spelling review (2026-12-08)
 
 **Status:** the clear typos below were fixed on branch `fix/spelling`. Still
-open: items marked "Check", the 8 OOB leader-name mismatches in section 1, the
+open: items marked "Check", the
 `PRU_Freikoprs_...` brigade ID, portrait file names (`Unit_GBR_Bentick`,
 `Unit_PRU_Mecklemburg`, `Unit_RUS_Gudivich`), `location = "Trapzon"`, and the
 comment-only typos in section 5.
@@ -18,7 +18,9 @@ deliberate historical or foreign spelling.
 | `common/countries/France.txt:65` | `"Quatorze JuilletArgonaute"`: a missing `" "` merges two ship names into one. Should be `"Quatorze Juillet" "Argonaute"`. |
 
 Other OOB leader names that don't match any leader (a name mismatch, not a typo,
-but the leader still won't be assigned):
+but the leader still won't be assigned). **Fixed:** the other five were renamed
+to the defined names, and leaders were added for Cervellon, Hadzi-Mustafa and
+Mehmet Pasha (`SPA.txt` 55202, `TUR.txt` 63055-63056):
 `NDS_1805:10 "Conde de Damas"` (defined as "Conde Roger de Damas"),
 `SPA_1805:27 "Conde de Cartaojal"`, `SPA_1805:104 "Marques de Camposagrado"`,
 `SPA_1805:593 "Don Federico Gravina"`, `SPA_1805:1013 "Conde de Cervellon"`,
