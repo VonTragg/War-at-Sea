@@ -1,4 +1,19 @@
-# Britain 1805
+##############################################################################
+# War at Sea - Starting forces (1805): Britain (GBR)
+#
+# Replaces the base game's history/oob/GBR_1805.txt.
+# 13 army(ies), 9 navy(ies), 9 garrison(s).
+#
+#   army / navy    - field force: name, location (province name) and
+#                    leader (must match a name in common/leaders exactly).
+#   flank_leader   - sub-commander for the left or right flank.
+#   left / center / right - army positions; each holds one brigade.
+#   squadron       - naval unit in a navy.
+#   garrison_unit  - fortress garrison in a province.
+#   type           - template ID from common/brigades.
+#   experience     - starting experience.
+##############################################################################
+
 
 # Previous Treaties (access rights - in addition to allies and vassals)
 
@@ -183,7 +198,7 @@ army = {
 army = {
 	name = "Harwich Force"
 	location = "Yarmouth"
-	leader = "Lord William Bentick"
+	leader = "Lord William Bentinck"
 
 	left = {
 		name = "Anstruther's Brigade"
@@ -407,7 +422,7 @@ army = {
 	leader = "Sir William Erskine"
 
 	left = {
-		name = "Bentick's Brigade"
+		name = "Bentinck's Brigade"
 		type = GBR_Infantry_Brigade_1805
 		experience = 10
 	}
@@ -646,7 +661,7 @@ army = {
 }
 
 army = {
-	name = "Hull Divison"
+	name = "Hull Division"
 	location = "Hull"
 
 	left = {
@@ -699,7 +714,7 @@ army = {
 }
 
 army = {
-	name = "Norwich Divison"
+	name = "Norwich Division"
 	location = "Norwich"
 
 	reserves = {
@@ -739,7 +754,7 @@ army = {
 }
 
 army = {
-	name = "Plymouth Divison"
+	name = "Plymouth Division"
 	location = "Plymouth"
 
 	left = {
@@ -803,7 +818,7 @@ army = {
 }
 
 army = {
-	name = "London Divison"
+	name = "London Division"
 	location = "London"
 
 	left = {

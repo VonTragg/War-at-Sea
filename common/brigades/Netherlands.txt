@@ -1,4 +1,19 @@
+##############################################################################
+# War at Sea - Unit templates: Holland (NED)
+#
+# Replaces the base game's common/brigades/Netherlands.txt.
+# Contains 12 land brigade(s) and 6 naval squadron(s).
+#
+# Each template has:
+#   name    - template ID. history/oob files use it as 'type = ...', and
+#             localisation/WaS.csv uses it as the display-name key.
+#   type    - base unit defined in common/units (e.g. infantry_brigade, frigate).
+#   count   - size of the unit when built.
+#   picture - unit picture in gfx/.
+##############################################################################
+
 NED = {
+	# --- Land brigades ---
 	brigade={
 		name="NED_Infantry_Brigade_1805"
 		type=infantry_brigade
@@ -71,6 +86,8 @@ NED = {
 		count=2600
 		picture="Army_NED_Mil1" #New unit, might not be correct picture
 	}
+
+	# --- Naval squadrons ---
 	squadron={
 		name="NED_First_Rank_SOL_1805"
 		type=first_rank_sol

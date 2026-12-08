@@ -1,25 +1,33 @@
+##############################################################################
+# War at Sea - Naval unit: Frigate (frigate)
+#
+# Replaces the base game's common/units/frigate.txt.
+# Brigade templates in common/brigades use this as 'type = frigate'.
+# Comments show the base-game value wherever War at Sea changes it.
+##############################################################################
+
 frigate = {
-	type = light_ship
+	type = light_ship              # unit class
 
-	build_cost = 35
-	build_cost_manpower = 200
-	build_time = 180
-	speed = 7
+	build_cost = 35                # money to build
+	build_cost_manpower = 200      # manpower to build (base game: 0)
+	build_time = 180               # days to build
+	speed = 7                      # movement speed (base game: 50)
 	
-	attack_bombard = 40
-	attack_combat = 40
+	attack_bombard = 40            # attack, bombard (long-range fire) phase (base game: 20)
+	attack_combat = 40             # attack, combat (close action) phase
 	
-	defense_bombard = 40
-	defense_combat = 40
+	defense_bombard = 40           # defence, bombard phase
+	defense_combat = 40            # defence, combat phase
 	
-	initiative_bombard = 3
-	initiative_combat = 1
+	initiative_bombard = 3         # initiative, bombard phase
+	initiative_combat = 1          # initiative, combat phase
 	
-	rate_of_fire_bombard = 1
-	rate_of_fire_combat = 1
+	rate_of_fire_bombard = 1       # rate of fire, bombard phase
+	rate_of_fire_combat = 1        # rate of fire, combat phase
 
-	morale = 20
+	morale = 20                    # morale (base game: 30)
 	frontage = 0.5					#used for positioning cap in navies.
 
-	evasion = 9
+	evasion = 9                    # evasion (base game: 10)
 }

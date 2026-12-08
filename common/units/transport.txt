@@ -1,25 +1,33 @@
-transport_brigade = {
-	type = transport
-	transport = yes
-	build_cost = 35
-	build_cost_manpower = 60
-	build_time = 90
-	speed = 3.5
-	
-	attack_bombard = 5
-	attack_combat = 10
-	
-	defense_bombard = 10
-	defense_combat = 10
-	
-	rate_of_fire_bombard = 1
-	rate_of_fire_combat = 1
+##############################################################################
+# War at Sea - Naval unit: Troop transport (transport_brigade)
+#
+# Replaces the base game's common/units/transport.txt.
+# Brigade templates in common/brigades use this as 'type = transport_brigade'.
+# Comments show the base-game value wherever War at Sea changes it.
+##############################################################################
 
-	initiative_bombard = 3
-	initiative_combat = 5
+transport_brigade = {
+	type = transport               # unit class
+	transport = yes                # can carry land units
+	build_cost = 35                # money to build
+	build_cost_manpower = 60       # manpower to build (base game: 0)
+	build_time = 90                # days to build
+	speed = 3.5                    # movement speed (base game: 40)
 	
-	morale = 15
+	attack_bombard = 5             # attack, bombard (long-range fire) phase (base game: 0)
+	attack_combat = 10             # attack, combat (close action) phase
+	
+	defense_bombard = 10           # defence, bombard phase (base game: 20)
+	defense_combat = 10            # defence, combat phase (base game: 15)
+	
+	rate_of_fire_bombard = 1       # rate of fire, bombard phase
+	rate_of_fire_combat = 1        # rate of fire, combat phase
+
+	initiative_bombard = 3         # initiative, bombard phase
+	initiative_combat = 5          # initiative, combat phase
+	
+	morale = 15                    # morale
 	frontage = 0.75				#used for positioning cap in navies.
 
-	evasion = 5	
+	evasion = 5                    # evasion (base game: 10)
 }

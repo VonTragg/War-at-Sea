@@ -1,4 +1,19 @@
+##############################################################################
+# War at Sea - Unit templates: Spain (SPA)
+#
+# Replaces the base game's common/brigades/Spain.txt.
+# Contains 17 land brigade(s) and 6 naval squadron(s).
+#
+# Each template has:
+#   name    - template ID. history/oob files use it as 'type = ...', and
+#             localisation/WaS.csv uses it as the display-name key.
+#   type    - base unit defined in common/units (e.g. infantry_brigade, frigate).
+#   count   - size of the unit when built.
+#   picture - unit picture in gfx/.
+##############################################################################
+
 SPA = {
+	# --- Land brigades ---
 	brigade={
 		name="SPA_Guard_Brigade_1805"
 		type=guard_brigade
@@ -101,6 +116,8 @@ SPA = {
 		count=1000
 		picture="Army_SPA_Supply"
 	}
+
+	# --- Naval squadrons ---
 	squadron={
 		name="SPA_First_Rank_SOL_1805"
 		type=first_rank_sol

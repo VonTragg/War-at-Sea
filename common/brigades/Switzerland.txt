@@ -1,4 +1,19 @@
+##############################################################################
+# War at Sea - Unit templates: Switzerland (CHE)
+#
+# Replaces the base game's common/brigades/Switzerland.txt.
+# Contains 6 land brigade(s) and 7 naval squadron(s).
+#
+# Each template has:
+#   name    - template ID. history/oob files use it as 'type = ...', and
+#             localisation/WaS.csv uses it as the display-name key.
+#   type    - base unit defined in common/units (e.g. infantry_brigade, frigate).
+#   count   - size of the unit when built.
+#   picture - unit picture in gfx/.
+##############################################################################
+
 CHE = {
+	# --- Land brigades ---
 	brigade={
 		name="CHE_Brigade_Elite_1805"
 		type=guard_brigade
@@ -35,6 +50,8 @@ CHE = {
 		count=1000
 		picture="Army_CHE_Supply"
 	}
+
+	# --- Naval squadrons ---
 	squadron={
 		name="CHE_First_Rank_SOL_1805"
 		type=first_rank_sol

@@ -1,4 +1,19 @@
-# Russia 1805
+##############################################################################
+# War at Sea - Starting forces (1805): Russia (RUS)
+#
+# Replaces the base game's history/oob/RUS_1805.txt.
+# 19 army(ies), 4 navy(ies), 35 garrison(s).
+#
+#   army / navy    - field force: name, location (province name) and
+#                    leader (must match a name in common/leaders exactly).
+#   flank_leader   - sub-commander for the left or right flank.
+#   left / center / right - army positions; each holds one brigade.
+#   squadron       - naval unit in a navy.
+#   garrison_unit  - fortress garrison in a province.
+#   type           - template ID from common/brigades.
+#   experience     - starting experience.
+##############################################################################
+
 # Setup
 
 # Army
@@ -873,7 +888,7 @@ army = {
 	}
 
 	left = {
-		name = "Gangeblov rigade"
+		name = "Gangeblov Brigade"
 		type = RUS_Jaeger_Brigade_1805
 		experience = 0
 	}
@@ -1530,7 +1545,7 @@ garrison_unit = {
 	location = "Novgorod"
 
 	reserves = {
-		name = "Novogorod Garnizon Battalion"
+		name = "Novgorod Garnizon Battalion"
 		type = RUS_Fortress_Line_Brigade_1805
 		experience = 0
 	}

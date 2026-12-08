@@ -1,4 +1,19 @@
-# France 1805
+##############################################################################
+# War at Sea - Starting forces (1805): France (FRA)
+#
+# Replaces the base game's history/oob/FRA_1805.txt.
+# 20 army(ies), 4 navy(ies), 27 garrison(s).
+#
+#   army / navy    - field force: name, location (province name) and
+#                    leader (must match a name in common/leaders exactly).
+#   flank_leader   - sub-commander for the left or right flank.
+#   left / center / right - army positions; each holds one brigade.
+#   squadron       - naval unit in a navy.
+#   garrison_unit  - fortress garrison in a province.
+#   type           - template ID from common/brigades.
+#   experience     - starting experience.
+##############################################################################
+
 
 # Previous Treaties (access rights - in addition to allies and vassals)
 
@@ -1500,19 +1515,19 @@ army = {
 	}
 
 	right = {
-		name = "2nd Hussar Regimet"
+		name = "2nd Hussar Regiment"
 		type = FRA_Hussars_Brigade_1805
 		experience = 0
 	}
 
 	right = {
-		name = "4th Hussar Regimet"
+		name = "4th Hussar Regiment"
 		type = FRA_Hussars_Brigade_1805
 		experience = 0
 	}
 
 	right = {
-		name = "5th Hussar Regimet"
+		name = "5th Hussar Regiment"
 		type = FRA_Hussars_Brigade_1805
 		experience = 0
 	}
@@ -1598,7 +1613,7 @@ navy = {
 	}
 
 	squadron = {
-		name = "Gronoble Sq."
+		name = "Grenoble Sq."
 		type = FRA_Fourth_Rank_SOL_1805
 		experience = 10
 	}
@@ -1616,7 +1631,7 @@ navy = {
 		experience = 30
 	}
 	squadron = {
-		name = "Phillipa Sq."
+		name = "Philippa Sq."
 		type = FRA_Frigate_1805
 		experience = 20
 	}
@@ -1656,7 +1671,7 @@ navy = {
 		experience = 10
 	}
 	squadron = {
-		name = "Phelomena Sq."
+		name = "Philomena Sq."
 		type = FRA_Frigate_1805
 		experience = 10
 	}

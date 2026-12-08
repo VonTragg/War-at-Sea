@@ -1,4 +1,19 @@
+##############################################################################
+# War at Sea - Unit templates: Portugal (POR)
+#
+# Replaces the base game's common/brigades/Portugal.txt.
+# Contains 11 land brigade(s) and 6 naval squadron(s).
+#
+# Each template has:
+#   name    - template ID. history/oob files use it as 'type = ...', and
+#             localisation/WaS.csv uses it as the display-name key.
+#   type    - base unit defined in common/units (e.g. infantry_brigade, frigate).
+#   count   - size of the unit when built.
+#   picture - unit picture in gfx/.
+##############################################################################
+
 POR = {
+	# --- Land brigades ---
 	brigade={
 		name="POR_Infantry_Brigade_1805"
 		type=infantry_brigade
@@ -65,6 +80,8 @@ POR = {
 		count=1000
 		picture="Army_POR_Supply"
 	}
+
+	# --- Naval squadrons ---
 	squadron={
 		name="POR_First_Rank_SOL_1805"
 		type=first_rank_sol

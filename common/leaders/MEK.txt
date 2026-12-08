@@ -1,7 +1,23 @@
+##############################################################################
+# War at Sea - Leaders: Mecklenburg (MEK)
+#
+# Replaces the base game's common/leaders/MEK.txt.
+# 1 land leader(s) (generals) and 0 sea leader(s) (admirals). IDs 36001-36001.
+#
+#   id         - unique leader ID; must not repeat in any leaders file.
+#   name       - shown in game. history/oob files assign leaders by this
+#                exact name, so change both together.
+#   type       - land (general) or sea (admiral).
+#   maneuver / offensive / defensive - skill ratings.
+#   add_trait  - optional trait; lines starting with # are switched off.
+#   picture    - portrait in gfx/portraits.
+#   enable     - yes = available in game, no = disabled.
+##############################################################################
+
 leader=
 {
 	id=36001
-	name="Friedriech-Franz von Mecklenburg-Schwerin"
+	name="Friedrich-Franz von Mecklenburg-Schwerin"
 	type=land
 	#1
 	maneuver=3

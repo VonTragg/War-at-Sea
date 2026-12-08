@@ -1,4 +1,16 @@
-#Country Name: Please see filename.
+##############################################################################
+# War at Sea - Country setup: Holland (NED)
+#
+# Replaces the base game's common/countries/Holland.txt.
+#
+#   color             - map colour (R G B).
+#   graphical_culture - art set used for this nation's units.
+#   land_dominance    - province IDs counted towards this nation's land
+#                       dominance goal (province name in the comment).
+#   naval_dominance   - province IDs counted towards its naval dominance goal.
+#   ship_names / army_names / fleet_names - names given to new units.
+##############################################################################
+
 
 color = { 228  96  24 }
 
@@ -46,13 +58,16 @@ naval_dominance = 394 #Valetta
 naval_dominance = 1083 #Corfu
 naval_dominance = 2092 #Rodos
 
+# Names given to newly built ships, used in order.
 ship_names = { 
-	"Doggerbank" "Dapperheid" "Admiral Tromp" "Admiraal Eversteen" "Chatham" "Kronprintz" "Prince" "Admiraal de Ruyter" "Admiraal Zoutman" "Admiraal Piet Heyn" "Admiraal Generaal" "Amsterdam" "Neptunus" "Cato" "Jupiter" "Vrijheid" "Wilhem de Eerste" "Staten Generaal" "Hezee"
-	"Prints Maurits" "Stad en Land" "Brutus" "Washington" "Prints Frederick" "Revolutie" "Utrecht" "Hercules" "Wassenaar" "Gelderland" "Overijssel" "Goes" "Westfriesland" "De Witt" "Mars" "Dordrecht" "Rotterdam" "Bato" "Zeeland" "Korkenaar"
-	"Hersteller" "Noor" "Holland" "Vervachting" "Zevenvolder" "Cerberus" "Texel" "Pluto" "Haarlam" "Gelijkheid" "Leijden" "Henkhuisen" "Schickverwekker" "Ouden Barnevedlt" "Prins Paulus" "Delft" "Batavier" "Beschermer" "Brakel" "Monikendam" "Belle Antoinette" "Castor" "Constitutie" "Duif" "Expeditie" "Hector" "Unie" "Frise" "Minerve" "Amfitrite" "Braave" "Eendracht" "Medea" "Pollux" "Tholen" "Alliante" "Amazon" "Argo" "Brunswijk" "Ceres" "Eensgezinheid" "Fenix" "Furie" "Jager" "Jason" "Juno" "Medemblick" "Zefir" "Maria Regensbergen" "Kenau Vasselaar" "Diana" "Pallas" "Embuscade" "Helden" "Proserpine" "Daphne" "Espion" "Zeepaard" "Euridice" "Iriene" "Orpheus" "Aurora" "Iris" "Koningin" "Koningin Wilhelmina" "Meuse" "Friesland" "Vlaams" "Duits" "Rusthof" "Dogger Bank" "Andromede" "Staaten Generaal" "Kortenaer" "Schrikverwekker" "Eendragt" "Phoenix" "Maria Reygersbergh" "Victoria" "Patriot" 
+	"Doggerbank" "Dapperheid" "Admiral Tromp" "Admiraal Eversteen" "Chatham" "Kronprintz" "Prince" "Admiraal de Ruyter" "Admiraal Zoutman" "Admiraal Piet Heyn" "Admiraal Generaal" "Amsterdam" "Neptunus" "Cato" "Jupiter" "Vrijheid" "Wilhelm de Eerste" "Staten Generaal" "Hezee"
+	"Prints Maurits" "Stad en Land" "Brutus" "Washington" "Prints Frederick" "Revolutie" "Utrecht" "Hercules" "Wassenaar" "Gelderland" "Overijssel" "Goes" "Westfriesland" "De Witt" "Mars" "Dordrecht" "Rotterdam" "Bato" "Zeeland" "Kortenaer"
+	"Hersteller" "Noor" "Holland" "Verwachting" "Zevenvolder" "Cerberus" "Texel" "Pluto" "Haarlem" "Gelijkheid" "Leijden" "Enkhuizen" "Schrikverwekker" "Ouden Barneveldt" "Prins Paulus" "Delft" "Batavier" "Beschermer" "Brakel" "Monnickendam" "Belle Antoinette" "Castor" "Constitutie" "Duif" "Expeditie" "Hector" "Unie" "Frise" "Minerve" "Amfitrite" "Braave" "Eendracht" "Medea" "Pollux" "Tholen" "Alliante" "Amazon" "Argo" "Brunswijk" "Ceres" "Eensgezinheid" "Fenix" "Furie" "Jager" "Jason" "Juno" "Medemblick" "Zefir" "Maria Regensbergen" "Kenau Vasselaar" "Diana" "Pallas" "Embuscade" "Helden" "Proserpine" "Daphne" "Espion" "Zeepaard" "Euridice" "Irene" "Orpheus" "Aurora" "Iris" "Koningin" "Koningin Wilhelmina" "Meuse" "Friesland" "Vlaams" "Duits" "Rusthof" "Dogger Bank" "Andromede" "Staaten Generaal" "Kortenaer" "Schrikverwekker" "Eendragt" "Phoenix" "Maria Reygersbergh" "Victoria" "Patriot" 
 }
 
+# Names given to newly raised armies.
 army_names = { "Dutch Army" }
 
+# Names given to newly formed fleets.
 fleet_names = { "Dutch Fleet" }
 

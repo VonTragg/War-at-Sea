@@ -1,4 +1,16 @@
-#Country Name: Please see filename.
+##############################################################################
+# War at Sea - Country setup: Russia (RUS)
+#
+# Replaces the base game's common/countries/Russia.txt.
+#
+#   color             - map colour (R G B).
+#   graphical_culture - art set used for this nation's units.
+#   land_dominance    - province IDs counted towards this nation's land
+#                       dominance goal (province name in the comment).
+#   naval_dominance   - province IDs counted towards its naval dominance goal.
+#   ship_names / army_names / fleet_names - names given to new units.
+##############################################################################
+
 
 color = { 36  92  42 }
 
@@ -45,28 +57,31 @@ naval_dominance = 525 #Lubeck
 
 
 
+# Names given to newly built ships, used in order.
 ship_names = { 
 	"Blagodat" "Chrabryï" "Hiagudil" "Archistratig Gavriil" "Ratnyi" "Poltava" "Evsavie" "Kniaz Vladimir" "Rostislav" "Saratov" "Tri Sviatitelia" "Dvenadtsat Apostolov" "Sv Ioann Krestitel" "Trech Ierarchov" "Chesma" "Sv Pavel" "Sv Andrei Pervozvannyi" "Sv Ioann Zlatoust I" "Sv Kliment Papa Rimskii" "Sv Nikolai"
 	"Sv Ytoslav" "Rozhdestvo Christovo" "Asia" "Iezekiil" "Sv Nikolaï" "Rafael" "Uriil" "Yaroslav" "Moskva" "Smelyï" "Boleslav" "Gleb" "Silnyi" "Mostnyi" "Tverdy" "Izyaslav" "Pravyi" "Isidor" "Anapa"
-	"Severnaya Zvezda" "Borei" "Orel" "Maria" "Dimitri Donskoi" "Paraskevia" "Nord Adler" "Prints Gustav" "Ne Tron Menya" "Svyastoslav" "Smelyi" "Tri Svyatitelei" "Yupiter" "Mironosets" "Azov" "Sv Gregorii Pobyedonosets" "Vladislav" "Ioann Bogoslav" "Kir Ioann"
-	"Vseslav" "Mecheslav" "Rodislav" "Mstislav" "Alexander Nevski" "Sv Piotr" "Ioann Predtecha" "Ryodor Stratilat" "Aleksiev" "Sofia Magdalena" "Pamyat Eustafia" "Elizaveta" "Simon et Anna" "Epifania" "Vsevolod" "Konstantin" "Kraskovia"
+	"Severnaya Zvezda" "Borei" "Orel" "Maria" "Dimitri Donskoi" "Paraskevia" "Nord Adler" "Prints Gustav" "Ne Tron Menya" "Svyatoslav" "Smelyi" "Tri Svyatitelei" "Yupiter" "Mironosets" "Azov" "Sv Gregorii Pobyedonosets" "Vladislav" "Ioann Bogoslav" "Kir Ioann"
+	"Vseslav" "Mecheslav" "Rodislav" "Mstislav" "Alexander Nevski" "Sv Piotr" "Ioann Predtecha" "Fyodor Stratilat" "Aleksiev" "Sofia Magdalena" "Pamyat Eustafia" "Elizaveta" "Simon et Anna" "Epifania" "Vsevolod" "Konstantin" "Kraskovia"
 	"Pobeda" "Maksim Ispapedsik" "Zacharias" "Selaphail" "Zatchatie Sv Anny" "Maria Magdalena" "Pobyedonosets" "Vladimir" "Bogoyavlenie Gospodne" "Preobrazhenie Gospodne" "Sv Troitska" "Sv Vladimir" "Leontii Mutchenik" "Amerika" "Bogoiavlienie Gospodne" "Boris"
 	"Evropa" "Filipp" "Graf Orlov" "Ianuarii" "Ioann" "Moschtchnie" "Nikano" "Panteleimon" "Parmen" "Pirmen" "Prochor" "Skoryi" "Victor" "Vysheslav" "Michael" "Retviza" "Varachael"
 	"Malaia Neva" "Speshnoi" "Sv Andrei Pervozvanny" "Kazan" "Sv Gregor" "Sv Michael" "G.Armenia"
-	"Feodor Stralitat" "Kazanskaia Bogoroditsa" "Navarchia V Gospodne" "Soshestvie" "Ducha" "Sv Piotr Apostol" "Tsar Konstantin" "Archipelag" "Tickvinskaya" "Bogoroditsa" "Tosmanska" "Nazareth" "Kronstadt" "Getoi" "Venus" "Bystryï" "Argus" "Feodosii" "Totemskii"
+	"Feodor Stratilat" "Kazanskaia Bogoroditsa" "Navarchia V Gospodne" "Soshestvie" "Ducha" "Sv Piotr Apostol" "Tsar Konstantin" "Archipelag" "Tikhvinskaya" "Bogoroditsa" "Tosmanska" "Nazareth" "Kronstadt" "Getoi" "Venus" "Bystryï" "Argus" "Feodosii" "Totemskii"
 	"Chtchastlivyï" "Spyesttunyi" "Narva" "Premyslav" "Riga" "Viatcheslav" "Emmanuel" "Borislav" "Legkii" "Nadezhda" "Podrazhislav" "Slava" "Bogoyavlenie" "Gospodne" "Strela" "Revel" "Vomislav"
 	"Pospeshnoi" "Lilia" "Apollon" "Kavaler" "Krondevilde" "Mercurii" "Rossia" "Kreiser" "Archangel Michail" "Selafail" "Sergii" "Sv Feodor" "Vachtmeister" "Yadugil" "Kilduin" "Merkurii" "Pospeshnyii" "Voinyi" "Chpitzbergen"
-	"Ioann Zlatoust" "Voin" "Hector" "Yaroslavets" "Mitau" "Autroil" "Lebed" "Letutchii" "Vysetnik" "Vilgelmina" "Derzkii"
+	"Ioann Zlatoust" "Voin" "Hector" "Yaroslavets" "Mitau" "Avtroil" "Lebed" "Letutchii" "Vysetnik" "Vilgelmina" "Derzkii"
 	"Kherson" "Grigoryi" "Pavel" "Dnepr" "Aleksandr" "Letun" "Altsinoe" "Borodogevsk"
 	"Svyataya Paraskeva" "Jonas" "January" "Hero" "Minerva" "Camilla" "Phoenix" "Pernau" "Ossel" "Moscow" 
-	"Motchnoy" "Silnoy" "S. Cafael" "S. Elena" "S. Mikhail" "Mikael" "Twerday" "San Petro" "Skoroy" 
+	"Motchnoy" "Silnoy" "S. Rafael" "S. Elena" "S. Mikhail" "Mikael" "Tverdyi" "San Petro" "Skoroy" 
 	"Selafai" "Yaroslava" "Retvisant" "Archangelsk" "Michaiel" "Arminia" "Diomid" "Sviatov Mikhaïl" "Asiya"
 }
 
+# Names given to newly raised armies.
 army_names = { 
 	"Russian Army" "Army of Poland" "Army of the Danube" "Army of the Baltic" "Army of the Ukraine" "Western Army" "Southern Army" "Northern Army" "Army of the Caucasus" "Imperial Guard"
 }
 
+# Names given to newly formed fleets.
 fleet_names = { 
 	"Baltic Fleet" "Black Sea Fleet" "Mediterranean Squadron" "Adriatic Fleet"
 }

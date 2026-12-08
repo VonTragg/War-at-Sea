@@ -1,25 +1,33 @@
+##############################################################################
+# War at Sea - Naval unit: Second-rate ship of the line (second_rank_sol)
+#
+# Replaces the base game's common/units/second_rank_sol.txt.
+# Brigade templates in common/brigades use this as 'type = second_rank_sol'.
+# Comments show the base-game value wherever War at Sea changes it.
+##############################################################################
+
 second_rank_sol = {
-	type = big_ship
+	type = big_ship                # unit class
 
-	build_cost = 150
-	build_cost_manpower = 725
-	build_time = 270
-	speed = 2.5
+	build_cost = 150               # money to build (base game: 130)
+	build_cost_manpower = 725      # manpower to build (base game: 0)
+	build_time = 270               # days to build
+	speed = 2.5                    # movement speed (base game: 40)
 		
-	attack_bombard = 100
-	attack_combat = 100
+	attack_bombard = 100           # attack, bombard (long-range fire) phase
+	attack_combat = 100            # attack, combat (close action) phase
 	
-	defense_bombard = 50
-	defense_combat = 50
+	defense_bombard = 50           # defence, bombard phase
+	defense_combat = 50            # defence, combat phase
 	
-	rate_of_fire_bombard = 1
-	rate_of_fire_combat = 1
+	rate_of_fire_bombard = 1       # rate of fire, bombard phase
+	rate_of_fire_combat = 1        # rate of fire, combat phase
 
-	initiative_bombard = 3
-	initiative_combat = 2
+	initiative_bombard = 3         # initiative, bombard phase
+	initiative_combat = 2          # initiative, combat phase
 
-	morale = 40
+	morale = 40                    # morale
 	frontage = 1				#used for positioning cap in navies.
 
-	evasion = 3
+	evasion = 3                    # evasion (base game: 10)
 }
