@@ -1,0 +1,118 @@
+# Tripolitania 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+# Setup 
+
+# Army 
+
+army = {
+	name = "Tripoli Defensive Army"
+	location = "Tripoli"
+	leader = "Yusuf Karamanli"
+
+	left = {
+		name = "Turkish Mercenaries"
+		type = TRI_Janissary_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Tripolitan cavalry"
+		type = TRI_Levy_Cavalry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Tripoli levy"
+		type = TRI_Militia_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Misratah levy"
+		type = TRI_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Darnah Army"
+	location = "Darnah"
+	leader = "Mustafa Bey"
+
+	reserves = {
+		name = "Darnah Levy"
+		type = TRI_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Darnah Bedouin"
+		type = TRI_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Benghazi Army"
+	location = "Benghazi"
+	leader = "Hassan Bey"
+
+	reserves = {
+		name = "Benghazi Levy"
+		type = TRI_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Benghazi cavalry"
+		type = TRI_Levy_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Tripolitanian Fleet"
+	location = "Tripoli"
+
+	squadron = {
+		name = "Tripoli Sq."
+		type = TRI_Xebec_1805
+		experience = 30
+	}
+
+	squadron = {
+		name = "Galley Sq. #1"
+		type = TRI_Xebec_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Galley Sq. #2"
+		type = TRI_Xebec_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Galley Sq. #3"
+		type = TRI_Xebec_1805
+		experience = 10
+	}
+}
+navy = {
+	name = "Tripolitanian Transports"
+	location = "Tripoli"
+
+	squadron = {
+		name = "Tripoli Transporte"
+		type = TRI_Troop_Transport_1805
+		experience = 0
+	}
+
+}
+# Garrisons
+
+# End of File

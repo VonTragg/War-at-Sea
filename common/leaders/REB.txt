@@ -1,0 +1,131 @@
+leader={
+	id=50001
+	name="John Bull"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=50002
+	name="Spanish Rebel Leader"
+	type=land
+	#1
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=50003
+	name="Caucasian Rebel Leader"
+	type=land
+	#1
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=50004
+	name="Andreas Hofer"
+	type=land
+	#1
+	maneuver=4
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=50005
+	name="Karadorde"
+	type=land
+	#1
+	maneuver=4
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=50006
+	name="Cherif-le-Derkaoui"
+	type=land
+	#1
+	maneuver=4
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=50007
+	name="Ben-el-Medjahed"
+	type=land
+	#1
+	maneuver=4
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=50008
+	name="Ahmed-ben-Dernali"
+	type=sea
+	#1
+	maneuver=4
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=50009
+	name="Bou-Dali"
+	type=land
+	#1
+	maneuver=4
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=50010
+	name="Abd-Allah-Zebbouchi"
+	type=land
+	#1
+	maneuver=4
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=50011
+	name="Ned Ludd"
+	type=land
+	#1
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}

@@ -1,0 +1,143 @@
+leader={
+	id=54003
+	name="Felgenhauer"
+	type=land
+	#32
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_SAX_Felgenhauer"
+	enable=yes
+}
+leader={
+	id=54004
+	name="Johann Griset von Forell"
+	type=land
+	#40
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_SAX_ForellGriset"
+	enable=yes
+}
+leader={
+	id=54005
+	name="Friedrich-August I von Sachsen"
+	type=land
+	#35
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=dispirited_leader
+	#add_trait=over_cautious
+	picture="Unit_SAX_FriedrichAugust"
+	enable=yes
+}
+leader={
+	id=54012
+	name="Niesemeuschel"
+	type=land
+	#36
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=dispirited_leader
+	#add_trait=slow_move
+	picture="Unit_SAX_Niesemeuschel"
+	enable=yes
+}
+leader={
+	id=54015
+	name="Rechten"
+	type=land
+	#37
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_SAX_Rechten"
+	enable=yes
+}
+leader={
+	id=54025
+	name="Hans Gottlob von Zezschwitz"
+	type=land
+	#34
+	maneuver=4
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	picture="Unit_SAX_ZezschwitzI"
+	enable=yes
+}
+
+#NEW LEADERS
+
+leader={
+	id=54026
+	name="Joachim Friedrich Gotthelf von Zezschwitz"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=54027
+	name="Georg Friedrich August von Polenz"
+	type=land
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=54028
+	name="Heinrich Wilhelm von Zeschau"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=54029
+	name="Karl Christian Erdmann von Le Coq"
+	type=land
+	maneuver=2
+	offensive=3
+	defensive=3
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=54030
+	name="von Trutzschler"
+	type=land
+	maneuver=2
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=54031
+	name="von Bevilaqua"
+	type=land
+	#32
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_CMN_General1"
+	enable=yes
+}

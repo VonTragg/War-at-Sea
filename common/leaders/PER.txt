@@ -1,0 +1,154 @@
+leader={
+	id=45001
+	name="Fath Ali Shah"
+	type=land
+	#1
+	maneuver=4
+	offensive=1
+	defensive=1
+	picture="PER_Fath_Ali_Shah _Qajar"
+	enable=yes
+}
+leader={
+	id=45002
+	name="Abbas Mirza Shah"
+	type=land
+	#1
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="PER_AbbasMirza"
+	enable=yes
+}
+leader={
+	id=11001
+	name="Vangelos"
+	type=land
+	#1
+	maneuver=4
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=13001
+	name="Ozul Bey"
+	type=land
+	#1
+	maneuver=4
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=45005
+	name="Mohammad Ali Mirza Dowlatshah"
+	type=land
+	#1
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_PER_Dowlatshah"
+	enable=yes
+}
+leader={
+	id=45006
+	name="Mohammad Taqi Mirza"
+	type=land
+	#1
+	maneuver=4
+	offensive=1
+	defensive=1
+	picture="Unit_PER_Taqi"
+	enable=yes
+}
+leader={
+	id=45007
+	name="Mohammad Qoli Mirza"
+	type=land
+	#1
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="PER_Qajar_Fathali_Shah2"
+	enable=yes
+}
+leader={
+	id=45008
+	name="Mohammad Vali Mirza"
+	type=land
+	#1
+	maneuver=2
+	offensive=0
+	defensive=1
+	picture="Unit_TUR_General2"
+	enable=yes
+}
+leader={
+	id=45009
+	name="Hossein Ali Mirza"
+	type=land
+	#1
+	maneuver=3
+	offensive=1
+	defensive=0
+	picture="Unit_TUR_General3"
+	enable=yes
+}
+leader={
+	id=45010
+	name="Hassan Ali Mirza"
+	type=land
+	#1
+	maneuver=2
+	offensive=1
+	defensive=0
+	picture="Unit_TUR_General4"
+	enable=yes
+}
+leader={
+	id=45011
+	name="Ali Naqi Mirza"
+	type=land
+	#1
+	maneuver=2
+	offensive=0
+	defensive=0
+	picture="Unit_TUR_General5"
+	enable=yes
+}
+leader={
+	id=45012
+	name="Eskandar Mirza"
+	type=land
+	#1
+	maneuver=5
+	offensive=2
+	defensive=1
+	picture="Unit_PER_Aleksandre"
+	enable=yes
+}
+leader={
+	id=45013
+	name="Claude Matthieu de Gardane"
+	type=land
+	#1
+	maneuver=4
+	offensive=4
+	defensive=3
+	picture="Unit_PER_Gardane"
+	enable=no
+}
+leader={
+	id=45014
+	name="John Malcolm"
+	type=land
+	#1
+	maneuver=3
+	offensive=4
+	defensive=3
+	picture="Unit_PER_Malcolm"
+	enable=no
+}

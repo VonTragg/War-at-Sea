@@ -1,0 +1,17 @@
+#Country Name: Saxony - SAX
+
+color = { 255  255  50 }
+
+graphical_culture = northerngfx
+
+
+
+army_names = { "Sachsen Armee" }
+
+fleet_names = { "Sachsen Flotte" }
+
+ship_names = {
+	"Widukind" "Edberg" "Wichman" "Billing" "Liedolf"
+	"Brun" "Otto I" "Heinrich I" "Bernhard I"
+	"Ordulf" "Manus" "Lothar" "Heinrich II"
+}

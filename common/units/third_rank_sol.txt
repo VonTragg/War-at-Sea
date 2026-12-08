@@ -1,0 +1,25 @@
+third_rank_sol = {
+	type = big_ship
+
+	build_cost = 80
+	build_cost_manpower = 575
+	build_time = 240
+	speed = 4
+		
+	attack_bombard = 80
+	attack_combat = 80
+	
+	defense_bombard = 40
+	defense_combat = 40
+	
+	rate_of_fire_bombard = 1
+	rate_of_fire_combat = 1
+
+	initiative_bombard = 2
+	initiative_combat = 2
+
+	morale = 35
+	frontage = 0.80				#used for positioning cap in navies.
+
+	evasion = 5
+}

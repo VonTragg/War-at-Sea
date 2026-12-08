@@ -1,0 +1,70 @@
+leader = {
+	id=10002
+	name="Mohammed-Boukabous Bey"
+	type=land
+	#80
+	maneuver=3
+	offensive=2
+	defensive=0
+	picture="MAR_King"
+	enable=yes
+}
+leader = {
+	id=10003
+	name="Mohammed-el-Mekallech Bey"
+	type=land
+	#75
+	maneuver=5
+	offensive=3
+	defensive=1
+	#add_trait=brave
+	#add_trait=fast_move
+	picture="ALG_Osman_Bey"
+	enable=yes
+}
+leader = {
+	id=10004
+	name="El-Hadj-Moustafa-el-Mamzali Bey"
+	type=land
+	#60
+	maneuver=1
+	offensive=0
+	defensive=1
+	#add_trait=nulltrait
+	picture="Unit_MAR_General5"
+	enable=yes
+}
+leader = {
+	id=10005
+	name="Omar Agha"
+	type=land
+	#53
+	maneuver=2
+	offensive=1
+	defensive=3
+	#add_trait=deceiver
+	picture="Unit_TUR_General2"
+	enable=yes
+}
+leader = {
+	id=10006
+	name="Raïs Essekandrini"
+	type=sea
+	#60
+	maneuver=2
+	offensive=2
+	defensive=1
+	picture="Unit_TUR_General2"
+	enable=yes
+}
+leader = {
+	id=10007
+	name="Raïs Hamidou"
+	type=sea
+	#100
+	maneuver=5
+	offensive=4
+	defensive=2
+	picture="Unit_MAR_General2"
+	enable=yes
+}

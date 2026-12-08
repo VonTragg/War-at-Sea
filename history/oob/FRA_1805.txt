@@ -1,0 +1,2350 @@
+# France 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+BER = { military_access = yes }
+NAS = { military_access = yes }
+NAP = { military_access = yes }
+
+# setup 
+
+# Army
+
+army = {
+	name = "Grande Armée"
+	location = "Boulogne"
+	leader = "Napoleon I"
+
+	flank_leader = {
+		leader = "Andoche Junot"
+		flank = center 
+	}
+
+	center = {
+		name = "Brigade Marescot"
+		type = FRA_Elite_Infantry_Brigade_1805
+		experience = 20
+	}
+
+	center = {
+		name = "4-5-6 Bie Reserve"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+	
+	flank_leader = {
+		leader = "Louis-Alexandre Berthier"
+		flank = right
+	}
+	
+	right = {
+		name = "7-8 Bie Che. Res."
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Train GA 1"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Train GA 2"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Garde Imperiale"
+	location = "Bruges"
+	leader = "Jean-Baptiste Bessières"
+
+	left = {
+		name = "3e Bie Che. Garde"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 30
+	}
+
+	left = {
+		name = "Brigade Hulin"
+		type = FRA_Elite_Infantry_Brigade_1805
+		experience = 50
+	}
+	
+	flank_leader = {
+		leader = "Jean-Marie Dorsenne"
+		flank = center
+	}
+	
+	center = {
+		name = "Brigade Soules"
+		type = FRA_Elite_Infantry_Brigade_1805
+		experience = 50
+	}
+
+	center = {
+		name = "Brigade Lecchi"
+		type = FRA_Guard_Brigade_1805
+		experience = 30
+	}
+
+	center = {
+		name = "Brigade Ordener"
+		type = FRA_Cuirassiers_Brigade_1805
+		experience = 40
+	}
+	
+	#New Flank Leader
+	flank_leader = {
+		leader="Charles Morand"
+		flank = right
+	}
+	
+	right = {
+		name = "Brigade Morand"
+		type = FRA_Guard_Cavalry_Brigade_1805
+		experience = 30
+	}
+
+	right = {
+		name = "1e-2e Bie Garde"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 30
+	}
+
+	reserves = {
+		name = "Train Garde"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "4e Bie Che. Garde"
+		type = FRA_Guard_Cavalry_Brigade_1805
+		experience = 20
+	}
+}
+
+army = {
+	name = "1e Corps"
+	location = "Abbeville"
+	leader = "François Kellermann Jr."
+
+	right = {
+		name = "Brigade Frere"
+		type = FRA_Light_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Werle"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "2e Bie 1C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "3e Bie Che. 1C"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Brigade Dumoulin"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+	
+	center = {
+		name = "Brigade Pacthod"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "4e Bie 1C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "5 Bie Che. 1C"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+	
+	center = {
+		name = "Brigade Picard"
+		type = FRA_Hussars_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade van Marizy"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	right = {
+		name = "6 Bie Che. 1C"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "Train 1C"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "2e Corps"
+	location = "Amiens"
+	leader = "Augustin Belliard"
+	
+	left = {
+		name = "Brigade Cassagne"
+		type = FRA_Light_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Brigade Soyez"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Brigade Dessaix"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "2e Bie 2C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Delzons"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Lacroix"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Art. 2/2C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Brigade van Heldring"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Brigade van Hadeln"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Art. Held. 3/2C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Brigade Guérin"
+		type = FRA_Hussars_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Train 2C"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigade d'Esquiny"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "6 Bie Che. 2C"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "3e Corps"
+	location = "Arras"
+	leader = "Louis-Nicolas Davout"
+
+	left = {
+		name = "Brigade Demont"
+		type = FRA_Light_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Brigade Billy"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Brigade Eppler"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "3e Bie 3C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Kister"
+		type = FRA_Light_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Lochet"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Grandeau"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "4e Bie 3C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Petit"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Gautier"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "5e Bie 3C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "1e Brg. Vialannes"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Train 3C"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Brg. Vialannes"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "6e Bie Che. 3C"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "4e Corps"
+	location = "Courtrai"
+	leader = "Jean Soult"
+
+	#New Flank Leader
+	flank_leader = {
+		leader = "Louis de Saint-Hilaire"
+		flank = left
+	}
+	
+	left = {
+		name = "Brigade Morand"
+		type = FRA_Light_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Brigade Thiebault"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Brigade Vare"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "2e Bie 4C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+	
+	#New Flank Leader
+	flank_leader = {
+		leader = "Dominique Vandamme"
+		flank = center
+	}
+	
+	center = {
+		name = "Brigade Schiner"
+		type = FRA_Light_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Ferry"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Candras"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "3e Bie 4C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Merle"
+		type = FRA_Brigade_Tirailleurs_Corse_1805
+		experience = 10
+	}
+
+	#New Flank Leader
+	flank_leader = {
+		leader = "Eugene de Beauharnais"
+		flank = right
+	}
+	
+	right = {
+		name = "Brigade Brouard"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Levasseur"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "4e Bie 4C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Guyot"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Train 4C"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigade Margaron"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "5e Bie Che. 4C"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "5e Corps"
+	location = "Bruxelles"
+	leader = "Jean Lannes"
+
+	#New Flank Leader
+	flank_leader = {
+		leader = "Louis-Gabriel Suchet"
+		flank = left
+	}
+	
+	left = {
+		name = "Brigade Fauconnet"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Brigade Laplanche-Mortières"
+		type = FRA_Elite_Infantry_Brigade_1805
+		experience = 20
+	}
+
+	left = {
+		name = "Brigade Dupas"
+		type = FRA_Elite_Infantry_Brigade_1805
+		experience = 20
+	}
+
+	left = {
+		name = "Brigade Ruffin"
+		type = FRA_Elite_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Campana"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "3e Bie 5C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Claparede"
+		type = FRA_Light_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Becker"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Valhubert"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "4 Bie 5C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Trelliard"
+		type = FRA_Hussars_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Train 5C"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "5 Bie Che. 5C"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Res. De Cavalerie"
+	location = "Mons"
+	leader = "Joachim Murat"
+
+	#New Flank Leader
+	flank_leader = {
+		leader = "Etienne de Nansouty"
+		flank = left
+	}
+
+	left = {
+		name = "Brigade Lahoussaye"
+		type = FRA_Cuirassiers_Brigade_1805
+		experience = 20
+	}
+
+	left = {
+		name = "Brigade St Germain"
+		type = FRA_Cuirassiers_Brigade_1805
+		experience = 20
+	}
+
+	left = {
+		name = "1 Bie Che. RC"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Brigade St-Sulpice"
+		type = FRA_Cuirassiers_Brigade_1805
+		experience = 20
+	}
+
+	left = {
+		name = "Brigade Fontaine"
+		type = FRA_Cuirassiers_Brigade_1805
+		experience = 20
+	}
+
+	left = {
+		name = "2 Bie Che. RC"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	#New Flank Leader
+	flank_leader = {
+		leader = "Frédéric Walther"
+		flank = center
+	}
+	
+	center = {
+		name = "Brigade Fenerols"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 20
+	}
+
+	center = {
+		name = "Brigade Lasalle"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Milet"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "3 Bie Che. RC"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Sebastiani"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Roger"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Boussart"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "4 Bie Che. RC"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	#New Flank Leader
+	flank_leader = {
+		leader = "Edouard Milhaud"
+		flank = right
+	}
+	
+	right = {
+		name = "Brigade Boyer"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Milhaud"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Scalfort"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "5 Bie Che. RC"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Laplanche"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Sahuc"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Verdiere"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "Train RC"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "6 Bie Che. RC"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Brigade Vonderweidt"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Brigade Le Suire"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "7 Bie RC"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "6e Corps"
+	location = "Lille"
+	leader = "Michel Ney"
+
+	#New Flank Leader
+	flank_leader = {
+		leader = "Louis Baraguey d'Hilliers"
+		flank = left
+	}
+	
+	left = {
+		name = "Brigade Rouyer"
+		type = FRA_Light_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Brigade Marchand"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "2e Bie 6C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+	
+	#New Flank Leader
+	flank_leader = {
+		leader = "Georges Mouton"
+		flank = center
+	}
+	
+	center = {
+		name = "Brigade Roguet"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "3 Bie 6C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	#New Flank Leader
+	flank_leader = {
+		leader = "Claude Pajol"
+		flank = right
+	}
+	
+	right = {
+		name = "Brigade Marcognet"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "4e Bie 6C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Train 6C"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigade Dupres"
+		type = FRA_Hussars_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Brigade Tilly"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "5 Bie Che. 6C"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "7e Corps"
+	location = "Brest"
+	leader = "Charles Augereau"
+
+	left = {
+		name = "Brigade Durosnel"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	left = {
+		name = "5 Bie Che. 7C"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	#New Flank Leader
+	flank_leader = {
+		leader = "Etienne Heudelet de Bierre"
+		flank = center
+	}
+	
+	center = {
+		name = "Brigade Sarut"
+		type = FRA_Light_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Sarazin"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Menard"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "4e Bie 7C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+	
+	flank_leader = {
+		leader = "Jean-Maximilien Lamarque"
+		flank = right
+	}
+	
+	right = {
+		name = "Brigade Lapisse"
+		type = FRA_Light_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Lamarque"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Augereau"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "3e Bie 7C"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "Train 7C"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Armée d'Italie"
+	location = "Bergamo"
+	leader = "André Masséna"
+
+	center = {
+		name = "4-5-6 Bie Reserve"
+		type = FRA_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "7-8 Bie Che. Res."
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Train AI"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Gabriel Molitor"
+		flank = left
+	}
+	
+	left = {
+		name = "Brigade Lechantin"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Grenadiers 1ère Division"
+		type = FRA_Elite_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "23e Chasseur"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	left = {
+		name = "1e Bie 1D"
+		type = FRA_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "1e Bie Che. 1D"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Brigade Brun"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Brigade Ormancey"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 0
+	}
+
+	left = {
+		name = "1e Bie 2D"
+		type = FRA_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "1e Bie Che. 2D"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Louis Partouneaux"
+		flank = center
+	}
+	
+	center = {
+		name = "4-5-6 Bie Reserve"
+		type = FRA_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "7-8 Bie Che. Res."
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+	
+	
+	center = {
+		name = "Brigade Langeon"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Philippi"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	center = {
+		name = "1e Bie Che. Verona"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Solignac"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigade Valentin"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Goulu"
+		type = FRA_Elite_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Lecamus"
+		type = FRA_Elite_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "1e & 2e Bie 5D"
+		type = FRA_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "1e & 2e Bie Che. Res. AI"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "3e & 4e Bie Che. Res. AI"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Philibert Duhesme"
+		flank = right
+	}
+
+	right = {
+		name = "Brigade Launay"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Brigade Herbin"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "1e Bie 3D"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "1e Bie Che. 3C"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Gili"
+		type = FRA_Light_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Brigade Guillet"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Brigade Malet"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Brigade Schilt"
+		type = FRA_Brigade_Tirailleurs_Corse_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Dragons Italiens"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "18e Bie AI"
+		type = FRA_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Cavalerie Italie"
+	location = "Bergamo"
+	leader = "Jean-Louis Reynier"
+
+	left = {
+		name = "Brigade Debelle"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Brigade Maurin"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 0
+	}
+
+	center = {
+		name = "19e Bie Che. AI"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigade Lacour"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "24e/30e Dragon"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "28e Dragon"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigade Fresia"
+		type = FRA_Cuirassiers_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigade Offenstein"
+		type = FRA_Cuirassiers_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Réserve de Milan"
+	location = "Milano"
+	leader = "Jean-Baptiste Jourdan"
+
+	left = {
+		name = "1/2e Rgt d'Artillerie"
+		type = FRA_Artillery_Brigade_1805
+		experience = 20
+	}
+
+	left = {
+		name = "Brigade Lecoeur"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Monteynard"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	center = {
+		name = "1e Bie Che. Verona"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "6e Bat. du Train"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Division de Ligurie"
+	location = "Genova"
+	leader = "Bon-Adrien de Moncey"
+
+	center = {
+		name = "Brigade Fournier"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Dumant"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Division de Bologne"
+	location = "Bologna"
+	leader = "Auguste de Marmont"
+
+	center = {
+		name = "Brigade Descazaux"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Pinet"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Division de Crémone"
+	location = "Mantua"
+	leader = "Jean-Antoine Verdier"
+	
+	center = {
+		name = "Brigade Laurent"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Verdier"
+		type = FRA_Dragoon_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Division de Lodi"
+	location = "Parma"
+	leader = "Jean-Baptiste Girard"
+
+	center = {
+		name = "Brigade Michel"
+		type = FRA_Cuirassiers_Brigade_1805
+		experience = 20
+	}
+
+	center = {
+		name = "Brigade Guérand"
+		type = FRA_Cuirassiers_Brigade_1805
+		experience = 20
+	}
+
+	center = {
+		name = "1e Bie Che. Lodi"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Division d'Etrurie"
+	location = "Firenze"
+	leader = "Louis Montbrun"
+
+	center = {
+		name = "2e Brigade Corse"
+		type = FRA_Brigade_Tirailleurs_Corse_1805
+		experience = 10
+	}
+
+	center = {
+		name = "3e Bie 2e Rgt"
+		type = FRA_Artillery_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Division de Modena"
+	location = "Modena"
+	leader = "Laurent Gouvion-Saint-Cyr"
+
+	left = {
+		name = "Brigade Fornet"
+		type = FRA_Light_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Brigade Montrichard"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Lefebvre"
+		type = FRA_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Conti"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "1e Bie Che. Bari"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 10
+	}
+	
+	flank_leader = {
+		leader = "Jan Dombrowski"
+		flank = right
+	}
+	
+	right = {
+		name = "Brigade Sobieski"
+		type = POL_Line_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Brigade Topolski"
+		type = POL_Brigade_Cavalerie_Chasseurs_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "2/2e Rgt d'Artillerie"
+		type = FRA_Artillery_Brigade_1805
+		experience = 20
+	}
+
+	reserves = {
+		name = "1e Rgt d'Artillerie Italien"
+		type = KOI_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Armée de Hanovre"
+	location = "Hannover"
+	leader = "Jean-Baptiste Bernadotte"
+	
+	#New Flank Leader
+	flank_leader = {
+		leader = "Jean-Baptiste Drouet"
+		flank = left
+	}
+
+	left = {
+		name = "27th Line Regiment"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+	left = {
+		name = "95th Line Regiment"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+	left = {
+		name = "Horse Artillery Regiment"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+	
+	center = {
+		name = "8th Line Regiment"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "45th Line Regiment"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	center = {
+		name = "5th Hussar Regiment"
+		type = FRA_Hussars_Brigade_1805
+		experience = 0
+	}
+	
+	center = {
+		name = "l9th Line Regiment"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0		
+	}
+	center = {
+		name = "94th Line Regiment"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0		
+	}
+	
+	#New Flank Leader
+	flank_leader = {
+		leader = "François Kellermann Sr."
+		flank = right
+	}
+
+	right = {
+		name = "5th Chasseur à Cheval Regiment"
+		type = FRA_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "2nd Hussar Regimet"
+		type = FRA_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "4th Hussar Regimet"
+		type = FRA_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "5th Hussar Regimet"
+		type = FRA_Hussars_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "54th Line Regiment"
+		type = FRA_Line_Infantry_Brigade_1805
+		experience = 0		
+	}
+	
+	reserves = {
+		name = "54th Line Regiment"
+		type = FRA_Hussars_Brigade_1805
+		experience = 0		
+	}
+	
+	reserves = {
+		name = "8th Foot Artillery Regiment"
+		type = FRA_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "3rd Horse Artillery Regiment"
+		type = FRA_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2nd Principal Train Battalion"
+		type = FRA_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Escadre de Toulon"
+	location = "Toulon"
+	leader = "Pierre de Villeneuve"
+
+	squadron = {
+		name = "Bucentaure Sq."
+		type = FRA_First_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Redoutable Sq."
+		type = FRA_Second_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Scipion Sq."
+		type = FRA_Third_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Formidable Sq."
+		type = FRA_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Algésiras Sq."
+		type = FRA_Third_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Conception Sq."
+		type = FRA_Third_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Admiral Sq."
+		type = FRA_Third_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Gronoble Sq."
+		type = FRA_Fourth_Rank_SOL_1805
+		experience = 10
+	}
+
+
+	squadron = {
+		name = "Nice Sq."
+		type = FRA_Fourth_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Hermione Sq."
+		type = FRA_Frigate_1805
+		experience = 30
+	}
+	squadron = {
+		name = "Phillipa Sq."
+		type = FRA_Frigate_1805
+		experience = 20
+	}
+	squadron = {
+		name = "Marta Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Maria Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Carolina Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Roberta Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Christina Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Paulina Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Petra Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Phelomena Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Cyrilla Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Joanna Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+}
+
+navy = {
+	name = "Escadre de Brest"
+	location = "Brest"
+	leader = "Honoré Ganteaume"
+
+	squadron = {
+		name = "Océan Sq."
+		type = FRA_First_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Impérial Sq."
+		type = FRA_Second_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Alliance Sq."
+		type = FRA_Second_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Rodez Sq."
+		type = FRA_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Brave Sq."
+		type = FRA_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Diomède Sq."
+		type = FRA_Third_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Jean-Bart Sq."
+		type = FRA_Third_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Pau Sq."
+		type = FRA_Third_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Tourville Sq."
+		type = FRA_Fourth_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Le Mans Sq."
+		type = FRA_Fourth_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Wattigny Sq."
+		type = FRA_Fourth_Rank_SOL_1805
+		experience = 0
+	}
+	
+	squadron = {
+		name = "Evance Sq."
+		type = FRA_Frigate_1805
+		experience = 30
+	}
+
+	squadron = {
+		name = "Anna Sq."
+		type = FRA_Frigate_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Michelle Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Sonya Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Estelle Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Antoinette Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Bernice Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Hale Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Lydia Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Francine Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Khiana Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+}
+
+navy = {
+	name = "Escadre de Rochefort"
+	location = "Rochefort"
+	leader = "Zacharie Allemand"
+
+	squadron = {
+		name = "Majestueux Sq."
+		type = FRA_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Magnanime Sq."
+		type = FRA_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Rens Sq."
+		type = FRA_Third_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Caen Sq."
+		type = FRA_Fourth_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Orleans Sq."
+		type = FRA_Fourth_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Tours Sq."
+		type = FRA_Fourth_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Armide Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	
+	squadron = {
+		name = "Victor Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Honorable Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Armande Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	
+	squadron = {
+		name = "Francis Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Pepe Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Jaque Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	
+	squadron = {
+		name = "Martin Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Andre Sq."
+		type = FRA_Frigate_1805
+		experience = 10
+	}
+}
+
+navy = {
+	name = "Flotille de Boulogne"
+	location = "Boulogne"
+	leader = "Eustache Bruix"
+
+	squadron = {
+		name = "1e Flotille"
+		type = FRA_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "2nd Transport Sq."
+		type = FRA_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "1st Transport Sq."
+		type = FRA_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "2e Flotille"
+		type = FRA_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "3e Flotille"
+		type = FRA_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "4e Flotille"
+		type = FRA_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "5e Flotille"
+		type = FRA_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "6e Flotille"
+		type = FRA_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "7e Flotille"
+		type = FRA_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "8e Flotille"
+		type = FRA_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "9e Flotille"
+		type = FRA_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "10e Flotille"
+		type = FRA_Troop_Transport_1805
+		experience = 0
+	}
+}
+
+# Garrisons
+
+garrison_unit = {
+	name = "Garnison de Bayonne"
+	location = "Bayonne"
+
+	reserves = {
+		name = "Brigade Florent"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie de Bayonne"
+		type = FRA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Rochefort"
+	location = "Rochefort"
+	leader = "Barthelemy Joubert"
+
+	reserves = {
+		name = "Brigade Joubert"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie de Rochefort"
+		type = FRA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Marseille"
+	location = "Marseille"
+
+	reserves = {
+		name = "Brigade Patrick"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie de Marseille"
+		type = FRA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Toulon"
+	location = "Toulon"
+
+	reserves = {
+		name = "Brigade Millaud"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie de Toulon"
+		type = FRA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Brest"
+	location = "Brest"
+
+	reserves = {
+		name = "Brigade Vinaux"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie de Brest"
+		type = FRA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Quimper"
+	location = "Quimper"
+
+	reserves = {
+		name = "Brigade Bernis"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie de Quimper"
+		type = FRA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Saint Malo"
+	location = "Saint Malo"
+
+	reserves = {
+		name = "Brigade Crolard"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie de Saint Malo"
+		type = FRA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Saint-Lô"
+	location = "Saint-Lô"
+
+	reserves = {
+		name = "Brigade Maison"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie de Saint-Lô"
+		type = FRA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison du Havre"
+	location = "Le Havre"
+
+	reserves = {
+		name = "Brigade Charles"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie du Havre"
+		type = FRA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Genova"
+	location = "Genova"
+
+	reserves = {
+		name = "Brigade Pietri"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie de Genova"
+		type = FRA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Bastia"
+	location = "Bastia"
+
+	reserves = {
+		name = "Brigade Pontecorvo"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie de Bastia"
+		type = FRA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Perpignan"
+	location = "Perpignan"
+
+	reserves = {
+		name = "Brigade Laurent"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Grenoble"
+	location = "Grenoble"
+
+	reserves = {
+		name = "Brigade Lesdiguiere"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Genève"
+	location = "Genève"
+
+	reserves = {
+		name = "Brigade Garmond"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Porrentruy"
+	location = "Porrentruy"
+
+	reserves = {
+		name = "Brigade Sopret"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison d'Amiens"
+	location = "Amiens"
+
+	reserves = {
+		name = "Brigade Pierre"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison d'Arras"
+	location = "Arras"
+
+	reserves = {
+		name = "Brigade Cartier"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Lille"
+	location = "Lille"
+
+	reserves = {
+		name = "Brigade Henry"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Bar-le-Duc"
+	location = "Bar-le-Duc"
+
+	reserves = {
+		name = "Brigade Felix"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Metz"
+	location = "Metz"
+
+	reserves = {
+		name = "Brigade Laurent"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Strasbourg"
+	location = "Strasbourg"
+
+	reserves = {
+		name = "Brigade Philippe"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Torino"
+	location = "Torino"
+
+	reserves = {
+		name = "Brigade François"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Plaisance"
+	location = "Parma"
+
+	reserves = {
+		name = "Brigade Lemur"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Namur"
+	location = "Namur"
+
+	reserves = {
+		name = "Brigade Denis"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Liège"
+	location = "Liege"
+
+	reserves = {
+		name = "Brigade François"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Mayence"
+	location = "Mainz"
+
+	reserves = {
+		name = "Brigade Gabriel"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Landau"
+	location = "Landau"
+
+	reserves = {
+		name = "Brigade Vermice"
+		type = FRA_Brigade_Garnison_Depot_1805
+		experience = 0
+	}
+}
+
+# End of file

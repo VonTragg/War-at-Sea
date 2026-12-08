@@ -1,0 +1,294 @@
+leader={
+	id=48001
+	name="Pedro de Almeida de Alorna"
+	type=land
+	#65
+	maneuver=4
+	offensive=1
+	defensive=2
+	#add_trait=charismatic
+	#add_trait=cavalryman
+	picture="Unit_POR_Alorna"
+	enable=yes
+}
+leader={
+	id=48002
+	name="Miguel Pereira Forjaz"
+	type=land
+	#65
+	maneuver=3
+	offensive=2
+	defensive=3
+	picture="Unit_POR_Forjaz"
+	enable=yes
+}
+leader={
+	id=48004
+	name="Manuel Pinto de Morais Bacelar"
+	type=land
+	#66
+	maneuver=3
+	offensive=1
+	defensive=2
+	picture="Unit_POR_Bacelar"
+	enable=yes
+}
+leader={
+	id=48006
+	name="William Carr Beresford"
+	type=land
+	#6
+	maneuver=4
+	offensive=3
+	defensive=4
+	#add_trait=good_admin_army
+	#add_trait=defensive_commander
+	picture="Unit_POR_Beresford"
+	enable=no
+}
+leader={
+	id=48009
+	name="Louis-François Carlet"
+	type=land
+	#67
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=slow_move
+	picture="Unit_CMN_General5"
+	enable=yes
+}
+leader={
+	id=48012
+	name="Bernardim Freire de Andrade"
+	type=land
+	#67
+	maneuver=1
+	offensive=1
+	defensive=1
+	#add_trait=dispirited_leader
+	#add_trait=dispersed_move
+	picture="Unit_POR_BFreire"
+	enable=yes
+}
+leader={
+	id=48013
+	name="Álvaro Xavier Coutinho da Fonseca"
+	type=land
+	#67
+	maneuver=3
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General6"
+	enable=yes
+}
+leader={
+	id=48014
+	name="Luís do Rego Barreto"
+	type=land
+	#67
+	maneuver=4
+	offensive=4
+	defensive=3
+	picture="Unit_POR_Barreto"
+	enable=yes
+}
+leader={
+	id=48016
+	name="Príncipe João"
+	type=land
+	#7
+	maneuver=2
+	offensive=1
+	defensive=2
+	#add_trait=dispirited_leader
+	#add_trait=slow_move
+	picture="Unit_POR_Joa"
+	enable=yes
+}
+leader={
+	id=48025
+	name="Francisco da Cunha e Menezes"
+	type=land
+	#72
+	maneuver=3
+	offensive=1
+	defensive=2
+	picture="Unit_POR_Menezes"
+	enable=yes
+}
+leader={
+	id=48026
+	name="António José de Miranda Henriques"
+	type=land
+	#71
+	maneuver=4
+	offensive=1
+	defensive=2
+	#add_trait=charismatic
+	#add_trait=cavalryman
+	picture="Unit_CMN_CavGeneral2"
+	enable=yes
+}
+leader={
+	id=48027
+	name="António Soares de Noronha"
+	type=land
+	#27
+	maneuver=3
+	offensive=1
+	defensive=2
+	picture="Unit_CMN_ArtGeneral1"
+	enable=yes
+}
+leader={
+	id=48028
+	name="Francisco de Noronha"
+	type=land
+	#24
+	maneuver=3
+	offensive=1
+	defensive=2
+	picture="Unit_POR_FNoronha"
+	enable=yes
+}
+leader={
+	id=48033
+	name="Francisco de Paula Leite de Sousa"
+	type=land
+	#70
+	maneuver=4
+	offensive=3
+	defensive=4
+	#add_trait=brave
+	picture="Unit_POR_Leite"
+	enable=yes
+}
+leader={
+	id=48034
+	name="José Lopes de Sousa"
+	type=land
+	#70
+	maneuver=3
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General3"
+	enable=yes
+}
+leader={
+	id=48035
+	name="Luís Inocêncio de Castro"
+	type=sea
+	#22
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_POR_Resende"
+	enable=yes
+}
+leader={
+	id=48038
+	name="Manuel de Sepulveda"
+	type=land
+	#8
+	maneuver=3
+	offensive=1
+	defensive=2
+	picture="Unit_POR_Sepulveda"
+	enable=yes
+}
+leader={
+	id=48039
+	name="Francisco de Silveira"
+	type=land
+	#69
+	maneuver=4
+	offensive=2
+	defensive=3
+	#add_trait=charismatic
+	#add_trait=hothead
+	picture="Unit_POR_Silveira"
+	enable=yes
+}
+leader={
+	id=48040
+	name="John Forbes de Skelater"
+	type=land
+	#24
+	maneuver=2
+	offensive=0
+	defensive=4
+	#add_trait=defensive_commander
+	#add_trait=over_cautious
+	picture="Unit_POR_Forbes"
+	enable=yes
+}
+leader={
+	id=48041
+	name="John Hamilton"
+	type=land
+	#24
+	maneuver=3
+	offensive=3
+	defensive=4
+	#add_trait=good_admin_army
+	picture="Unit_POR_Hamilton"
+	enable=yes
+}
+leader={
+	id=48042
+	name="Manuel de Almeida Vasconselos"
+	type=land
+	#68
+	maneuver=3
+	offensive=1
+	defensive=2
+	picture="Unit_POR_Vasconselos"
+	enable=yes
+}
+leader={
+	id=48043
+	name="Manuel da Cunha Souto-Maior"
+	type=sea
+	#1
+	maneuver=1
+	offensive=2
+	defensive=4
+	picture="Unit_CMN_Admiral1"
+	enable=yes
+}
+leader={
+	id=48044
+	name="Tomás Xavier Teles de Castro da Gama"
+	type=sea
+	#1
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_CMN_Admiral2"
+	enable=yes
+}
+leader={
+	id=48045
+	name="Rodrigo Francisco Xavier Teles da Gama"
+	type=sea
+	#1
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_CMN_General6"
+	enable=yes
+}
+leader={
+	id=48046
+	name="Nuno Miguel Elvis Puysigur"
+	type=sea
+	#1
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+

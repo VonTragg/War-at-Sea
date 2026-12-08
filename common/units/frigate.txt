@@ -1,0 +1,25 @@
+frigate = {
+	type = light_ship
+
+	build_cost = 35
+	build_cost_manpower = 200
+	build_time = 180
+	speed = 7
+	
+	attack_bombard = 40
+	attack_combat = 40
+	
+	defense_bombard = 40
+	defense_combat = 40
+	
+	initiative_bombard = 3
+	initiative_combat = 1
+	
+	rate_of_fire_bombard = 1
+	rate_of_fire_combat = 1
+
+	morale = 20
+	frontage = 0.5					#used for positioning cap in navies.
+
+	evasion = 9
+}

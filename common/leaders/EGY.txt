@@ -1,0 +1,66 @@
+leader={
+	id=23001
+	name="Ibrahim Ali Pasha"
+	type=land
+	#2
+	maneuver=5
+	offensive=2
+	defensive=2
+	picture="Unit_EGY_Ibrahim_Ali"
+	enable=yes
+}
+leader={
+	id=23002
+	name="Mehemet Ali Pasha"
+	type=land
+	#1
+	maneuver=5
+	offensive=3
+	defensive=3
+	picture="Unit_EGY_MehmetAli"
+	enable=yes
+}
+leader={
+	id=23003
+	name="Tusun Ali Pasha"
+	type=land
+	#3
+	maneuver=5
+	offensive=2
+	defensive=2
+	picture="Unit_EGY_Tusun_Ali"
+	enable=yes
+}
+leader={
+	id=23004
+	name="Soliman Pasha al-Faransawi"
+	type=land
+	#4
+	maneuver=4
+	offensive=3
+	defensive=3
+	picture="Unit_EGY_al-Faransawi"
+	enable=yes
+}
+leader={
+	id=23005
+	name="Youssef Bey Rasmi"
+	type=land
+	#5
+	maneuver=4
+	offensive=3
+	defensive=3
+	picture="Unit_TUR_General2"
+	enable=yes
+}
+leader={
+	id=23006
+	name="Khosrew Pasha"
+	type=sea
+	#5
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_TUR_General2"
+	enable=yes
+}

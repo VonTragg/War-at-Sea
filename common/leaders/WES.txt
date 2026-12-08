@@ -1,0 +1,52 @@
+leader={
+	id=66003
+	name="Jérome Bonaparte"
+	type=land
+	#16
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=dispersed_move
+	#add_trait=seaman
+	picture="Unit_WES_Jerome"
+	enable=no
+}
+leader={
+	id=66009
+	name="Jean-Baptiste Eblé"
+	type=land
+	#70
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=charismatic
+	#add_trait=pontoneer
+	picture="Unit_WES_Eble"
+	enable=no
+}
+leader={
+	id=66016
+	name="Jean-Jacques Reubell"
+	type=land
+	#87
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=dispersed_move
+	#add_trait=pillager_pop
+	picture="Unit_WES_Reubell"
+	enable=no
+}
+leader={
+	id=66020
+	name="Dominique Vandamme"
+	type=land
+	#28
+	maneuver=3
+	offensive=4
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=pillager_pop
+	picture="Unit_WES_Vandamme"
+	enable=no
+}

@@ -1,0 +1,386 @@
+leader={
+	id=49005
+	name="Gebhard Leberecht von Blücher"
+	type=land
+	#3
+	maneuver=5
+	offensive=5
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=cavalryman
+	picture="Unit_PRU_Blucher"
+	enable=yes
+}
+leader={
+	id=49010
+	name="Hermann von Boyen"
+	type=land
+	#14
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=good_admin_army
+	#add_trait=training_officer
+	picture="Unit_PRU_Boyen"
+	enable=yes
+}
+leader={
+	id=49012
+	name="Karl Wilhelm Ferdinand von Braunschweig"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=3
+	picture="Unit_PRU_Braunschweig"
+	enable=yes
+}
+leader={
+	id=49013
+	name="Friedrich-Wilhelm von Braunschweig"
+	type=land
+	#5
+	maneuver=3
+	offensive=2
+	defensive=3
+	#add_trait=infantryman
+	picture="Unit_PRU_BraunschweigZwei"
+	enable=yes
+}
+leader={
+	id=49015
+	name="Friedrich-Wilhelm von Bülow"
+	type=land
+	#12
+	maneuver=5
+	offensive=4
+	defensive=4
+	#add_trait=fast_move
+	#add_trait=superior_tactician
+	picture="Unit_PRU_Bulow"
+	enable=yes
+}
+leader={
+	id=49025
+	name="Friedrich-Wilhelm III"
+	type=land
+	#2
+	maneuver=2
+	offensive=1
+	defensive=1
+	#add_trait=dispirited_leader
+	picture="Unit_PRU_FriedrichWilhelm"
+	enable=yes
+}
+leader={
+	id=49029
+	name="Karl von Hake"
+	type=land
+	#16
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=good_admin_army
+	picture="Unit_PRU_Hake"
+	enable=yes
+}
+leader={
+	id=49032
+	name="Wilhelm I von Hessen-Kassel"
+	type=land
+	#9
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_PRU_HessenKassel"
+	enable=yes
+}
+leader={
+	id=49037
+	name="Friedrich zu Hohenlohe-Ingelfingen"
+	type=land
+	#2
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=defensive_commander
+	#add_trait=slow_move
+	picture="Unit_PRU_Hohenlohe"
+	enable=yes
+}
+leader={
+	id=49045
+	name="Friedrich von Kalckreuth"
+	type=land
+	#11
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=fort_defender
+	#add_trait=slow_move
+	picture="Unit_PRU_Kalckreuth"
+	enable=yes
+}
+leader={
+	id=49048
+	name="Friedrich von Kleist"
+	type=land
+	#13
+	maneuver=4
+	offensive=3
+	defensive=4
+	#add_trait=fast_move
+	#add_trait=fire_discipline
+	picture="Unit_PRU_Kleist"
+	enable=yes
+}
+leader={
+	id=49053
+	name="Anton von L'Estocq"
+	type=land
+	#15
+	maneuver=4
+	offensive=3
+	defensive=4
+	#add_trait=fast_move
+	picture="Unit_PRU_LEstocq"
+	enable=yes
+}
+leader={
+	id=49057
+	name="Louis Ferdinand von Preussen"
+	type=land
+	#6
+	maneuver=3
+	offensive=3
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=hothead
+	picture="Unit_PRU_LouisFerdinand"
+	enable=yes
+}
+leader={
+	id=49059
+	name="Karl von Mecklenburg-Strelitz"
+	type=land
+	#7
+	maneuver=3
+	offensive=2
+	defensive=3
+	#add_trait=infantryman
+	picture="Unit_PRU_Mecklemburg"
+	enable=yes
+}
+leader={
+	id=49066
+	name="George von Pirch"
+	type=land
+	#17
+	maneuver=4
+	offensive=4
+	defensive=4
+	picture="Unit_PRU_Pirch"
+	enable=yes
+}
+leader={
+	id=49075
+	name="Friedrich von Röder"
+	type=land
+	#21
+	maneuver=4
+	offensive=3
+	defensive=4
+	#add_trait=cavalryman
+	#add_trait=screener
+	picture="Unit_PRU_Roeder"
+	enable=yes
+}
+leader={
+	id=49076
+	name="Ernst von Rüchel"
+	type=land
+	#31
+	maneuver=4
+	offensive=4
+	defensive=5
+	#add_trait=over_cautious
+	#add_trait=slow_move
+	picture="Unit_PRU_General1"
+	enable=yes
+}
+leader={
+	id=49078
+	name="Carl von Sachs-Weimar"
+	type=land
+	#20
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_PRU_SachsWeimar"
+	enable=yes
+}
+leader={
+	id=49087
+	name="Bogislav von Tauentzien"
+	type=land
+	#18
+	maneuver=4
+	offensive=2
+	defensive=3
+	#add_trait=defensive_terrain_analyst
+	picture="Unit_PRU_Tauentzien"
+	enable=yes
+}
+leader={
+	id=49088
+	name="Johann von Thielmann"
+	type=land
+	#19
+	maneuver=4
+	offensive=3
+	defensive=4
+	#add_trait=cavalryman
+	#add_trait=adept_raider
+	picture="Unit_PRU_Thielmann"
+	enable=yes
+}
+leader={
+	id=49101
+	name="Paul von Würtemberg"
+	type=land
+	#8
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_PRU_Wurtemberg"
+	enable=yes
+}
+leader={
+	id=49102
+	name="Johann von Yorck"
+	type=land
+	#10
+	maneuver=3
+	offensive=4
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=superior_tactician
+	picture="Unit_PRU_Yorck"
+	enable=yes
+}
+leader={
+	id=49105
+	name="Hans von Ziethen"
+	type=land
+	#11
+	maneuver=4
+	offensive=4
+	defensive=5
+	#add_trait=superior_tactician
+	picture="Unit_PRU_Ziethen"
+	enable=yes
+}
+leader={ #NEW
+	id=54016
+	name="Heinrich August Friedrich Freiherr von Reitzenstein"
+	type=land
+	#33
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_SAX_Reitzenstein"
+	enable=yes
+}
+leader={
+	id=49106
+	name="von Heeringen"
+	type=sea
+	#11
+	maneuver=1
+	offensive=2
+	defensive=1
+	#add_trait=superior_tactician
+	picture="Unit_CMN_Admiral2"
+	enable=yes
+}
+
+leader={ #NEW
+	id=49107
+	name="Leopold Alexander von Wartensleben"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=1
+	picture="Unit_PRU_General1"
+	enable=yes
+}
+leader={ #NEW
+	id=49108
+	name="Johann Ernst von Kunheim"
+	type=land
+	maneuver=3
+	offensive=3
+	defensive=2
+	picture="Unit_PRU_General1"
+	enable=yes
+}
+leader={ #NEW
+	id=49109
+	name="Wolfgang Moritz von Prittwitz"
+	type=land
+	maneuver=1
+	offensive=1
+	defensive=4
+	picture="Unit_PRU_General1"
+	enable=yes
+}
+leader={ #NEW
+	id=49110
+	name="Julius von Grawert"
+	type=land
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_PRU_General1"
+	enable=yes
+}
+leader={ #NEW
+	id=49111
+	name="Christian Ludwig von Winning"
+	type=land
+	maneuver=3
+	offensive=3
+	defensive=4
+	picture="Unit_PRU_General1"
+	enable=yes
+}
+leader={ #NEW
+	id=49112
+	name="Gebhard Leberecht von Blücher"
+	type=land
+	maneuver=4
+	offensive=3
+	defensive=1
+	picture="Unit_PRU_General1"
+	enable=yes
+}
+leader={ #NEW
+	id=49113
+	name="August Neidhardt von Gneisenau"
+	type=land
+	maneuver=2
+	offensive=2
+	defensive=4
+	picture="Unit_PRU_General1"
+	enable=yes
+}
+leader={ #NEW
+	id=49114
+	name="August Hiller von Gaertringen"
+	type=land
+	maneuver=1
+	offensive=1
+	defensive=1
+	picture="Unit_PRU_General1"
+	enable=yes
+}

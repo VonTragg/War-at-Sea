@@ -1,0 +1,1842 @@
+# Russia 1805
+# Setup
+
+# Army
+
+army = {
+	name = "Russian Army"
+	location = "Vyborg"
+	leader = "Alexander I"
+	
+	reserves = {
+		name = "Rossya Armiya Train 1"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Rossya Armiya Train 1"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Anikeev Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Imperial Guard"
+	location = "Kronshtadt"
+	leader = "Grand Duke Constantine Pavlovich"
+
+	flank_leader = {
+		leader = "Nickolay Ivanovich Depreradovich"
+		flank = left
+	}
+	
+	left = {
+		name = "Depreradovich Brigade"
+		type = RUS_Guard_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Lobanov Brigade"
+		type = RUS_Guard_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "7th & 8th Light Battery"
+		type = RUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Guillaume Emmanuel de Saint-Priest"
+		flank = center
+	}
+	
+	center = {
+		name = "2nd Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Jankovich"
+		type = RUS_Guard_Light_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Ivanovich"
+		type = RUS_Guard_Heavy_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Guard Horse Battery"
+		type = RUS_Guard_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Guard Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "S-Peterburskaya"
+	location = "Sankt-Peterburg"
+	leader = "Pyotr Ivanovich Bagration"
+
+	left = {
+		name = "Kerbits Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Sedmoratski Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Andrey Ivanovich Gorchakov"
+		flank = center
+	}
+	
+	center = {
+		name = "Shcherbatov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Gorchakov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Kornitski Brigade"
+		type = RUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "1st Light Battery"
+		type = RUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "1st Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "S-Peterburskaya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Ushakov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Liflandskaya"
+	location = "Riga"
+	leader = "Petr Christianovich Wittgenstein"
+	
+	flank_leader = {
+		leader = "Peter Kirillovich Essen III"
+		flank = left
+	}
+	
+	left = {
+		name = "Nechaev Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Essen Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Nikolay Mikhailovich Kamenski"
+		flank = center
+	}
+	
+	center = {
+		name = "Saken Brigade"
+		type = RUS_Grenadier_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "2nd Light Battery"
+		type = RUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "2nd Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Nikolay Tuchkov"
+		flank = right
+	}
+	
+	right = {
+		name = "Khotuntsev Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Tuchkov Brigade"
+		type = RUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Württemberg Brigade"
+		type = RUS_Cuirassiers_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Liflandskaya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Litovskaya"
+	location = "Vilna"
+	leader = "Leonty Leontievich Bennigsen"
+	
+	flank_leader = {
+		leader = "Yegor Meller-Zakomelsky"
+		flank = left
+	}
+	
+	left = {
+		name = "Bradke Brigade"
+		type = RUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Petrovski Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	left = {
+		name = "Bezobrazov Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Mikhail Fedotovich Kamenski"
+		flank = center
+	}
+	
+	center = {
+		name = "Palitsyn Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Kamenski Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	center = {
+		name = "3rd Light Battery"
+		type = RUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "3rd Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Fabian Gotthard von Steinheil"
+		flank = right
+	}
+	
+	right = {
+		name = "Korsakov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Ivelich Brigade"
+		type = RUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Kishinski Brigade"
+		type = RUS_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Glovenski Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "1st Horse Battery"
+		type = RUS_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Litovskaya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Brestskaya"
+	location = "Brest Litovsk"
+	leader = "Frederick Wilhelm Buxhowden"
+
+	flank_leader = {
+		leader = "Fedor Petrovich Uvarov"
+		flank = right
+	}
+	
+	flank_leader = {
+		leader = "Alexandre Louis Andrault de Langeron"
+		flank = center
+	}
+	
+	flank_leader = {
+		leader = "Mikhail Andreevich Miloradovich"
+		flank = left
+	}
+	
+	right = {
+		name = "Miloradovich Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Khomyakov Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+	
+	center = {
+		name = "Penitzki Brigade"
+		type = RUS_Uhlans_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Uvarov Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Lanzheron Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "4th Light Battery"
+		type = RUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "4th Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 0
+	}
+	
+	left = {
+		name = "4th Horse Battery"
+		type = RUS_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "5th Black Sea Brigade"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Engelgard Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Kozen Brigade"
+		type = RUS_Cuirassiers_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Miller Brigade"
+		type = RUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Ratiev Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2nd Horse Battery"
+		type = RUS_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brestskaya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Ukrainskaya"
+	location = "Nemirov"
+	leader = "Dmitri Sergeivich Dokhturov"
+
+	left = {
+		name = "Passek Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Tsorn Brigade"
+		type = RUS_Cuirassiers_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "5th Light Battery"
+		type = RUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Berkh Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "5th Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Liders Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Melissino Brigade"
+		type = RUS_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "1st Bug Brigade"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Nemirov Brigade"
+		type = RUS_Opolchenye_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Ukrainskaya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Dnestrovskaya"
+	location = "Odessa"
+	leader = "Mikhail Bogdanovich Barclay de Tolly"
+
+	flank_leader = {
+		leader = "Fedor Fedorovich Ertell"
+		flank = left
+	}
+	
+	left = {
+		name = "Lasunski Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Ertell Brigade"
+		type = RUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Fon-Brinken Brigade"
+		type = RUS_Cuirassiers_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Yesipov Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "4th Black Sea Brigade"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Maksheev Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	center = {
+		name = "Bakhmetev Brigade"
+		type = RUS_Grenadier_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Sukin Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "6th Light Battery"
+		type = RUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "6th Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Khitrov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Rozen Brigade"
+		type = RUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Chaplygin Brigade"
+		type = RUS_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Titov Brigade"
+		type = RUS_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "3rd Horse Battery"
+		type = RUS_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Odesskii Grecheskii Pekhotnyi"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Dnestrovskaya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "1st Black Sea Brigade"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Krymskaya"
+	location = "Sevastopol"
+	leader = "Karl Fedorovich Baggovut"
+	
+	left = {
+		name = "Mansurov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Mikhail Mikhailovich Borozdin"
+		flank = center
+	}
+	
+	center = {
+		name = "Borozdin Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	right = {
+		name = "Baggovut Brigade"
+		type = RUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Mikhelson Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "7th Light Battery"
+		type = RUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "7th Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2nd Black Sea Brigade"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Krymskaya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Black Sea Marine Brigade"
+		type = RUS_Marine_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "4th Black Sea Brigade"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Kavkazskaya"
+	location = "Rostov"
+	leader = "Michail Semenovich Vorontsov"
+	
+	left = {
+		name = "Gulyakov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}	
+	
+	left = {
+		name = "Shepelev Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Portnyagin Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Nickolay Nickolaevich Raevsky"
+		flank = center
+	}
+
+	center = {
+		name = "Stroganov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "8th Light Battery"
+		type = RUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "8th Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Egor Karlovich Sivers"
+		flank = right
+	}
+	
+	right = {
+		name = "Sivers Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Pushkin Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Shtempely Brigade"
+		type = RUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Kavkazskaya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "3rd Black Sea Brigade"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Kavkazskii Kazachi"
+		type = RUS_Cossacks_Brigade_1805
+	}
+
+	reserves = {
+		name = "Stavropolskii Kalmytski"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Smolenskaya"
+	location = "Smolensk"
+	leader = "Ivan Nikolaevich Essen I"
+
+	center = {
+		name = "Meklenburgski Brigade"
+		type = RUS_Grenadier_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Vimpfen Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Tinkov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Prshibyshevski Brigade"
+		type = RUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Prints Eugen Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Meller-Zakommelski Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "9th Light Battery"
+		type = RUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "9th Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Smolenskaya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Kievskaya"
+	location = "Kiev"
+	leader = "Alexander Petrovich Tormasov"
+
+	flank_leader = {
+		leader = "Alexander Voinov"
+		flank = left
+	}
+	
+	left = {
+		name = "Khomyakov Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Voinov Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Gangeblov rigade"
+		type = RUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Fertch Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Manteifel Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Malyshkin Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "10th Light Battery"
+		type = RUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "10th Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Zabolotski Brigade"
+		type = RUS_Cuirassiers_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Romodanovskii Brigade"
+		type = RUS_Cuirassiers_Brigade_1805
+		experience = 10
+	}
+	
+	right = {
+		name = "Palen Brigade"
+		type = RUS_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Borchugov Brigade"
+		type = RUS_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Kievskaya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Moskovskaya"
+	location = "Moskva"
+	
+	flank_leader = {
+		leader = "Mikhail Illarionovich Golenishchev-Kutuzov"
+		flank = left
+	}
+	
+	left = {
+		name = "Baklanovski Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Alexey Petrovich Yermolov"
+		flank = center
+	}
+	
+	center = {
+		name = "Nasledski Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Yermolov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Kashkin Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "11th Light Battery"
+		type = RUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "11th Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Joseph Kornilovich O'Rourke"
+		flank = right
+	}
+	
+	right = {
+		name = "Bykov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Dmitriy Vladimirovich Golitsyn"
+		flank = reserves
+	}
+	
+	reserves = {
+		name = "Golitsyn Brigade"
+		type = RUS_Cuirassiers_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Moskovskaya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Sibirskaya"
+	location = "Uralsk"
+	leader = "Illarion Vasilievich Vasilchikov"
+	
+	left = {
+		name = "4th Ural Brigade"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Tomsk Brigade"
+		type = RUS_Opolchenye_Brigade_1805
+		experience = 0
+	}
+	
+	center = {
+		name = "Lavrov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Kupfershmit Brigade"
+		type = RUS_Jaeger_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "13th Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 10
+	}
+	
+	center = {
+		name = "Tobolsk Brigade"
+		type = RUS_Opolchenye_Brigade_1805
+		experience = 0
+	}
+	
+	right = {
+		name = "5th Ural Brigade"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Irkutsk Brigade"
+		type = RUS_Opolchenye_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Sibirskaya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Skalon"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Alekseev Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Kharkov"
+	location = "Kharkov"
+	leader = "Alexander Ivanovich Kutaisov"
+
+	flank_leader = {
+		leader = "Matvey Ivanovich Platov"
+		flank = center
+	}
+
+	center = {
+		name = "Kutaisov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Yekaterinoslavskoe"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Uralskaya"
+	location = "Urals"
+
+	center = {
+		name = "Knorring Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "1st Ural Brigade"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "2nd Ural Brigade"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "3rd Ural Brigade"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Astrakhan"
+	location = "Astrakhan"
+	leader = "Akim Akimovich Karpov"
+
+	left = {
+		name = "Orenburgskii Kazachi"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Orenburg Brigade"
+		type = RUS_Opolchenye_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Orenburgskaya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+	
+	left = {
+		name = "Verderevski Brigade"
+		type = RUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "1-i and 2-i Nagaiskie"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Corfu Garnizon"
+	location = "Corfu"
+
+	left = {
+		name = "Mediterranean Marine Brigade"
+		type = RUS_Marine_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Legion of Riflemen"
+		type = RUS_Marine_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Septinsular Militia"
+		type = GRK_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Macedonian Legion"
+		type = GRK_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Backolz Pos. Art."
+		type = RUS_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Corfu Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Georgia Expedition"
+	location = "Tiflis"
+	leader = "Ivan Vasylievich Gudovich"
+
+	center = {
+		name = "Bakhmetev Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Pevtsov Brigade"
+		type = RUS_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Voevodski Brigade"
+		type = RUS_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "12th Position Battery"
+		type = RUS_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Giorgya Train"
+		type = RUS_Supply_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "5th Black Sea Brigade"
+		type = RUS_Cossacks_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Baltic Fleet"
+	location = "Sankt-Peterburg"
+	leader = "Fedor Fedorovich Ushakov"
+
+	squadron = {
+		name = "Rostislav Sq."
+		type = RUS_First_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Rafail Sq."
+		type = RUS_Second_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "S. Elena Sq."
+		type = RUS_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Gleb Sq."
+		type = RUS_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Aleksej Sq."
+		type = RUS_Third_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Petr Sq."
+		type = RUS_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Venus Sq."
+		type = RUS_Frigate_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Narva Sq."
+		type = RUS_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Revel Sq."
+		type = RUS_Frigate_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "Avtroil Sq."
+		type = RUS_Frigate_1805
+		experience = 0
+	}
+}
+
+navy = {
+	name = "Black Sea Fleet"
+	location = "Sevastopol"
+	leader = "Jean-Baptiste Prévot de Sansac"
+
+	squadron = {
+		name = "Yagudiil Sq."
+		type = RUS_First_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "S. Paraskeva Sq."
+		type = RUS_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "S. Mikhail Sq."
+		type = RUS_Third_Rank_SOL_1805
+		experience = 0
+	}
+
+
+	squadron = {
+		name = "Emmanuil Sq."
+		type = RUS_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Emmanuil Sq."
+		type = RUS_Frigate_1805
+		experience = 10
+	}
+
+}
+
+navy = {
+	name = "Adriatic Fleet"
+	location = "Corfu"
+	leader = "Aleksandr Andreevich Sorokin"
+
+	squadron = {
+		name = "Voin Sq."
+		type = RUS_Frigate_1805
+		experience = 30
+	}
+
+}
+
+navy = {
+	name = "Russian Transport Fleet"
+	location = "Sankt-Peterburg"
+	
+	squadron = {
+		name = "Adriatic Transport Sq."
+		type = RUS_Troop_Transport_1805
+		experience = 10
+	}
+	
+	squadron = {
+		name = "Black Sea Transport Sq."
+		type = RUS_Troop_Transport_1805
+		experience = 0
+	}
+	
+	squadron = {
+		name = "Baltic Transport Sq."
+		type = RUS_Troop_Transport_1805
+		experience = 0
+	}
+}
+
+# Garrisons
+
+garrison_unit = {
+	name = "Riga Garnizon"
+	location = "Riga"
+
+	reserves = {
+		name = "Riga Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Riga Batteries"
+		type = RUS_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Narva Garnizon"
+	location = "Narva"
+
+	reserves = {
+		name = "Narva Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Narva Batteries"
+		type = RUS_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Kronstad Garnizon"
+	location = "Kronshtadt"
+
+	reserves = {
+		name = "Kronshtadtskii"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Kronstad Batteries"
+		type = RUS_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Sankt-Peterburg Garnizon"
+	location = "Sankt-Peterburg"
+	leader = "Peter Aleksandrovich Tolstoy"
+
+	reserves = {
+		name = "Sankt-Peterburg Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Sankt-Peterburg Batteries"
+		type = RUS_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Ochakov Garnizon"
+	location = "Ochakov"
+
+	reserves = {
+		name = "Ochakov Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Ochakov Batteries"
+		type = RUS_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Sevastopol Garnizon"
+	location = "Sevastopol"
+
+	reserves = {
+		name = "Sevastopol Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Sevastopol Batteries"
+		type = RUS_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Brest Litovsk Garnizon"
+	location = "Brest Litovsk"
+
+	reserves = {
+		name = "Brest Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brest Batteries"
+		type = RUS_Artillery_Brigade_1805
+		experience = 10
+	}
+}
+
+garrison_unit = {
+	name = "Novgorod Garnizon"
+	location = "Novgorod"
+
+	reserves = {
+		name = "Novogorod Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Pskov Garnizon"
+	location = "Pskov"
+
+	reserves = {
+		name = "Pskov Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Revel Garnizon"
+	location = "Revel"
+
+	reserves = {
+		name = "Revel Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Pernov Garnizon"
+	location = "Pernov"
+
+	reserves = {
+		name = "Pernov Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Dünamunde Garnizon"
+	location = "Ust Dvinsk"
+
+	reserves = {
+		name = "Dünamunde Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 10
+	}
+}
+
+garrison_unit = {
+	name = "Arensburg Garnizon"
+	location = "Ossel"
+
+	reserves = {
+		name = "Arensburg Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Kerch Garnizon"
+	location = "Kertch"
+
+	reserves = {
+		name = "Kertch Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Akthiar Garnizon"
+	location = "Kertch"
+
+	reserves = {
+		name = "Akhtiarsk Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Astrakhan Garnizon"
+	location = "Astrakhan"
+
+	reserves = {
+		name = "Astrakhanskii"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Tsaritsyn Garnizon"
+	location = "Tzaritsyn"
+
+	reserves = {
+		name = "Tsaritsynskii"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "St-Dimitrii Fortress Garnizon"
+	location = "Rostov"
+
+	reserves = {
+		name = "Saint Dimitri Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Azov Garnizon"
+	location = "Azov"
+
+	reserves = {
+		name = "Azov Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Taganrog Garnizon"
+	location = "Taganrog"
+
+	reserves = {
+		name = "Taganrog Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Smolensk Garnizon"
+	location = "Smolensk"
+
+	reserves = {
+		name = "Smolensk Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Vitebsk Garnizon"
+	location = "Vitebsk"
+
+	reserves = {
+		name = "Vitebsk Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Mogilev Garnizon"
+	location = "Mogilev"
+
+	reserves = {
+		name = "Mogilev Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+	}
+}
+
+garrison_unit = {
+	name = "Kiev Garnizon"
+	location = "Kiev"
+
+	reserves = {
+		name = "Kiev Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Moscow Garnizon"
+	location = "Moskva"
+
+	reserves = {
+		name = "Moscow Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Tver Garnizon"
+	location = "Tver"
+
+	reserves = {
+		name = "Tver Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Tambov Garnizon"
+	location = "Tambov"
+
+	reserves = {
+		name = "Tambov Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Voronezh Garnizon"
+	location = "Voronezh"
+
+	reserves = {
+		name = "Voronezh Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Saratov Garnizon"
+	location = "Saratov"
+
+	reserves = {
+		name = "Saratov Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Vladimir Garnizon"
+	location = "Vladimir"
+	leader = "Fabian Wilhelm von Osten-Sacken"
+
+	reserves = {
+		name = "Vladimir Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Nizhny Novgorod Garnizon"
+	location = "Nizhny Novgorod"
+
+	reserves = {
+		name = "Nizhny Novgorod Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Belebey Garnizon"
+	location = "Belebey"
+
+	reserves = {
+		name = "Belebey Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Orenburg Garnizon"
+	location = "Guriev"
+
+	reserves = {
+		name = "Orenburg Garnizon Battalion"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Ural Fortress Garnizon"
+	location = "Urals"
+
+	reserves = {
+		name = "Kizil and Troitsk Fortress"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Verkhne-Uralsk Fortress"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Sibir Fortresses"
+	location = "Uralsk"
+
+	reserves = {
+		name = "St-Peter Fortress"
+		type = RUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+# End of File

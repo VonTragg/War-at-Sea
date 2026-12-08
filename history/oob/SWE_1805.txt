@@ -1,0 +1,490 @@
+# Sweden 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+HRE = { military_access = yes }
+MEK = { military_access = yes }
+
+
+# Army 
+army = {
+	name = "Kungliga Svenska Armén"
+	location = "Stockholm"
+	leader = "Gustav IV Adolph"
+
+	left = {
+		name = "Schutzenheim's Brigad"
+		type = SWE_Guard_Brigade_1805
+		experience  = 1
+	}
+
+	left = {
+		name = "Dalgöta Brigaden"
+		type = SWE_Infantry_Brigade_1805
+	}
+
+	left = {
+		name = "Cardell's Brigad"
+		type = SWE_Infantry_Brigade_1805
+	}
+
+	center = {
+		name = "Reuterfkiold's Brigad"
+		type = SWE_Infantry_Brigade_1805
+	}
+
+	center = {
+		name = "Skjöldebrand's Brigad"
+		type = SWE_Cavalry_Brigade_1805
+	}
+
+	center = {
+		name = "1st Division Art."
+		type = SWE_Artillery_Brigade_1805
+	}
+
+	right = {
+		name = "Brandstorm Brigaden"
+		type = SWE_Infantry_Brigade_1805
+	}
+
+	right = {
+		name = "Posse's Brigad"
+		type = SWE_Infantry_Brigade_1805
+	}
+
+	right = {
+		name = "Boize Brigaden"
+		type = SWE_Infantry_Brigade_1805
+	}
+
+	reserves = {
+		name = "Sandels' Brigade"
+		type = SWE_Cavalry_Brigade_1805
+	}
+
+	reserves = {
+		name = "2nd Division Art."
+		type = SWE_Artillery_Brigade_1805
+	}
+
+	reserves = {
+		name = "KSA Train"
+		type = SWE_Supply_Brigade_1805
+	}
+}
+
+army = {
+	name = "Skånska Kåren"
+	location = "Malmö"
+	leader = "Georg Adlersparre"
+
+	left = {
+		name = "Erlansson's Brigad"
+		type = SWE_Infantry_Brigade_1805
+	}
+
+	left = {
+		name = "Witte's Brigad"
+		type = SWE_Infantry_Brigade_1805
+	}
+
+	center = {
+		name = "Jonborg Brigaden"
+		type = SWE_Infantry_Brigade_1805
+	}
+
+	center = {
+		name = "Skånska Brigaden"
+		type = SWE_Cavalry_Brigade_1805
+	}
+
+	right = {
+		name = "Skånska Artilleriet"
+		type = SWE_Artillery_Brigade_1805
+	}
+
+	right = {
+		name = "Skåne Train 1"
+		type = SWE_Supply_Brigade_1805
+	}
+}
+
+army = {
+	name = "Finland Corps"
+	location = "Sveaborg"
+	leader = "Karl Nathanael af Klercker"
+
+	#New Flank Leader
+	flank_leader = {
+		leader = "Georg Carl von Döbeln"
+		flank = left
+	}
+	
+	left = {
+		name = "Nyland's Brigaden"
+		type = SWE_Dragoon_Brigade_1805
+	}
+
+	left = {
+		name = "Åbo Brigad"
+		type = SWE_Dragoon_Brigade_1805
+	}
+
+	#New Flank Leader
+	flank_leader = {
+		leader = "Carl Johan Adlercreutz"
+		flank = center
+	}
+	
+	center = {
+		name = "Tavastehus Brigad"
+		type = SWE_Infantry_Brigade_1805
+	}
+
+	center = {
+		name = "Aldercreutz Brigad"
+		type = SWE_Dragoon_Brigade_1805
+	}
+
+	#New Flank Leader
+	flank_leader = {
+		leader = "Wilhelm Mauritz Klingspor"
+		flank = Right
+	}
+	
+	right = {
+		name = "Savolaks' Brigad"
+		type = SWE_Dragoon_Brigade_1805
+	}
+
+	right = {
+		name = "Nummer's Brigad"
+		type = SWE_Infantry_Brigade_1805
+	}
+
+	reserves = {
+		name = "Finska Artilleriet"
+		type = SWE_Artillery_Brigade_1805
+	}
+
+	reserves = {
+		name = "Finska Supply Train 1"
+		type = SWE_Supply_Brigade_1805
+	}
+}
+
+army = {
+	name = "Pommeranian Corps"
+	location = "Stralsund"
+	leader = "Kurt von Stedingk"
+
+	left = {
+		name = "1:a Infanteri Brigaden"
+		type = SWE_Guard_Brigade_1805
+	}
+	
+	left = {
+		name = "2:a Infanteri Brigaden"
+		type = SWE_Guard_Brigade_1805
+	}
+
+	#New Flank Leader
+	flank_leader = {
+		leader = "Gustav Mauritz Armfelt"
+		flank = center
+	}
+	
+	center = {
+		name = "3:e Infanteri Brigaden"
+		type = SWE_Infantry_Brigade_1805
+	}
+
+	center = {
+		name = "4:e Infanteri Brigaden"
+		type = SWE_Infantry_Brigade_1805
+	}
+
+	right = {
+		name = "Pommerska Artilleriet"
+		type = SWE_Artillery_Brigade_1805
+	}
+
+	right = {
+		name = "Kavalleri Brigaden"
+		type = SWE_Cavalry_Brigade_1805
+	}
+
+	reserves = {
+		name = "Pommerska Train 1"
+		type = SWE_Supply_Brigade_1805
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Svenska Flottan"
+	location = "Stockholm"
+	leader = "Johan af Puke"
+
+	squadron = {
+		name = "Konung Gustaf IV Adolf Sq."
+		type = SWE_Third_Rank_SOL_1805
+		experience  = 30
+	}
+
+	squadron = {
+		name = "Konung Adolf Fredrik Sq."
+		type = SWE_Third_Rank_SOL_1805
+		experience  = 20
+	}
+
+	squadron = {
+		name = "Konung Gustav III Sq."
+		type = SWE_Third_Rank_SOL_1805
+		experience  = 10
+	}
+
+	squadron = {
+		name = "Södermanland Sq."
+		type = SWE_Frigate_1805
+		experience  = 10
+	}
+}
+
+navy = {
+	name = "Sveaborg Flottan"
+	location = "Sveaborg"
+	leader = "Klas Hjelmstjerna"
+
+	squadron = {
+		name = "Tapperheten Sq."
+		type = SWE_Third_Rank_SOL_1805
+		experience  = 10
+	}
+	squadron = {
+		name = "Af Chapman Sq."
+		type = SWE_Frigate_1805
+		experience  = 10
+	}
+}
+
+navy = {
+	name = "Galär Flottan"
+	location = "Sveaborg"
+	leader = "Olof Rudolf Cederström"
+
+	squadron = {
+		name = "Ingeborg Sq."
+		type = SWE_Xebec_1805
+		experience  = 20
+	}
+	squadron = {
+		name = "Torborg Sq."
+		type = SWE_Xebec_1805
+		experience  = 10
+	}
+	squadron = {
+		name = "1st Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 30
+	}
+	squadron = {
+		name = "2nd Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 30
+	}
+	squadron = {
+		name = "3rd Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 20
+	}
+	squadron = {
+		name = "4th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 20
+	}
+	squadron = {
+		name = "5th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 10
+	}
+	squadron = {
+		name = "6th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 10
+	}
+	squadron = {
+		name = "7th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 0
+	}
+	squadron = {
+		name = "8th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 0
+	}
+	squadron = {
+		name = "9th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 0
+	}
+	squadron = {
+		name = "10th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 0
+	}
+	squadron = {
+		name = "11th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 10
+	}
+	squadron = {
+		name = "12th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 10
+	}
+	squadron = {
+		name = "13th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 10
+	}
+	squadron = {
+		name = "14th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 10
+	}
+	squadron = {
+		name = "15th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 10
+	}
+	squadron = {
+		name = "16th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 10
+	}
+	squadron = {
+		name = "17th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 10
+	}
+	squadron = {
+		name = "18th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 10
+	}
+	squadron = {
+		name = "19th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 10
+	}
+	squadron = {
+		name = "20th Kust Sq."
+		type = SWE_Galley_1805
+		experience  = 10
+	}
+}
+
+navy = {
+	name = "Karlskrona Flottan"
+	location = "Karlskrona"
+	
+	squadron = {
+		name = "Jarramas Sq."
+		type = SWE_Frigate_1805
+		experience  = 20
+	}
+
+	squadron = {
+		name = "OdenSq."
+		type = SWE_Frigate_1805
+		experience  = 10
+	}
+
+}
+
+navy = {
+	name = "Svensk Transport"
+	location = "Stockholm"
+	
+	squadron = {
+		name = "1st Transport Sq."
+		type = SWE_Troop_Transport_1805
+		experience  = 10
+	}
+}
+
+# Garrisons
+
+garrison_unit = {
+	name = "Stralsund Garrison"
+	location = "Stralsund"
+	leader = "Wilhelm Malte I"
+
+	reserves = {
+		name = "Stralsund Rgt"
+		type = SWE_Fortress_Line_Brigade_1805
+	}
+
+	reserves = {
+		name = "Stralsund Batteries"
+		type = SWE_Fortress_Coastal_Brigade_1805
+	}
+}
+
+garrison_unit = {
+	name = "Stockholm Garrison"
+	location = "Stockholm"
+
+	reserves = {
+		name = "Stockholm Rgt"
+		type = SWE_Fortress_Line_Brigade_1805
+	}
+
+	reserves = {
+		name = "Stockholm Gar."
+		type = SWE_Fortress_Militia_Brigade_1805
+	}
+
+	reserves = {
+		name = "Stockholm Batteries"
+		type = SWE_Fortress_Coastal_Brigade_1805
+	}
+}
+
+garrison_unit = {
+	name = "Karlskrona Garrison"
+	location = "Karlskrona"
+
+	reserves = {
+		name = "Karlskrona Gar."
+		type = SWE_Fortress_Militia_Brigade_1805
+	}
+
+	reserves = {
+		name = "Karlskrona Batteries"
+		type = SWE_Fortress_Coastal_Brigade_1805
+	}
+}
+
+garrison_unit = {
+	name = "Sveaborg Garrison"
+	location = "Sveaborg"
+	leader = "Carl Olof Cronstedt"
+
+	reserves = {
+		name = "Sveaborg Rgt"
+		type = SWE_Fortress_Line_Brigade_1805
+	}
+
+	reserves = {
+		name = "Sveaborg Gar."
+		type = SWE_Fortress_Militia_Brigade_1805
+	}
+
+	reserves = {
+		name = "Sveaborg Batteries"
+		type = SWE_Fortress_Coastal_Brigade_1805
+	}
+}

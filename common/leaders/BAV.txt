@@ -1,0 +1,123 @@
+leader={
+	id=15002
+	name="Bernhard von Deroy"
+	type=land
+	#45
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_BAV_Deroy"
+	enable=yes
+}
+leader={
+	id=15005
+	name="Ludwig von Bayern"
+	type=land
+	#35
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_BAV_Ludwig"
+	enable=yes
+}
+leader={
+	id=15013
+	name="Karl-Philipp von Wrede"
+	type=land
+	#3
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=infantryman
+	picture="Unit_BAV_Wrede"
+	enable=yes
+}
+leader={
+	id=15014
+	name="Christian von Zweibrücken"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=4
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=15015
+	name="Georg August zu Ysenburg"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=15016
+	name="Georg August Freiherr von Kinkel"
+	type=land
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+
+leader={
+	id=15017
+	name="Paul Graf von Mezanelli"
+	type=land
+	maneuver=4
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=15018
+	name="Franz Xaver Graf von Minucci"
+	type=land
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=15019
+	name="Clemens von Raglovich"
+	type=land
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+
+leader={
+	id=15020
+	name="Johann Nepomuk von Triva"
+	type=land
+	maneuver=3
+	offensive=1
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+
+leader={
+	id=15021
+	name="Friedrich von Preysing-Hohenaschau"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}

@@ -1,0 +1,59 @@
+#Country Name: Egypt - EGY
+
+color = { 109  221  0 }
+
+graphical_culture = muslimgfx
+
+#Starting
+land_dominance = 1327 #Suez
+land_dominance = 1334 #Cairo
+
+#Expansion East
+land_dominance = 1290 #Aleppo
+land_dominance = 1302 #Sam
+land_dominance = 1305 #Kudüs
+
+#Expansion West
+land_dominance = 2053 #Tunis
+land_dominance = 2070 #Tripoli
+land_dominance = 2079 #Benghazi
+land_dominance = 2085 #Darnah
+
+#Birthplace of the Sultan
+land_dominance = 980 #Tiran
+
+#Gateway to Europe
+land_dominance = 954 #Ragusa
+
+#Starting
+naval_dominance = 1337 #Damietta
+naval_dominance = 1339 #Alexandria
+
+#Expansion East
+naval_dominance = 1293 #Trablussam
+naval_dominance = 1300 #Akka
+
+#Puglian Sea
+naval_dominance = 380 #Taranto
+naval_dominance = 387 #Cagliari
+naval_dominance = 1083 #Corfu
+
+#Eastern Med
+naval_dominance = 2090 #Candia
+naval_dominance = 2092 #Rhodes
+naval_dominance = 2094 #Cyprus
+
+#Western Med
+naval_dominance = 196 #Palma
+
+
+army_names = { "Egyptian Army" }
+
+fleet_names = { "Egyptian Fleet" }
+
+ship_names = {
+	"Dhat Al Sawari" "Navarine" "Al Burullus" "El Suez" "Aboukir" "El Horreya" "El Kousseir" 
+	"Al Hadi" "Al Gatar" "Al Saddam" "Al Salam" "Najim al Zafir" "Al Nasser" "Domyat" "Rasheed"
+	"Al Meks" "Al Agami" "Antar" "Al Dikhila" "Al Iskandarani" "Alexandria" "Taba" "Sharm El-Sheikh" 
+	"Toushka" "Ramadan" "Khybar" "El Kadesseya" "El Yarmouk" "Badr" "Hetteen" "Safaga" "Abu El Ghosn" "Gharbeya" "Daqahleya" "Bahareya" "Sinai" "Assuit" "Aida" "Maryut" "Al Furat" "Al Nil" "Ekdu" "Atbarah" "Al Manzalla" "Aswan" "Giza" "Sohag" "El Fateh"
+}

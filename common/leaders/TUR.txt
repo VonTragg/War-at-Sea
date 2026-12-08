@@ -1,0 +1,328 @@
+leader={
+	id=63005
+	name="Ali Pasha"
+	type=land
+	#50
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_TUR_Ali"
+	enable=yes
+}
+leader={
+	id=63009
+	name="Omer Vrioni"
+	type=land
+	#17
+	maneuver=4
+	offensive=3
+	defensive=3
+	picture="Unit_TUR_Vrioni"
+	enable=yes
+}
+leader={
+	id=63010
+	name="Hursid Pasha"
+	type=land
+	#15
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_TUR_Hurshid"
+	enable=yes
+}
+leader={
+	id=63011
+	name="Ibrahim Bushat Pasha"
+	type=land
+	#14
+	maneuver=3
+	offensive=3
+	defensive=4
+	picture="Unit_TUR_Bushat"
+	enable=yes
+}
+leader={
+	id=63017
+	name="Sultan Mahmud II"
+	type=land
+	#1
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_Mahmut_II"
+	enable=no
+}
+leader={ 
+	id=63018
+	name="Muhammad Abu-Nabbut"
+	type=land
+	#20
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_Mahmut"
+	enable=yes
+}
+leader={
+	id=63023
+	name="Sultan Mustafa IV"
+	type=land
+	#1
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_Sultan_Mustafa_IV"
+	enable=no
+}
+leader={
+	id=63025
+	name="Sultan Selim III"
+	type=land
+	#1
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_Sultan_Selim_III"
+	enable=yes
+}
+leader={
+	id=63030
+	name="Kör Yusuf Ziyaüddin Pasha"
+	type=land
+	#3
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_GrandVizir"
+	enable=yes
+}
+leader={ #in Egypt
+	id=63035
+	name="Tusun Pasha"
+	type=land
+	maneuver=3
+	offensive=4
+	defensive=2
+	picture="Unit_TUR_General1"
+	enable=yes
+}
+leader={
+	id=63036
+	name="Koca Hüsrev Mehmed Pasha"
+	type=sea
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_Mehmed"
+	enable=yes
+}
+leader={
+	id=63037
+	name="Osman Gradašcevic"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=1
+	picture="Unit_TUR_Gradascevic"
+	enable=yes
+}
+leader={ 
+	id=63038
+	name="Mustafa Agha Barbar"
+	type=land
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_General2"
+	enable=yes
+}
+leader={
+	id=63039
+	name="Alemdar Mustafa Pasha"
+	type=land
+	maneuver=4
+	offensive=5
+	defensive=2
+	picture="Unit_TUR_Alemdar"
+	enable=yes
+}
+leader={
+	id=63040
+	name="Mahmud Dramali Pasha"
+	type=land
+	maneuver=2
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_Dramalis"
+	enable=yes
+}
+leader={
+	id=63032
+	name="Bekir Bey"
+	type=sea
+	#1
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_General3"
+	enable=yes
+}
+leader={
+	id=63034
+	name="Said Ali"
+	type=sea
+	#2
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_Said"
+	enable=yes
+}
+leader={
+	id=63046 #NEW
+	name="Bostancibashi Hafiz Ismail Pasha"
+	type=sea
+	#1
+	maneuver=3
+	offensive=2
+	defensive=3
+	picture="Unit_TUR_General4"
+	enable=yes
+}
+leader={
+	id=63047 #NEW
+	name="Haci Salih Pasha"
+	type=sea
+	#1
+	maneuver=3
+	offensive=3
+	defensive=2
+	picture="Unit_TUR_General5"
+	enable=yes
+}
+leader={
+	id=63048 #NEW
+	name="Haci Mehmed Pasha"
+	type=sea
+	#1
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_General2"
+	enable=yes
+}
+leader={ #New
+	id=63041
+	name="Sulejman Pasha Skopljak"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=3
+	picture="Unit_TUR_General6"
+	enable=yes
+}
+leader={ #New
+	id=63042
+	name="Mehmed-beg Kulenovic"
+	type=land
+	maneuver=3
+	offensive=4
+	defensive=2
+	picture="Unit_TUR_General7"
+	enable=yes
+}
+leader={ #New
+	id=63043
+	name="Hafiz Pasha"
+	type=land
+	maneuver=3
+	offensive=3
+	defensive=2
+	picture="Unit_TUR_General8"
+	enable=yes
+}
+leader={ #New
+	id=63044
+	name="Sinan Pasha Sijercic"
+	type=land
+	maneuver=2
+	offensive=3
+	defensive=3
+	picture="Unit_TUR_General9"
+	enable=yes
+}
+leader={ #New
+	id=63045
+	name="Aganlija Hussein Alemdar"
+	type=land
+	maneuver=2
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_General1"
+	enable=yes
+}
+leader={ #New
+	id=63049
+	name="Kadi Abdurrahman Pasha"
+	type=land
+	maneuver=3
+	offensive=3
+	defensive=2
+	picture="Unit_TUR_General2"
+	enable=yes
+}
+leader={ #New
+	id=63050
+	name="Osman Pasvan Oglu"
+	type=land
+	maneuver=2
+	offensive=3
+	defensive=2
+	picture="Unit_TUR_General3"
+	enable=yes
+}
+leader={ #New
+	id=63051
+	name="Tirsiniklioglu Ismail Aga"
+	type=land
+	maneuver=2
+	offensive=2
+	defensive=2
+	picture="Unit_TUR_General4"
+	enable=yes
+}
+leader={
+	id=63052 #NEW
+	name="Abdullah Ramiz Efendi"
+	type=sea
+	#1
+	maneuver=1
+	offensive=1
+	defensive=1
+	picture="Unit_TUR_General5"
+	enable=yes
+}
+leader={
+	id=63053 #NEW
+	name="Deli Abdullah Pasha"
+	type=sea
+	#1
+	maneuver=1
+	offensive=1
+	defensive=1
+	picture="Unit_TUR_General6"
+	enable=yes
+}
+leader={
+	id=63054 #NEW
+	name="Ibrahim Hilmi Pasha"
+	type=sea
+	#1
+	maneuver=1
+	offensive=1
+	defensive=1
+	picture="Unit_TUR_General7"
+	enable=yes
+}
+ 

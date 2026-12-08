@@ -1,0 +1,1504 @@
+# Britain 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+POR = { military_access = yes }
+
+# Setup 
+
+# Army 
+
+army = {
+	name = "English Home Army"
+	location = "Chatham" #Arras
+	leader = "Duke of York"
+
+	flank_leader = {
+		leader = "Sir Rowland Hill"
+		flank = left
+	}
+
+	left = {
+		name = "1st KGL Brigade"
+		type = GBR_KGL_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "1st Brigade"
+		type = GBR_Highlanders_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "2nd Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "3rd Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Williams Bty"
+		type = GBR_KGL_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Chatham HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "4th Brigade"
+		type = GBR_Rifles_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "6th Brigade"
+		type = GBR_Highlanders_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brome Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "3rd London Bde"
+		type = GBR_Militia_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "1st Household Brg."
+		type = GBR_Guard_Cavalry_Brigade_1805
+		experience = 20
+	}
+
+	center = {
+		name = "2nd Union Brigade"
+		type = GBR_Guard_Cavalry_Brigade_1805
+		experience = 20
+	}
+
+	center = {
+		name = "1st Light Brigade"
+		type = GBR_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "2nd Light Brigade"
+		type = GBR_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "3rd Light Brigade"
+		type = GBR_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Beane H. Bty Res."
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Ross H. Bty Res."
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Chatham Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Sir Henry Paget"
+		flank = right
+	}
+
+	right = {
+		name = "1st Guards Brigade"
+		type = GBR_Guard_Brigade_1805
+		experience = 20
+	}
+
+	right = {
+		name = "2nd Guards Brigade"
+		type = GBR_Guard_Brigade_1805
+		experience = 20
+	}
+
+	right = {
+		name = "Sandham Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Kuhlmann Bty IC"
+		type = GBR_KGL_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Thames Rifles"
+		type = GBR_Rifles_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "4th Light Brigade"
+		type = GBR_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Supply"
+		type = GBR_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Lindon's Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Harwich Force"
+	location = "Yarmouth"
+	leader = "Lord William Bentick"
+
+	left = {
+		name = "Anstruther's Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "5th Light Brigade"
+		type = GBR_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "3rd Guards Brigade"
+		type = GBR_Guard_Brigade_1805
+		experience = 20
+	}
+
+	center = {
+		name = "Croyford Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Acland's Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "4th Light Brigade"
+		type = GBR_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Essex Bde"
+		type = GBR_Militia_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Tielings Bty"
+		type = GBR_KGL_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Wessex Force"
+	location = "Worthing"
+	leader = "Sir George Murray"
+
+	left = {
+		name = "William's Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "7th Light Brigade"
+		type = GBR_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Hutchinson's Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Percy Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Curly's Brigade"
+		type = GBR_Highlanders_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "6th Light Brigade"
+		type = GBR_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Falkirk Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Wessex Bde"
+		type = GBR_Militia_Brigade_1805
+		experience = 10
+	}
+	
+	left = {
+		name = "Wessex HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Worthing Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Wessex Rifles"
+		type = GBR_Rifles_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Lancaster Force"
+	location = "Preston"
+	leader = "Sir Peregrine Maitland"
+
+	flank_leader = {
+		leader = "Alexander Mackenzie Fraser"
+		flank = center
+	}
+
+	left = {
+		name = "Thompson's Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "O'Sullivan Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Wayne's Brigade"
+		type = GBR_Highlanders_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Frasers Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "7th British Brigade"
+		type = GBR_Highlanders_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Reserve Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Stalwart Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "8th Light Brigade"
+		type = GBR_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Lancaster Bde"
+		type = GBR_Militia_Brigade_1805
+		experience = 10
+	}
+	
+	left = {
+		name = "Manchester HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Manchester Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Manchester Rifles"
+		type = GBR_Rifles_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "Manchester Militia"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Manchester Infantry"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Ireland Force"
+	location = "Dublin"
+	leader = "Sir William Erskine"
+
+	left = {
+		name = "Bentick's Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Ramsey Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Munster Bde"
+		type = GBR_Militia_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Waggon Train Ireland"
+		type = GBR_Supply_Brigade_1805
+		experience = 0
+	}
+	
+	left = {
+		name = "Ulster Bde"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Ulster HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Belfast Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Disposable Force"
+	location = "Cork"
+
+	left = {
+		name = "Craufurd's Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Fane's Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Hereford Bde"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "5th Bolton Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Renbows's Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Sympher Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "1st DG Brigade"
+		type = GBR_Guard_Cavalry_Brigade_1805
+		experience = 20
+	}
+
+	reserves = {
+		name = "Cavalry DF"
+		type = GBR_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Leinster Bde"
+		type = GBR_Militia_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Waggon Train DF"
+		type = GBR_Supply_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Limerick HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Limerick Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Scotland Force"
+	location = "Glasgow"
+	leader = "Earl of Dalhousie"
+
+	left = {
+		name = "1st Scotland Bde"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "2nd Scotland Bde"
+		type = GBR_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "3rd Scotland Bde"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "2nd DG Brigade"
+		type = GBR_Guard_Cavalry_Brigade_1805
+		experience = 20
+	}
+
+	reserves = {
+		name = "4th Scotland Bde"
+		type = GBR_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Williams Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Scotland Supply"
+		type = GBR_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Gibraltar Force"
+	location = "Gibraltar"
+	leader = "Sir Hew Dalrymple"
+
+	left = {
+		name = "2nd Gibraltar Bde"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "3rd Gibraltar Bde"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "4th Gibraltar Bde"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Nightingall's Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Lawson Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Gibraltar Supply"
+		type = GBR_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Malta Force"
+	location = "Valetta"
+
+	left = {
+		name = "1st Malta Bde"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "2nd Malta Bde"
+		type = GBR_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Malta Light Bde"
+		type = GBR_Rifles_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Malta Supply"
+		type = GBR_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Hull Divison"
+	location = "Hull"
+
+	left = {
+		name = "Hull HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Hull Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "York Rifles"
+		type = GBR_Rifles_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Knowles' Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 10
+	}
+	
+	left = {
+		name = "Leeds HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Leeds Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Leeds Rifles"
+		type = GBR_Rifles_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "James's Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Norwich Divison"
+	location = "Norwich"
+
+	reserves = {
+		name = "Norwich HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Norwich Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+	reserves = {
+		name = "Leicester HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Yarmouth Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Birmingham HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Birmingham Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Plymouth Divison"
+	location = "Plymouth"
+
+	left = {
+		name = "Cornwall HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Kent HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Sir John Moore"
+		flank = center
+	}
+
+	center = {
+		name = "Dover Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	center = {
+		name = "Exeter Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Cornwall Rifles"
+		type = GBR_Rifles_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Kent Rifles"
+		type = GBR_Rifles_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "Wales HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Cardiff Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Barry's Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "London Divison"
+	location = "London"
+
+	left = {
+		name = "Anglia HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "1st London Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "2nd London Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Anglia Rifles"
+		type = GBR_Rifles_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "London Rifles"
+		type = GBR_Rifles_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Gibbs's Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "McVeigh's Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "O'Leary's Bty"
+		type = GBR_Artillery_Brigade_1805
+		experience = 10
+	}
+	reserves = {
+		name = "Essex HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Colchester Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Channel Fleet"
+	location = "Dover"
+	leader = "Lord Keith"
+
+	squadron = {
+		name = "Formidable Sq."
+		type = GBR_Second_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "London Sq."
+		type = GBR_Second_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Carnatic Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Theseus Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Goliath Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Majestic Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Montague Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 20
+	}
+	squadron = {
+		name = "Crescent Sq."
+		type = GBR_Frigate_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Ethalion Sq."
+		type = GBR_Frigate_1805
+		experience = 10
+	}
+
+}
+
+navy = {
+	name = "Home Fleet"
+	location = "Yarmouth"
+	leader = "Sir John Jervis"
+
+	squadron = {
+		name = "Hibernia Sq."
+		type = GBR_First_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Caesar Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Gibraltar Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Achille Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Renown Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Repulse Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Africaine Sq."
+		type = GBR_Frigate_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Albacore Sq."
+		type = GBR_Frigate_1805
+		experience = 10
+	}
+
+}
+
+navy = {
+	name = "Medway Fleet"
+	location = "Cardiff"
+	leader = "Sir John Duckworth"
+
+	squadron = {
+		name = "Spencer Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Diomede Sq."
+		type = GBR_Fourth_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Diamond Sq."
+		type = GBR_Frigate_1805
+		experience = 20
+	}
+}
+
+navy = {
+	name = "Thames Fleet"
+	location = "London"
+	leader = "Samuel Sutton"
+
+	squadron = {
+		name = "Adamant Sq."
+		type = GBR_Fourth_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Latona Sq."
+		type = GBR_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Aigle Sq."
+		type = GBR_Frigate_1805
+		experience = 20
+	}
+}
+
+navy = {
+	name = "Portsmouth Fleet"
+	location = "Portsmouth"
+	leader = "Sir Edward Gardner"
+
+	squadron = {
+		name = "Juste Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Pompee  Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Bedford Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Cumberland Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Resolution Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Kent Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Glatton Sq."
+		type = GBR_Fourth_Rank_SOL_1805
+		experience = 30
+	}
+
+	squadron = {
+		name = "Bristol Sq."
+		type = GBR_Fourth_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Charon Sq."
+		type = GBR_Fourth_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Clyde Sq."
+		type = GBR_Frigate_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Tamar Sq."
+		type = GBR_Frigate_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Romulus Sq."
+		type = GBR_Frigate_1805
+		experience = 20
+	}
+}
+
+navy = {
+	name = "Irish Fleet"
+	location = "Cork"
+	leader = "Richard Strachan"
+
+	squadron = {
+		name = "Pomone Sq."
+		type = GBR_Frigate_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Nymphe Sq."
+		type = GBR_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Penelope Sq."
+		type = GBR_Frigate_1805
+		experience = 20
+	}
+}
+
+navy = {
+	name = "Atlantic Fleet"
+	location = "Plymouth"
+	leader = "Sir Robert Calder"
+
+	squadron = {
+		name = "Isis Sq."
+		type = GBR_Fourth_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Fisgard Sq."
+		type = GBR_Fourth_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Immortalite Sq."
+		type = GBR_Fourth_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Blonde Sq."
+		type = GBR_Frigate_1805
+		experience = 20
+	}
+}
+
+navy = {
+	name = "Mediterranean Fleet"
+	location = "Valetta"
+	leader = "Lord Horatio Nelson"
+
+	squadron = {
+		name = "Dreadnought Sq."
+		type = GBR_Second_Rank_SOL_1805
+		experience = 30
+	}	
+
+	squadron = {
+		name = "Bellerophon Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 30
+	}
+
+	squadron = {
+		name = "Leviathan Sq."
+		type = GBR_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Minotaur Sq."
+		type = GBR_First_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Prevoyant Sq."
+		type = GBR_Fourth_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Melpomene Sq."
+		type = GBR_Fourth_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Ambuscade Sq."
+		type = GBR_Frigate_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Imperieuse Sq."
+		type = GBR_Frigate_1805
+		experience = 20
+	}
+}
+
+navy = {
+	name = "British Transport Fleet"
+	location = "Dover"
+	
+	squadron = {
+		name = "13th Transport Sq."
+		type = GBR_Troop_Transport_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "14th Transport Sq."
+		type = GBR_Troop_Transport_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "6th Transport Sq."
+		type = GBR_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "12th Transport Sq."
+		type = GBR_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "7th Transport Sq."
+		type = GBR_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "8th Transport Sq."
+		type = GBR_Troop_Transport_1805
+		experience = 0
+	}
+	
+	squadron = {
+		name = "3rd Transport Sq."
+		type = GBR_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "4th Transport Sq."
+		type = GBR_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "5th Transport Sq."
+		type = GBR_Troop_Transport_1805
+		experience = 0
+	}
+	
+	squadron = {
+		name = "2nd Transport Sq."
+		type = GBR_Troop_Transport_1805
+		experience = 0
+	}
+	
+	squadron = {
+		name = "1st Transport Sq."
+		type = GBR_Troop_Transport_1805
+		experience = 0
+	}
+	
+	squadron = {
+		name = "15th Transport Sq."
+		type = GBR_Troop_Transport_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "16th Transport Sq."
+		type = GBR_Troop_Transport_1805
+		experience = 10
+	}
+}
+
+# Garrisons
+
+garrison_unit = {
+	name = "Cork Garrison"
+	location = "Cork"
+
+	reserves = {
+		name = "Leinster HG"
+		type = GBR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Dublin Garrison"
+	location = "Dublin"
+
+	reserves = {
+		name = "Dublin HG"
+		type = GBR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Munster Rifles"
+		type = GBR_Fortress_Line_Brigade_1805
+		experience = 10
+	}
+}
+
+garrison_unit = {
+	name = "Yarmouth Garrison"
+	location = "Yarmouth"
+
+	reserves = {
+		name = "East Anglia HG"
+		type = GBR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Yarmouth Brigade"
+		type = GBR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Edinburgh Garrison"
+	location = "Edinburgh"
+
+	reserves = {
+		name = "Scotland Bde"
+		type = GBR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Edinburgh HG"
+		type = GBR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Edinburgh Brigade"
+		type = GBR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Edinburgh Batteries"
+		type = GBR_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Edinburgh HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+	reserves = {
+		name = "Aberdeen Bde"
+		type = GBR_Militia_Brigade_1805
+		experience = 10
+	}
+	reserves = {
+		name = "Highlands Bde"
+		type = GBR_Militia_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "Newcastle HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Newcastle Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Carlisle HG"
+		type = GBR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Carlisle Brigade"
+		type = GBR_Infantry_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Plymouth Garrison"
+	location = "Plymouth"
+
+	reserves = {
+		name = "Plymouth HG"
+		type = GBR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Plymouth Batteries"
+		type = GBR_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Bristol Garrison"
+	location = "Bristol"
+
+	reserves = {
+		name = "Bristol HG"
+		type = GBR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Bristol Brigade"
+		type = GBR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Bristol Batteries"
+		type = GBR_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Portsmouth Garrison"
+	location = "Portsmouth"
+
+	reserves = {
+		name = "Portsmouth HG"
+		type = GBR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Portsmouth Batteries"
+		type = GBR_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Gibraltar Garrison"
+	location = "Gibraltar"
+
+	reserves = {
+		name = "Gibraltar Batteries"
+		type = GBR_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Valetta Garrison"
+	location = "Valetta"
+
+	reserves = {
+		name = "Valetta Brigade"
+		type = GBR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Valetta Batteries"
+		type = GBR_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+# End of File

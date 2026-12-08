@@ -1,0 +1,47 @@
+leader={
+	id=30001
+	name="Whilhelm von Dörnberg"
+	type=land
+	#45
+	maneuver=5
+	offensive=3
+	defensive=3
+	#add_trait=cavalryman
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=30002
+	name="Emil von Hessen"
+	type=land
+	#45
+	maneuver=5
+	offensive=3
+	defensive=3
+	#add_trait=cavalryman
+	picture="Unit_HES_Emil"
+	enable=yes
+}
+leader={
+	id=30003
+	name="Johann Georg von Schäffer-Bernstein"
+	type=land
+	#49
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=30004
+	name="Ludwig von Wurmb"
+	type=land
+	#80
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}

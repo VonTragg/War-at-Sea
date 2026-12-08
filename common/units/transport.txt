@@ -1,0 +1,25 @@
+transport_brigade = {
+	type = transport
+	transport = yes
+	build_cost = 35
+	build_cost_manpower = 60
+	build_time = 90
+	speed = 3.5
+	
+	attack_bombard = 5
+	attack_combat = 10
+	
+	defense_bombard = 10
+	defense_combat = 10
+	
+	rate_of_fire_bombard = 1
+	rate_of_fire_combat = 1
+
+	initiative_bombard = 3
+	initiative_combat = 5
+	
+	morale = 15
+	frontage = 0.75				#used for positioning cap in navies.
+
+	evasion = 5	
+}

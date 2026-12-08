@@ -1,0 +1,101 @@
+leader={
+	id=40001
+	name="Francesco di Borbone"
+	type=land
+	#40
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_NDS_Francesco"
+	enable=yes
+}
+leader={
+	id=40002
+	name="Leopoldo di Borbone"
+	type=land
+	#25
+	maneuver=4
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	picture="Unit_CMN_CavGeneral1"
+	enable=yes
+}
+leader={
+	id=40003
+	name="Conde Roger de Damas"
+	type=land
+	#17
+	maneuver=4
+	offensive=4
+	defensive=4
+	#add_trait=screener
+	#add_trait=skirmisher
+	picture="Unit_NDS_Damas"
+	enable=yes
+}
+leader={
+	id=40004
+	name="Ferdinando I"
+	type=land
+	#8
+	maneuver=2
+	offensive=3
+	defensive=3
+	#add_trait=dispirited_leader
+	#add_trait=over_cautious
+	picture="Unit_NDS_Ferdinando"
+	enable=yes
+}
+leader={
+	id=40007
+	name="Rosenheim"
+	type=land
+	#31
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=dispirited_leader
+	#add_trait=over_cautious
+	picture="Unit_NDS_Rosenheim"
+	enable=yes
+}
+leader={
+	id=40009
+	name="Sir John Acton"
+	type=sea
+	#45
+	maneuver=5
+	offensive=3
+	defensive=2
+	#add_trait=good_admin_army
+	#add_trait=seaman
+	picture="Unit_NDS_Acton"
+	enable=yes
+}
+leader={
+	id=40010
+	name="Michele Pezza"
+	type=army
+	#45
+	maneuver=5
+	offensive=2
+	defensive=1
+	#add_trait=good_admin_army
+	#add_trait=seaman
+	picture="Unit_NDS_FraDiavolo"
+	enable=yes
+}
+leader={
+	id=40010
+	name="Louis von Hesse-Philippsthal"
+	type=army
+	#45
+	maneuver=3
+	offensive=3
+	defensive=4
+	#add_trait=good_admin_army
+	#add_trait=seaman
+	picture="Unit_NDS_Philippsthal"
+	enable=yes
+}

@@ -1,0 +1,47 @@
+#Country Name: Sweden - SWE
+color = { 8  82  165 }
+
+graphical_culture = northerngfx
+
+#3 in the west
+land_dominance = 861 #Christiania
+land_dominance = 844 #Trondheim
+land_dominance = 522 #Kiel
+
+#4 in the south
+land_dominance = 536 #Stettin
+land_dominance = 783 #Warsaw
+land_dominance = 825 #Memel
+land_dominance = 817 #Augustow
+
+#4 in the east
+land_dominance = 937 #Viborg
+land_dominance = 1426 #Narva
+land_dominance = 1458 #Pskov
+
+#5 in the west.
+naval_dominance = 827 #Frederica
+naval_dominance = 837 #Köbenhavn
+naval_dominance = 847 #Bergen
+naval_dominance = 467 #Bremen
+
+#5 in the east
+naval_dominance = 525 #Lubeck
+naval_dominance = 801 #Danzig
+naval_dominance = 1397 #Riga
+naval_dominance = 1409 #Ossel
+naval_dominance = 1422 #Tallin
+naval_dominance = 1432 #Kronstadt
+
+ship_names = { 
+	"Prins Adolf Frederik" "Gotha Lejon" "Gustav III" "Wladislaff" "Konig Gustav IV" "Hertig Ferdinand" "Frederik Adolf" "Dristighet" "Riksenstander" "Rättuisan" "Ära" "Försigtighet" "Tapperheit" "Manlighet" "Konprins Gustav Adolf" "Gustav IV Adolf" "Fädernesland" "Frederika Amelia"
+	"Grip" "Uppland" "Bellona" "Diana" "Minerva" "Venus" "Camilla" "Froya" "Thetis" "Zemine" "Euridice" "Galathea" "Af Chapman" "Swart Orn" "Jarammas"  
+	"Prins Fredrik Adolph" "Konung Adolph Fredrik" "Konung Gustaf III" "Wasa" "Ömheten" "Stockholm" "Bremen" "Sophia" "Jägare" "Snaresvend"
+	"Trolle" "Ulla Fersen" "Hook" "Illerim" "Mercurius" "Phoenix" "Södermanland" "Falk" "Pommern" "Dygd"
+}
+
+army_names = { 
+	"Svenska Armén" "Finska Armén"
+}
+
+fleet_names = { "Svenska Flottan" }

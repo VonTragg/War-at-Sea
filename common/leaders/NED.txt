@@ -1,0 +1,105 @@
+leader={
+	id=41002
+	name="Louis Bonaparte"
+	type=land
+	#5
+	maneuver=3
+	offensive=2
+	defensive=1
+	#add_trait=charismatic
+	picture="Unit_NED_Louis"
+	enable=no
+}
+leader={
+	id=41009
+	name="Jean-Baptiste Dumonceau"
+	type=land
+	#78
+	maneuver=3
+	offensive=4
+	defensive=4
+	#add_trait=brave
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=41017
+	name="Julius van Zuylen van Nijevelt"
+	type=land
+	#78
+	maneuver=3
+	offensive=4
+	defensive=4
+	#add_trait=brave
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=41024
+	name="Eduard Douwes Dekker"
+	type=sea
+	#20
+	maneuver=5
+	offensive=3
+	defensive=3
+	picture="Unit_CMN_Admiral1"
+	enable=yes
+}
+leader={
+	id=41025
+	name="Andries Hartsinck"
+	type=sea
+	#15
+	maneuver=4
+	offensive=3
+	defensive=3
+	picture="Unit_CMN_Admiral1"
+	enable=yes
+}
+leader={
+	id=41026
+	name="Jan Hendrik Kinsberger"
+	type=sea
+	#18
+	maneuver=6
+	offensive=5
+	defensive=4
+	picture="Unit_NED_Kinsberger"
+	enable=yes
+}
+leader={
+	id=41027
+	name="Henri Ruysch"
+	type=sea
+	#52
+	maneuver=5
+	offensive=2
+	defensive=2
+	picture="Unit_NED_Ruysch"
+	enable=yes
+}
+leader={
+	id=41028
+	name="Carel Hendrik Verhuell"
+	type=sea
+	#25
+	maneuver=5
+	offensive=4
+	defensive=4
+	#add_trait=seaman
+	#add_trait=spotter_sea
+	picture="Unit_NED_Verhuell"
+	enable=yes
+}
+leader={
+	id=41029
+	name="Jan Willem De Winter"
+	type=sea
+	#2
+	maneuver=5
+	offensive=2
+	defensive=2
+	#add_trait=nulltrait
+	picture="Unit_NED_de_Winter"
+	enable=yes
+}

@@ -1,0 +1,60 @@
+# Piedmont-Sardinia 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+# setup 
+
+# Army 
+
+army = {
+	name = "Armata Sardegna"
+	location = "Cagliari"
+	leader = "Joseph Gerbaix de Sonnaz"
+
+	center = {
+		name = "Brigata di Guardia"
+		type = PIE_Guard_Brigade_1805
+		experience = 30
+	}
+
+	center = {
+		name = "Brigata di Cacciatori"
+		type = PIE_Cacciatori_Brigade_1805
+		experience = 0
+	}
+	center = {
+		name = "Brigata de Cavaleria"
+		type = PIE_Cavalry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Corpo Franco"
+		type = PIE_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy
+navy = {
+	name = "Mediterraneo Flota"
+	location = "Cagliari"
+
+	squadron = {
+		name = "Capitana Sq."
+		type = PIE_Galley_1805
+		experience = 10
+	}
+}
+navy = {
+	name = "Flota di Transporto"
+	location = "Cagliari"
+	squadron = {
+		name = "Transporto Sq."
+		type = PIE_Troop_Transport_1805
+		experience = 0
+	}
+}
+# Garrisons
+
+# End of file

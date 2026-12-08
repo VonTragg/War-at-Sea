@@ -1,0 +1,1154 @@
+# Austria 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+HRE = { military_access = yes }
+
+
+# Setup 
+
+# Army 
+
+
+army = {
+	name = "Bayerische Armee"
+	location = "Krems"
+	leader = "Karl Mack von Leiberich"
+
+	flank_leader = {
+		leader = "Ferdinand"
+		flank = center
+	}
+	
+	center = {
+		name = "B-A Nachschub 2"
+		type = AUS_Supply_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Johann von Klenau"
+		flank = right
+	}
+	
+	right = {
+		name = "IR 21 Gemmingen"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "B-A Nachschub 1"
+		type = AUS_Supply_Brigade_1805
+		experience = 0
+	}
+
+}
+
+army = {
+	name = "Wernek Korps"
+	location = "Linz"
+	leader = "Franz von Werneck"
+	
+	right = {
+		name = "Sticker"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Weidenfeld"
+		type = AUS_Elite_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Ignaz Gyulay von Maros-Németh"
+		flank = right
+	}
+	
+	right = {
+		name = "Hohenfeld"
+		type = AUS_Grenadier_Brigade_1805
+		experience = 10
+	}
+	
+	right = {
+		name = "O'Donnell"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Johann-Karl Kollowrath-Krakowsky"
+		flank = center
+	}
+	
+	center = {
+		name = "Aspre Reintende Bte"
+		type = AUS_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Auersperg"
+		type = AUS_Cuirassiers_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Speth"
+		type = AUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+	
+	center = {
+		name = "Liech. Leichte Inf."
+		type = AUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "von Schwarzenberg"
+		flank = left
+	}
+
+	left = {
+		name = "Fresnel Gre."
+		type = AUS_Grenadier_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Fresnel Cav."
+		type = AUS_Cuirassiers_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Aspre Leichte Inf."
+		type = AUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+	
+	left = {
+		name = "Mayer"
+		type = AUS_Grenadier_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Wernek Nachschub"
+		type = AUS_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Schwarzenberg Nachschub"
+		type = AUS_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Jellachich Korps"
+	location = "Ilz"
+	leader = "Franz von Jellachich de Buzin"
+
+	flank_leader = {
+		leader = "Johann von Riesch"
+		flank = center
+	}
+
+	left = {
+		name = "Ghenedegg"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Mecsery"
+		type = AUS_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Siccofanti"
+		type = AUS_Elite_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	left = {
+		name = "Rohan"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Ulm"
+		type = AUS_Elite_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Weber"
+		type = AUS_Elite_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	center = {
+		name = "Richter"
+		type = AUS_Elite_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Wolfskeel Gre."
+		type = AUS_Grenadier_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Wolfskeel Cav."
+		type = AUS_Cheveaux_Legers_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Auersperg"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Hermann"
+		type = AUS_Cuirassiers_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Auer"
+		type = AUS_Cuirassiers_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "Bayern Nachstub"
+		type = AUS_Supply_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Riesch Nachschub"
+		type = AUS_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Hesse Reitende Bte"
+		type = AUS_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Kienmayer"
+	location = "Wagram"
+	leader = "Michael von Kienmayer"
+	
+	left = {
+		name = "11. Husaren"
+		type = AUS_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Thelen Gre."
+		type = AUS_Grenadier_Brigade_1805
+		experience = 10
+	}
+
+	flank_leader = {
+		leader = "Johann de Frimont von Palota"
+		flank = center
+	}
+	
+	center = {
+		name = "IR 23 Wurzburg"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "3. Wien Bte"
+		type = AUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Thelen Inf."
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Hager Gre."
+		type = AUS_Grenadier_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Szekler Grenzer"
+		type = AUS_Jaeger_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "4. Wien Bte"
+		type = AUS_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "1. Kurassier"
+		type = AUS_Cuirassiers_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Caramelli"
+		type = AUS_Cuirassiers_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "1. Wien Bte"
+		type = AUS_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2. Wien Bte"
+		type = AUS_Artillery_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Hager Cav."
+		type = AUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "K. Reitende Bte"
+		type = AUS_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Stadtgarnison Ravensburg"
+	location = "Ravensburg"
+
+	left = {
+		name = "Vogel Inf."
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Zinzendorff Gre."
+		type = AUS_Grenadier_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Zinzendorff Inf."
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Spranger"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	center = {
+		name = "Ludwigs. Gar."
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Vogel Cav."
+		type = AUS_Cheveaux_Legers_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Memmingen Gar."
+		type = AUS_Elite_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "5. Kurassier"
+		type = AUS_Cuirassiers_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Osterreichisch Nachschubtruppe"
+	location = "Wiener Neustadt"
+	leader = "Maximilian von Merveldt"
+
+	left = {
+		name = "7. Grenzer R."
+		type = AUS_Grenzer_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "9. Grenzer R."
+		type = AUS_Grenzer_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "12. Grenzer R."
+		type = AUS_Grenzer_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "13. Grenzer R."
+		type = AUS_Grenzer_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "IR 10 Ansbach"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "16. Grenzer R."
+		type = AUS_Grenzer_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "17. Grenzer R."
+		type = AUS_Grenzer_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "1. Husaren"
+		type = AUS_Hussars_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Andreas O'Reilly"
+		flank = right
+	}
+	
+	right = {
+		name = "3. Chevauxleger"
+		type = AUS_Cheveaux_Legers_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "1. Dragoner"
+		type = AUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "4. Husaren"
+		type = AUS_Hussars_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "IR 27 Strassoldo"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Italienische Armee"
+	location = "Verona"
+	leader = "Karl von Österreich-Teschen"
+
+
+	flank_leader = {
+		leader = "Ferdinand von Bubna-Littitz"
+		flank = left
+	}
+
+	left = {
+		name = "Simbchen"
+		type = AUS_Elite_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	left = {
+		name = "Kottulinsky"
+		type = AUS_Elite_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Heinrich von Bellegarde"
+		flank = center
+	}
+
+	
+	center = {
+		name = "A-I Bte"
+		type = AUS_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "A-I Nachschub"
+		type = AUS_Supply_Brigade_1805
+		experience = 0
+	}
+	
+	center = {
+		name = "Sommariva"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Mihailovich"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Vincent Cav."
+		type = AUS_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Vincent Dra."
+		type = AUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+	
+	center = {
+		name = "Colloredo"
+		type = AUS_Grenadier_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Hilinger"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Siegenfeld"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 0
+	}
+	
+	right = {
+		name = "Lippa"
+		type = AUS_Grenadier_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "Hohenlohe"
+		type = AUS_Grenadier_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Koller"
+		type = AUS_Grenadier_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "Vincent Bte"
+		type = AUS_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Rechtsseitig Div."
+	location = "Padua"
+	leader = "Heinrich von Reuss-Plauen"
+
+	flank_leader = {
+		leader = "Johann Radetzky von Radetz"
+		flank = right
+	}
+	
+	right = {
+		name = "Radetzky Leichte Inf."
+		type = AUS_Grenzer_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Radetzky Cav."
+		type = AUS_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Walther Dra."
+		type = AUS_Dragoon_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Armand von Nordmann"
+		flank = center
+	}
+	
+	center = {
+		name = "Gavisini"
+		type = AUS_Elite_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Knesvich Inf."
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Kalnassy"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Walther Cav."
+		type = AUS_Uhlans_Brigade_1805
+		experience = 0
+	}
+	
+	left = {
+		name = "Knesvich Cav."
+		type = AUS_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Lowenberg"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 0
+	}
+	
+	left = {
+		name = "Nordmann Leichte Inf."
+		type = AUS_Jaeger_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Nordmann Cav."
+		type = AUS_Hussars_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Tirolerische Armee"
+	location = "Innsbruck"
+	leader = "Johann"
+
+	right = {
+		name = "Johnson"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Tirol Ldw"
+		type = AUS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Machen Bte"
+		type = AUS_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Johann von Chasteler de Courcelles"
+		flank = center
+	}
+
+	center = {
+		name = "Schauroth Gr."
+		type = AUS_Grenzer_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Schauroth Cav."
+		type = AUS_Cheveaux_Legers_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Lutz"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "von Vocht Bte"
+		type = AUS_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Dedowich"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Czock"
+		type = AUS_Line_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Tirolerisch Nachschub"
+		type = AUS_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Lauden Bty"
+		type = AUS_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Carlstädt-Otoschatzer"
+	location = "Karlstadt"
+
+	center = {
+		name = "7. Slavonian-Brod"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "10. Erste Banal - Glina"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "2. Carlstädt-Otoschatzer"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "3. Carlstädt-Oguliner"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "1. Carlstädt-Liccaner"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+	
+	center = {
+		name = "5. Warasdiner-Kreuzer"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "4. Carlstädt-Szluiner"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "8. Slavonian-Nowa Gradiska"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "11. Zweite Banal - Petrinja"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "6. Warasdiner-St. Georger"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Peterwardein Grenzer"
+	location = "Peterwardein"
+
+	center = {
+		name = "9. Slavonian-Peterwardein"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "12. Deutsch-Banater"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Temeschburg Grenzer"
+	location = "Temeschburg"
+
+	center = {
+		name = "13. Wallachisch-Illyrische"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "18. Czajkist battalion"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Walachische Grenzer 1"
+	location = "Karlsburg"
+
+	center = {
+		name = "14. Erste Szekler"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "16. Erste Walachische"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "15. Zweite Szekler"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Walachische Grenzer 2"
+	location = "Bistritz"
+
+	reserves = {
+		name = "17. Zweite Wallachishe"
+		type = AUS_Grenzer_Brigade_1805
+		experience = 10
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Adriatische Flotte"
+	location = "Trieste"
+
+	squadron = {
+		name = "1. Transport Schw."
+		type = AUS_Third_Rank_SOL_1805
+		experience = 10
+	}
+	squadron = {
+		name = "1. Transport Schw."
+		type = AUS_Frigate_1805
+		experience = 10
+	}
+}
+navy = {
+	name = "Transporte Flotte"
+	location = "Trieste"
+
+	squadron = {
+		name = "1. Transport Schw."
+		type = AUS_Troop_Transport_1805
+		experience = 10
+	}
+}
+
+# Garrisons
+
+garrison_unit = {
+	name = "Stadtgarnison Treviso"
+	location = "Treviso"
+
+	right = {
+		name = "IR 44 Bellegarde"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+	left = {
+		name = "Wetzel"
+		type = AUS_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Padua"
+	location = "Padua"
+
+	right = {
+		name = "IR Padua"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Stadt Art. Padua"
+		type = AUS_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Padua Nachschub"
+		type = AUS_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Venezia"
+	location = "Venezia"
+
+	center = {
+		name = "IR 5"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Küst Art. Venezia"
+		type = AUS_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+	center = {
+		name = "IR 13 Dubnitz"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "IR 61 St-Julien"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Ragusa"
+	location = "Ragusa"
+
+	center = {
+		name = "IR 4"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Küst Art. Ragusa"
+		type = AUS_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Karlsbad"
+	location = "Karlsbad"
+
+	reserves = {
+		name = "IR 7"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Königgrätz"
+	location = "Königgrätz"
+
+	reserves = {
+		name = "IR 9"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Pressburg"
+	location = "Pressburg"
+
+	reserves = {
+		name = "IR 10"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Olmutz"
+	location = "Olmutz"
+
+	reserves = {
+		name = "IR 8"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Salzburg"
+	location = "Salzburg"
+	leader = "Johann von Hiller"
+
+	reserves = {
+		name = "IR 11"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Linz"
+	location = "Linz"
+
+	reserves = {
+		name = "IR 12"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Esseg"
+	location = "Esseg"
+
+	reserves = {
+		name = "IR 13"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Peterwardein"
+	location = "Peterwardein"
+
+	reserves = {
+		name = "IR 14"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Ofen"
+	location = "Ofen"
+
+	reserves = {
+		name = "IR 15"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Temeschburg"
+	location = "Temeschburg"
+
+	reserves = {
+		name = "IR 16"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Karlsburg"
+	location = "Karlsburg"
+
+	reserves = {
+		name = "IR 17"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Kronstadt"
+	location = "Kronstadt"
+
+	reserves = {
+		name = "IR 18"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Zamosch"
+	location = "Zamosch"
+
+	reserves = {
+		name = "IR 6"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Stadtgarnison Cattaro"
+	location = "Ragusa" #Kotor
+
+	reserves = {
+		name = "IR 43 Thurn"
+		type = AUS_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+# End of File

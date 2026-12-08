@@ -1,0 +1,25 @@
+second_rank_sol = {
+	type = big_ship
+
+	build_cost = 150
+	build_cost_manpower = 725
+	build_time = 270
+	speed = 2.5
+		
+	attack_bombard = 100
+	attack_combat = 100
+	
+	defense_bombard = 50
+	defense_combat = 50
+	
+	rate_of_fire_bombard = 1
+	rate_of_fire_combat = 1
+
+	initiative_bombard = 3
+	initiative_combat = 2
+
+	morale = 40
+	frontage = 1				#used for positioning cap in navies.
+
+	evasion = 3
+}

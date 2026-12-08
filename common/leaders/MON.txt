@@ -1,0 +1,23 @@
+leader={
+	id=80001
+	name="Bogdan Vukov Nikolic"
+	type=land
+	#45
+	maneuver=4
+	offensive=3
+	defensive=3
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=80002
+	name="Petar I Petrovic Njegoš"
+	type=land
+	#45
+	maneuver=5
+	offensive=4
+	defensive=4
+	#add_trait=cavalryman
+	picture="Unit_MON_Petrovic"
+	enable=yes
+}

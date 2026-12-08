@@ -1,0 +1,131 @@
+# Kingdom of Two Scilies 1805
+
+# Setup
+
+# Army
+
+army = {
+	name = "Sicilian Army"
+	location = "Napoli"
+	leader = "Conde de Damas"
+
+	reserves = {
+		name = "AKN Train 1"
+		type = NDS_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Right Wing"
+	location = "Napoli"
+	leader = "Francesco di Borbone"
+
+	flank_leader = {
+		leader = "Leopoldo di Borbone"
+		flank = left
+	}
+
+	left = {
+		name = "Garda"
+		type = NDS_Guard_Brigade_1805
+		experience = 20
+	}
+
+	left = {
+		name = "Real Carolina"
+		type = NDS_Guard_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Swizzere"
+		type = NDS_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Real Cavalry"
+		type = NDS_Guard_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Left Wing"
+	location = "Napoli"
+	leader = "Francesco di Borbone"
+
+	left = {
+		name = "Principe Reale"
+		type = NDS_Infantry_Brigade_1805
+		experience = 20
+	}
+
+	left = {
+		name = "Reali Rgt."
+		type = NDS_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Albanese & Valdemone"
+		type = NDS_Cacciatori_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Artiglieria"
+		type = NDS_Artillery_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "2nd Cavalry Bg."
+		type = NDS_Cavalry_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Reserve"
+		type = NDS_Infantry_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Neapolitan Fleet"
+	location = "Napoli"
+
+	squadron = {
+		name = "Archimede Sq."
+		type = NDS_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Minerva Sq."
+		type = NDS_Frigate_1805
+		experience = 20
+	}
+	squadron = {
+		name = "Marina Sq."
+		type = NDS_Xebec_1805
+		experience = 20
+	}
+}
+
+navy = {
+	name = "Neapolitan Transport Fleet"
+	location = "Napoli"
+	
+	squadron = {
+		name = "1st Transport Sq."
+		type = NDS_Troop_Transport_1805
+		experience = 0
+	}
+}
+
+# End of file

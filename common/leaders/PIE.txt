@@ -1,0 +1,11 @@
+leader={
+	id=46001
+	name="Joseph Gerbaix de Sonnaz"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}

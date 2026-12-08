@@ -1,0 +1,205 @@
+# Portugal 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+# Setup 
+
+# Army 
+
+army = {
+	name = "Exército Real"
+	location = "Lisboa"
+	leader = "Príncipe João"
+
+	left = {
+		name = "2a Brigada Mista"
+		type = POR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "5a Brigada de Milicia"
+		type = POR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "7a Brigada de Milicia"
+		type = POR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Manuel Baccelar"
+		flank = center
+	}
+
+	center = {
+		name = "4a Brigada Mista"
+		type = POR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "1a Brigada Mista"
+		type = POR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "1a Brigada de Cavalaria"
+		type = POR_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "1a Brigada de Milicia"
+		type = POR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Francisco de Silveira"
+		flank = right
+	}
+
+	right = {
+		name = "5a Brigada Mista"
+		type = POR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "3a Brigada de Milicia"
+		type = POR_Militia_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Brigada de Logística"
+		type = POR_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Armada Real"
+	location = "Lisboa"
+	leader = "Manuel da Cunha Souto-Maior"
+
+	squadron = {
+		name = "Príncipe Real Sq."
+		type = POR_Second_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "A. de Albuquerque Sq."
+		type = POR_Second_Rank_SOL_1805
+		experience = 10
+	}
+	squadron = {
+		name = "São Sebastião Sq."
+		type = POR_Second_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "N.S. Necessidades Sq."
+		type = POR_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Lisboa Sq."
+		type = POR_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Porto Sq."
+		type = POR_Frigate_1805
+		experience = 10
+	}
+}
+
+navy = {
+	name = "Esquadra do Sul"
+	location = "Lagos"
+
+	squadron = {
+		name = "Vasco da Gama Sq."
+		type = POR_Second_Rank_SOL_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Costa de Caprica Sq."
+		type = POR_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Princesa Carlota Sq."
+		type = POR_Frigate_1805
+		experience = 10
+	}
+}
+
+navy = {
+	name = "Transporte Esquadrão"
+	location = "Lagos"
+	
+	squadron = {
+		name = "Príncipe de Beira Sq."
+		type = POR_Troop_Transport_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "1a Esq. de Transportes"
+		type = POR_Troop_Transport_1805
+		experience = 10
+	}
+}
+
+# Garrisons
+
+garrison_unit = {
+	name = "Garnison de Lisboa"
+	location = "Lisboa"
+
+	reserves = {
+		name = "Lisboa Gar."
+		type = POR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bia de Lisboa"
+		type = POR_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Elvas"
+	location = "Elvas"
+
+	reserves = {
+		name = "Elvas Gar."
+		type = POR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Almeida"
+	location = "Almeida"
+
+	reserves = {
+		name = "Almeida Gar."
+		type = POR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+# End of File

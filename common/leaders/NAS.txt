@@ -1,0 +1,11 @@
+leader={
+	id=39001
+	name="August von Kruse"
+	type=land
+	#88
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}

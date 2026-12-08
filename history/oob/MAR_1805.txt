@@ -1,0 +1,130 @@
+# Morroco 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+# setup 
+
+# Army 
+
+army = {
+	name = "Sultan du Maroc"
+	location = "Fes"
+	leader = "Moulay Slimane Ibn Mohammed"
+
+	center = {
+		name = "Mechouara"
+		type = MAR_Janissary_Brigade_1805
+		experience = 20
+	}
+}
+
+army = {
+	name = "Fes Makhzen"
+	location = "Fes"
+	leader = "Caïd El-Hakmaouï"
+
+	reserves = {
+		name = "Fes kh-ala"
+		type = MAR_Levy_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Tabor Tendja par"
+		type = MAR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Tabor Marrakech"
+		type = MAR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Tabor Rabat"
+		type = MAR_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Tabor Meknes"
+		type = MAR_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Derâa Makhzen"
+	location = "Ouarzazate"
+	leader = "Dahmane-es-Soueïdi"
+
+	reserves = {
+		name = "Tendja kh-ala"
+		type = MAR_Levy_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Tabor Beni Mellal"
+		type = MAR_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Morrocan Fleet"
+	location = "Tanger"
+	leader = "Caïd Ed-doukhan"
+
+	squadron = {
+		name = "Manoua Sq."
+		type = MAR_Frigate_1805
+		experience = 0
+	}
+	squadron = {
+		name = "Kaliouta Sq."
+		type = MAR_Xebec_1805
+		experience = 30
+	}
+
+	squadron = {
+		name = "Sala Sq."
+		type = MAR_Xebec_1805
+		experience = 20
+	}
+}
+navy = {
+	name = "Atlantic Fleet"
+	location = "Safi"
+
+	squadron = {
+		name = "Sari Sq."
+		type = MAR_Xebec_1805
+		experience = 30
+	}
+	squadron = {
+		name = "Khatir Sq."
+		type = MAR_Xebec_1805
+		experience = 20
+	}
+	squadron = {
+		name = "Shajae Sq."
+		type = MAR_Xebec_1805
+		experience = 10
+	}
+}
+navy = {
+	name = "Marrocan Transport"
+	location = "Tanger"
+	squadron = {
+		name = "El-Transporte Sq."
+		type = MAR_Troop_Transport_1805
+		experience = 0
+	}
+}
+# Garrisons
+
+# End of File

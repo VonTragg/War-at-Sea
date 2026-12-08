@@ -1,0 +1,1523 @@
+leader={
+	id=24004
+	name="Joseph Albert"
+	type=land
+	#62
+	maneuver=4
+	offensive=3
+	defensive=2
+	picture="Unit_FRA_Albert"
+	enable=yes
+}
+leader={
+	id=24014
+	name="Jean-Toussaint Arrighi de Casanova"
+	type=land
+	#66
+	maneuver=3
+	offensive=2
+	defensive=1
+	#add_trait=cavalryman
+	picture="Unit_FRA_Arrighi"
+	enable=yes
+}
+leader={
+	id=24017
+	name="Charles Augereau"
+	type=land
+	#16
+	maneuver=3
+	offensive=3
+	defensive=2
+	#add_trait=charismatic
+	picture="Unit_FRA_Augereau"
+	enable=yes
+}
+leader={
+	id=24023
+	name="Louis Baraguey d'Hilliers"
+	type=land
+	#42
+	maneuver=4
+	offensive=2
+	defensive=1
+	picture="Unit_FRA_BaragueyHilliers"
+	enable=yes
+}
+leader={
+	id=24028
+	name="Eugene de Beauharnais"
+	type=land
+	#9
+	maneuver=5
+	offensive=3
+	defensive=3
+	#add_trait=good_admin_army
+	picture="Unit_FRA_Beauharnais"
+	enable=yes
+}
+leader={
+	id=24031
+	name="Augustin Belliard"
+	type=land
+	#67
+	maneuver=4
+	offensive=3
+	defensive=2
+	#add_trait=cavalryman
+	picture="Unit_FRA_Belliard"
+	enable=yes
+}
+leader={
+	id=24033
+	name="Jean-Baptiste Bernadotte"
+	type=land
+	#10
+	maneuver=5
+	offensive=3
+	defensive=2
+	#add_trait=charismatic
+	picture="Unit_FRA_Bernadotte"
+	enable=yes
+}
+leader={
+	id=24035
+	name="Louis-Alexandre Berthier"
+	type=land
+	#6
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=dispersed_move
+	#add_trait=master_logistician
+	picture="Unit_FRA_Berthier"
+	enable=yes
+}
+leader={
+	id=24038
+	name="Henri Bertrand"
+	type=land
+	#69
+	maneuver=3
+	offensive=3
+	defensive=2
+	#add_trait=defensive_engineer
+	#add_trait=pontoneer
+	picture="Unit_FRA_Bertrand"
+	enable=yes
+}
+leader={
+	id=24039
+	name="Jean-Baptiste Bessières"
+	type=land
+	#11
+	maneuver=5
+	offensive=4
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=cavalryman
+	picture="Unit_FRA_Bessieres"
+	enable=yes
+}
+leader={
+	id=24044
+	name="Jérôme Bonaparte"
+	type=land
+	#27
+	maneuver=3
+	offensive=2
+	defensive=1
+	#add_trait=dispersed_move
+	#add_trait=seaman
+	picture="Unit_FRA_Jerome"
+	enable=no
+}
+leader={
+	id=24045
+	name="Louis Bonaparte"
+	type=land
+	#5
+	maneuver=3
+	offensive=2
+	defensive=1
+	#add_trait=charismatic
+	picture="Unit_FRA_Louis"
+	enable=no
+}
+leader={
+	id=24046
+	name="Napoleon Bonaparte"
+	type=land
+	#5
+	maneuver=6
+	offensive=6
+	defensive=6
+	#add_trait=genius_napoleon
+	#add_trait=beloved_by_army
+	picture="Unit_FRA_Bonaparte"
+	enable=no
+}
+leader={
+	id=24065
+	name="Guillaume Brune"
+	type=land
+	#18
+	maneuver=4
+	offensive=2
+	defensive=1
+	#add_trait=pillager_pop
+	picture="Unit_FRA_Brune"
+	enable=yes
+}
+leader={
+	id=24071
+	name="Jean-Baptiste Canclaux"
+	type=land
+	#75
+	maneuver=4
+	offensive=3
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=militiaman
+	picture="Unit_FRA_Canclaux"
+	enable=yes
+}
+leader={
+	id=24074
+	name="Lazare Carnot"
+	type=land
+	#43
+	maneuver=4
+	offensive=3
+	defensive=5
+	#add_trait=charismatic
+	#add_trait=siege_engineer
+	picture="Unit_FRA_Carnot"
+	enable=yes
+}
+leader={
+	id=24077
+	name="Jean-François Carteaux"
+	type=land
+	#76
+	maneuver=4
+	offensive=2
+	defensive=1
+	picture="Unit_FRA_Carteaux"
+	enable=yes
+}
+leader={
+	id=24082
+	name="Auguste-Jean de Caulaincourt"
+	type=land
+	#81
+	maneuver=5
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=hothead
+	picture="Unit_FRA_AJCaulaincourt"
+	enable=yes
+}
+leader={
+	id=24092
+	name="Henri Charpentier"
+	type=land
+	#63
+	maneuver=3
+	offensive=2
+	defensive=1
+	picture="Unit_FRA_Charpentier"
+	enable=yes
+}
+leader={
+	id=24096
+	name="Henry Clarke"
+	type=land
+	#44
+	maneuver=4
+	offensive=2
+	defensive=1
+	picture="Unit_FRA_Clarke"
+	enable=yes
+}
+leader={
+	id=24097
+	name="Bertrand Clauzel"
+	type=land
+	#45
+	maneuver=4
+	offensive=3
+	defensive=2
+	#add_trait=irregular_fighter
+	#add_trait=superior_tactician
+	picture="Unit_FRA_Clauzel"
+	enable=yes
+}
+leader={
+	id=24098
+	name="Claude Colaud"
+	type=land
+	#85
+	maneuver=4
+	offensive=2
+	defensive=1
+	#add_trait=irregular_fighter
+	picture="Unit_FRA_Colaud"
+	enable=yes
+}
+leader={
+	id=24100
+	name="Jean-Dominique Compans"
+	type=land
+	#68
+	maneuver=4
+	offensive=3
+	defensive=2
+	picture="Unit_FRA_Compans"
+	enable=yes
+}
+leader={
+	id=24114
+	name="Louis-Nicolas Davout"
+	type=land
+	#17
+	maneuver=6
+	offensive=5
+	defensive=5
+	#add_trait=superior_tactician
+	#add_trait=fire_discipline
+	picture="Unit_FRA_Davout"
+	enable=yes
+}
+leader={
+	id=24116
+	name="Charles Decaen"
+	type=land
+	#84
+	maneuver=4
+	offensive=3
+	defensive=2
+	#add_trait=colonial
+	#add_trait=good_admin_army
+	picture="Unit_FRA_Decaen"
+	enable=yes
+}
+leader={
+	id=24122
+	name="Henri Delaborde"
+	type=land
+	#88
+	maneuver=4
+	offensive=3
+	defensive=2
+	#add_trait=skirmisher
+	#add_trait=defensive_commander
+	picture="Unit_FRA_General1"
+	enable=yes
+}
+leader={
+	id=24130
+	name="Louis Desaix"
+	type=land
+	#2
+	maneuver=5
+	offensive=5
+	defensive=5
+	#add_trait=charismatic
+	#add_trait=very_fast_move
+	picture="Unit_FRA_Desaix"
+	enable=no
+}
+leader={
+	id=24137
+	name="Jan Dombrowski"
+	type=land
+	#64
+	maneuver=5
+	offensive=3
+	defensive=3
+	#add_trait=charismatic
+	#add_trait=good_admin_army
+	picture="Unit_FRA_Dombrowski"
+	enable=no
+}
+leader={
+	id=24140
+	name="Jean-Marie Dorsenne"
+	type=land
+	#65
+	maneuver=3
+	offensive=3
+	defensive=2
+	#add_trait=charismatic
+	#add_trait=fire_discipline
+	picture="Unit_FRA_Dorsenne"
+	enable=yes
+}
+leader={
+	id=24143
+	name="Jean-Baptiste Drouet"
+	type=land
+	#89
+	maneuver=4
+	offensive=4
+	defensive=3
+	picture="Unit_FRA_Drouet"
+	enable=yes
+}
+leader={
+	id=24144
+	name="François Drouot"
+	type=land
+	#80
+	maneuver=5
+	offensive=2
+	defensive=2
+	#add_trait=artillerist
+	#add_trait=master_logistician
+	picture="Unit_FRA_Drouot"
+	enable=yes
+}
+leader={
+	id=24148
+	name="Philibert Duhesme"
+	type=land
+	#79
+	maneuver=4
+	offensive=4
+	defensive=3
+	#add_trait=charismatic
+	#add_trait=infantryman
+	picture="Unit_FRA_Duhesme"
+	enable=yes
+}
+leader={
+	id=24153
+	name="Charles Dumouriez"
+	type=land
+	#41
+	maneuver=4
+	offensive=4
+	defensive=3
+	#add_trait=irregular_fighter
+	#add_trait=superior_tactician
+	picture="Unit_FRA_Dumouriez"
+	enable=yes
+}
+leader={
+	id=24156
+	name="Pierre Dupont de l'Etang"
+	type=land
+	#94
+	maneuver=5
+	offensive=3
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_FRA_Dupont"
+	enable=yes
+}
+leader={
+	id=24164
+	name="Charles d'Escorches de Sainte-Croix"
+	type=land
+	#70
+	maneuver=3
+	offensive=2
+	defensive=1
+	#add_trait=cavalryman
+	picture="Unit_FRA_Escorches"
+	enable=yes
+}
+leader={
+	id=24168
+	name="Rémy Exelmans"
+	type=land
+	#74
+	maneuver=5
+	offensive=1
+	defensive=1
+	#add_trait=cavalryman
+	#add_trait=very_fast_cavalryman
+	picture="Unit_FRA_Exelmans"
+	enable=yes
+}
+leader={
+	id=24172
+	name="Pierre Ferino"
+	type=land
+	#90
+	maneuver=4
+	offensive=2
+	defensive=1
+	picture="Unit_FRA_Ferino"
+	enable=yes
+}
+leader={
+	id=24189
+	name="Honoré Gazan"
+	type=land
+	#74
+	maneuver=5
+	offensive=4
+	defensive=3
+	picture="Unit_FRA_Gazan"
+	enable=yes
+}
+leader={
+	id=24192
+	name="Maurice Gérard"
+	type=land
+	#73
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_FRA_MGerard"
+	enable=yes
+}
+leader={
+	id=24194
+	name="Jean-Baptiste Girard"
+	type=land
+	#77
+	maneuver=3
+	offensive=3
+	defensive=2
+	#add_trait=charismatic
+	picture="Unit_FRA_Girard"
+	enable=yes
+}
+leader={
+	id=24200
+	name="Laurent Gouvion-Saint-Cyr"
+	type=land
+	#22
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=defensive_commander
+	#add_trait=superior_tactician
+	picture="Unit_FRA_GouvionSaintCyr"
+	enable=yes
+}
+leader={
+	id=24206
+	name="Paul Grenier"
+	type=land
+	#103
+	maneuver=4
+	offensive=3
+	defensive=2
+	picture="Unit_FRA_Grenier"
+	enable=yes
+}
+leader={
+	id=24207
+	name="Emmanuel de Grouchy"
+	type=land
+	#24
+	maneuver=5
+	offensive=3
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=very_fast_cavalryman
+	picture="Unit_FRA_Grouchy"
+	enable=yes
+}
+leader={
+	id=24216
+	name="Joseph Hedouville"
+	type=land
+	#98
+	maneuver=3
+	offensive=3
+	defensive=2
+	#add_trait=irregular_fighter
+	#add_trait=colonial
+	picture="Unit_FRA_Hedouville"
+	enable=yes
+}
+leader={
+	id=24218
+	name="Etienne Heudelet de Bierre"
+	type=land
+	#95
+	maneuver=3
+	offensive=2
+	defensive=1
+	#add_trait=infantryman
+	picture="Unit_FRA_Heudelet"
+	enable=yes
+}
+leader={
+	id=24227
+	name="Joseph Bonaparte"
+	type=land
+	#30
+	maneuver=2
+	offensive=2
+	defensive=1
+	picture="Unit_FRA_Joseph"
+	enable=no
+}
+leader={
+	id=24228
+	name="Barthelemy Joubert"
+	type=land
+	#28
+	maneuver=4
+	offensive=4
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=infantryman
+	picture="Unit_FRA_Joubert"
+	enable=yes
+}
+leader={
+	id=24229
+	name="Jean-Baptiste Jourdan"
+	type=land
+	#8
+	maneuver=4
+	offensive=3
+	defensive=2
+	#add_trait=master_logistician
+	picture="Unit_FRA_Jourdan"
+	enable=yes
+}
+leader={
+	id=24230
+	name="Andoche Junot"
+	type=land
+	#29
+	maneuver=5
+	offensive=3
+	defensive=2
+	#add_trait=charismatic
+	#add_trait=infantryman
+	picture="Unit_FRA_Junot"
+	enable=yes
+}
+leader={
+	id=24231
+	name="François Kellermann Jr."
+	type=land
+	#46
+	maneuver=5
+	offensive=2
+	defensive=2
+	#add_trait=charismatic
+	#add_trait=cavalryman
+	picture="Unit_FRA_Kellermann"
+	enable=yes
+}
+leader={
+	id=24232
+	name="François Kellermann Sr."
+	type=land
+	#30
+	maneuver=4
+	offensive=3
+	defensive=4
+	#add_trait=good_admin_army
+	picture="Unit_FRA_SrKellermann"
+	enable=yes
+}
+leader={
+	id=24235
+	name="Jean-Baptiste Kleber"
+	type=land
+	#1
+	maneuver=5
+	offensive=4
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=infantryman
+	picture="Unit_FRA_Kleber"
+	enable=no
+}
+leader={
+	id=24236
+	name="Dominique Klein"
+	type=land
+	#47
+	maneuver=4
+	offensive=1
+	defensive=1
+	#add_trait=cavalryman
+	#add_trait=irregular_fighter
+	picture="Unit_FRA_Klein"
+	enable=yes
+}
+leader={
+	id=24239
+	name="Marie-Joseph de La Fayette"
+	type=land
+	#70
+	maneuver=3
+	offensive=3
+	defensive=2
+	#add_trait=colonial
+	picture="Unit_FRA_LaFayette"
+	enable=no
+}
+leader={
+	id=24251
+	name="Jean-Maximilien Lamarque"
+	type=land
+	#78
+	maneuver=3
+	offensive=3
+	defensive=2
+	#add_trait=irregular_fighter
+	picture="Unit_FRA_Lamarque"
+	enable=yes
+}
+leader={
+	id=24254
+	name="Jean Lannes"
+	type=land
+	#13
+	maneuver=6
+	offensive=5
+	defensive=5
+	#add_trait=charismatic
+	#add_trait=superior_tactician
+	picture="Unit_FRA_Lannes"
+	enable=yes
+}
+leader={
+	id=24261
+	name="Antoine de Lasalle"
+	type=land
+	#31
+	maneuver=5
+	offensive=5
+	defensive=5
+	#add_trait=charismatic
+	#add_trait=very_fast_cavalryman
+	picture="Unit_FRA_Lasalle"
+	enable=yes
+}
+leader={
+	id=24262
+	name="Marie-Victor de La Tour-Maubourg"
+	type=land
+	#48
+	maneuver=5
+	offensive=3
+	defensive=3
+	#add_trait=charismatic
+	#add_trait=cavalryman
+	picture="Unit_FRA_LatourMaubourg"
+	enable=yes
+}
+leader={
+	id=24265
+	name="Jacques Law de Lauriston"
+	type=land
+	#49
+	maneuver=4
+	offensive=3
+	defensive=2
+	#add_trait=artillerist
+	#add_trait=colonial
+	picture="Unit_FRA_Lauriston"
+	enable=yes
+}
+leader={
+	id=24268
+	name="Jean Le Marois"
+	type=land
+	#99
+	maneuver=4
+	offensive=2
+	defensive=1
+	#add_trait=good_admin_army
+	picture="Unit_FRA_LeMarois"
+	enable=yes
+}
+leader={
+	id=24270
+	name="Victoire-Emmanuel Leclerc"
+	type=land
+	#50
+	maneuver=3
+	offensive=2
+	defensive=1
+	#add_trait=good_admin_army
+	picture="Unit_FRA_Leclerc"
+	enable=no
+}
+leader={
+	id=24272
+	name="Claude Lecourbe"
+	type=land
+	#100
+	maneuver=3
+	offensive=3
+	defensive=2
+	#add_trait=charismatic
+	#add_trait=cavalryman
+	picture="Unit_FRA_Lecourbe"
+	enable=yes
+}
+leader={
+	id=24275
+	name="François Lefebvre"
+	type=land
+	#39
+	maneuver=5
+	offensive=3
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_FRA_Lefebvre"
+	enable=yes
+}
+leader={
+	id=24276
+	name="Charles Lefebvre-Desnouette"
+	type=land
+	#40
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=cavalryman
+	#add_trait=hothead
+	picture="Unit_FRA_LefebvreDesnouette"
+	enable=yes
+}
+leader={
+	id=24277
+	name="Etienne Lefol"
+	type=land
+	#83
+	maneuver=3
+	offensive=2
+	defensive=1
+	picture="Unit_FRA_Lefol"
+	enable=yes
+}
+leader={
+	id=24289
+	name="Louis Loison"
+	type=land
+	#58
+	maneuver=4
+	offensive=3
+	defensive=2
+	#add_trait=pillager_pop
+	picture="Unit_FRA_Loison"
+	enable=yes
+}
+leader={
+	id=24294
+	name="Etienne MacDonald"
+	type=land
+	#32
+	maneuver=5
+	offensive=4
+	defensive=4
+	#add_trait=superior_tactician
+	#add_trait=infantryman
+	picture="Unit_FRA_MacDonald"
+	enable=yes
+}
+leader={
+	id=24295
+	name="Nicolas Maison"
+	type=land
+	#82
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_FRA_Maison"
+	enable=yes
+}
+leader={
+	id=24298
+	name="Jean-Gabriel Marchand"
+	type=land
+	#92
+	maneuver=4
+	offensive=4
+	defensive=3
+	#add_trait=fire_discipline
+	picture="Unit_FRA_Marchand"
+	enable=yes
+}
+leader={
+	id=24302
+	name="Auguste de Marmont"
+	type=land
+	#20
+	maneuver=5
+	offensive=4
+	defensive=4
+	#add_trait=superior_tactician
+	#add_trait=good_admin_army
+	picture="Unit_FRA_Marmont"
+	enable=yes
+}
+leader={
+	id=24304
+	name="André Masséna"
+	type=land
+	#21
+	maneuver=5
+	offensive=5
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=superior_tactician
+	picture="Unit_FRA_Massena"
+	enable=yes
+}
+leader={
+	id=24312
+	name="Claude Michaud"
+	type=land
+	#59
+	maneuver=3
+	offensive=2
+	defensive=1
+	picture="Unit_FRA_Michaud"
+	enable=yes
+}
+leader={
+	id=24314
+	name="Edouard Milhaud"
+	type=land
+	#60
+	maneuver=5
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=superior_tactician
+	picture="Unit_FRA_Milhaud"
+	enable=yes
+}
+leader={
+	id=24315
+	name="Sextius-Alexandre de Miollis"
+	type=land
+	#101
+	maneuver=4
+	offensive=3
+	defensive=2
+	picture="Unit_FRA_Miollis"
+	enable=yes
+}
+leader={
+	id=24316
+	name="Gabriel Molitor"
+	type=land
+	#93
+	maneuver=4
+	offensive=5
+	defensive=4
+	#add_trait=fire_discipline
+	#add_trait=training_officer
+	picture="Unit_FRA_Molitor"
+	enable=yes
+}
+leader={
+	id=24317
+	name="Bon-Adrien de Moncey"
+	type=land
+	#7
+	maneuver=4
+	offensive=4
+	defensive=3
+	#add_trait=strong_morale
+	picture="Unit_FRA_Moncey"
+	enable=yes
+}
+leader={
+	id=24318
+	name="Louis Montbrun"
+	type=land
+	#106
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=charismatic
+	#add_trait=cavalryman
+	picture="Unit_FRA_Montbrun"
+	enable=yes
+}
+leader={
+	id=24320
+	name="Charles Morand"
+	type=land
+	#104
+	maneuver=4
+	offensive=4
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=fire_discipline
+	picture="Unit_FRA_MorandC"
+	enable=yes
+}
+leader={
+	id=24322
+	name="Jean-Victor Moreau"
+	type=land
+	#15
+	maneuver=6
+	offensive=4
+	defensive=4
+	#add_trait=charismatic
+	picture="Unit_FRA_Moreau"
+	enable=no
+}
+leader={
+	id=24324
+	name="Adolphe Mortier"
+	type=land
+	#14
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=charismatic
+	#add_trait=hothead
+	picture="Unit_FRA_Mortier"
+	enable=yes
+}
+leader={
+	id=24325
+	name="Georges Mouton"
+	type=land
+	#96
+	maneuver=5
+	offensive=3
+	defensive=2
+	#add_trait=charismatic
+	picture="Unit_FRA_Mouton"
+	enable=yes
+}
+leader={
+	id=24327
+	name="Joachim Murat"
+	type=land
+	#4
+	maneuver=5
+	offensive=5
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=cavalryman
+	picture="Unit_FRA_Murat"
+	enable=yes
+}
+leader={
+	id=24329
+	name="Etienne de Nansouty"
+	type=land
+	#38
+	maneuver=5
+	offensive=3
+	defensive=2
+	#add_trait=cavalryman
+	picture="Unit_FRA_Nansouty"
+	enable=yes
+}
+leader={
+	id=24330
+	name="Napoleon I"
+	type=land
+	#1
+	maneuver=6
+	offensive=6
+	defensive=6
+	#add_trait=genius_napoleon
+	#add_trait=beloved_by_army
+	picture="Unit_FRA_Napoleon"
+	enable=yes
+}
+leader={
+	id=24332
+	name="Michel Ney"
+	type=land
+	#16
+	maneuver=4
+	offensive=4
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=fire_discipline
+	picture="Unit_FRA_Ney"
+	enable=yes
+}
+leader={
+	id=24338
+	name="Philippe Ornano"
+	type=land
+	#107
+	maneuver=3
+	offensive=3
+	defensive=4
+	#add_trait=cavalryman
+	#add_trait=skirmisher
+	picture="Unit_FRA_Ornano"
+	enable=yes
+}
+leader={
+	id=24339
+	name="Nicolas Oudinot"
+	type=land
+	#11
+	maneuver=4
+	offensive=4
+	defensive=3
+	#add_trait=charismatic
+	#add_trait=fire_discipline
+	picture="Unit_FRA_Oudinot"
+	enable=yes
+}
+leader={
+	id=24342
+	name="Claude Pajol"
+	type=land
+	#105
+	maneuver=4
+	offensive=3
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=patroler
+	picture="Unit_FRA_Pajol"
+	enable=yes
+}
+leader={
+	id=24345
+	name="Louis Partouneaux"
+	type=land
+	#51
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=infantryman
+	#add_trait=irregular_fighter
+	picture="Unit_FRA_Partouneaux"
+	enable=yes
+}
+leader={
+	id=24347
+	name="Catherine-Dominique de Perignon"
+	type=land
+	#97
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_FRA_Perignon"
+	enable=yes
+}
+leader={
+	id=24353
+	name="Jozef Antoni Poniatowski"
+	type=land
+	#23
+	maneuver=4
+	offensive=4
+	defensive=4
+	#add_trait=charismatic
+	picture="Unit_FRA_Poniatowski"
+	enable=yes
+}
+leader={
+	id=24361
+	name="Jean Rapp"
+	type=land
+	#37
+	maneuver=4
+	offensive=4
+	defensive=3
+	#add_trait=cavalryman
+	picture="Unit_FRA_Rapp"
+	enable=yes
+}
+leader={
+	id=24364
+	name="Honoré Reille"
+	type=land
+	#102
+	maneuver=3
+	offensive=4
+	defensive=4
+	#add_trait=infantryman
+	picture="Unit_FRA_Reille"
+	enable=yes
+}
+leader={
+	id=24367
+	name="Jean-Louis Reynier"
+	type=land
+	#53
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_FRA_Reynier"
+	enable=yes
+}
+leader={
+	id=24385
+	name="Gilles de Sainte-Suzanne"
+	type=land
+	#98
+	maneuver=3
+	offensive=2
+	defensive=1
+	#add_trait=infantryman
+	#add_trait=militiaman
+	picture="Unit_FRA_SainteSuzanne"
+	enable=yes
+}
+leader={
+	id=24387
+	name="Louis de Saint-Hilaire"
+	type=land
+	#25
+	maneuver=5
+	offensive=5
+	defensive=4
+	#add_trait=brave
+	#add_trait=fire_discipline
+	picture="Unit_FRA_SaintHilaire"
+	enable=yes
+}
+leader={
+	id=24394
+	name="Anne-Jean Savary"
+	type=land
+	#26
+	maneuver=4
+	offensive=4
+	defensive=3
+	#add_trait=irregular_fighter
+	picture="Unit_FRA_Savary"
+	enable=yes
+}
+leader={
+	id=24395
+	name="Alexis de Schauenburg"
+	type=land
+	#108
+	maneuver=3
+	offensive=3
+	defensive=2
+	#add_trait=good_admin_army
+	#add_trait=recruiting_officer
+	picture="Unit_FRA_Schauenburg"
+	enable=yes
+}
+leader={
+	id=24397
+	name="Horace Sebastiani"
+	type=land
+	#52
+	maneuver=5
+	offensive=3
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=hothead
+	picture="Unit_FRA_Sebastiani"
+	enable=yes
+}
+leader={
+	id=24402
+	name="Jean-Mathieu Sérurier"
+	type=land
+	#55
+	maneuver=4
+	offensive=3
+	defensive=2
+	picture="Unit_FRA_Serurier"
+	enable=yes
+}
+leader={
+	id=24407
+	name="Joseph Souham"
+	type=land
+	#54
+	maneuver=4
+	offensive=3
+	defensive=2
+	#add_trait=infantryman
+	#add_trait=superior_tactician
+	picture="Unit_FRA_Souham"
+	enable=yes
+}
+leader={
+	id=24409
+	name="Jean Soult"
+	type=land
+	#12
+	maneuver=5
+	offensive=4
+	defensive=4
+	#add_trait=superior_tactician
+	#add_trait=master_logistician
+	picture="Unit_FRA_Soult"
+	enable=yes
+}
+leader={
+	id=24413
+	name="Louis-Gabriel Suchet"
+	type=land
+	#34
+	maneuver=5
+	offensive=5
+	defensive=5
+	#add_trait=charismatic
+	#add_trait=superior_tactician
+	picture="Unit_FRA_Suchet"
+	enable=yes
+}
+leader={
+	id=24421
+	name="Jacques de Tilly"
+	type=land
+	#56
+	maneuver=4
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=good_admin_army
+	picture="Unit_FRA_Tilly"
+	enable=yes
+}
+leader={
+	id=24430
+	name="Dominique Vandamme"
+	type=land
+	#33
+	maneuver=4
+	offensive=4
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=pillager_pop
+	picture="Unit_FRA_Vandamme"
+	enable=yes
+}
+leader={
+	id=24434
+	name="Jean-Antoine Verdier"
+	type=land
+	#57
+	maneuver=3
+	offensive=3
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_FRA_Verdier"
+	enable=yes
+}
+leader={
+	id=24438
+	name="Claude Victor-Perrin"
+	type=land
+	#35
+	maneuver=4
+	offensive=4
+	defensive=4
+	#add_trait=infantryman
+	picture="Unit_FRA_Victor"
+	enable=yes
+}
+leader={
+	id=24439
+	name="Martin de Vignolle"
+	type=land
+	#61
+	maneuver=3
+	offensive=2
+	defensive=1
+	picture="Unit_FRA_Vignolle"
+	enable=yes
+}
+leader={
+	id=24442
+	name="Frédéric Walther"
+	type=land
+	#36
+	maneuver=4
+	offensive=2
+	defensive=3
+	#add_trait=cavalryman
+	#add_trait=over_cautious
+	picture="Unit_FRA_Walther"
+	enable=yes
+}
+leader={
+	id=24451
+	name="Zacharie Allemand"
+	type=sea
+	#5
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_FRA_Allemand"
+	enable=yes
+}
+leader={
+	id=24456
+	name="François-Joseph Bouvet de Précourt"
+	type=sea
+	#18
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_FRA_Bouvet"
+	enable=yes
+}
+leader={
+	id=24457
+	name="François de Brueys d'Aigalliers"
+	type=sea
+	#19
+	maneuver=4
+	offensive=3
+	defensive=3
+	picture="Unit_FRA_Bruey"
+	enable=no
+}
+leader={
+	id=24458
+	name="Eustache Bruix"
+	type=sea
+	#4
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_FRA_Bruix"
+	enable=yes
+}
+leader={
+	id=24461
+	name="Julien-Marie Cosmao-Kerjulien"
+	type=sea
+	#7
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_FRA_Cosmao"
+	enable=yes
+}
+leader={
+	id=24462
+	name="Denis Decrès"
+	type=sea
+	#8
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_FRA_Decres"
+	enable=yes
+}
+leader={
+	id=24463
+	name="Honoré Ganteaume"
+	type=sea
+	#6
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_FRA_Ganteaume"
+	enable=yes
+}
+leader={
+	id=24464
+	name="René Levassor de Latouche-Tréville"
+	type=sea
+	#2
+	maneuver=4
+	offensive=4
+	defensive=4
+	picture="Unit_FRA_LatoucheTreville"
+	enable=yes
+}
+leader={
+	id=24465
+	name="Corentin de Leissegue"
+	type=sea
+	#22
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_FRA_Leissegue"
+	enable=yes
+}
+leader={
+	id=24466
+	name="Charles de Durand-Linois"
+	type=sea
+	#9
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_FRA_Linois"
+	enable=yes
+}
+leader={
+	id=24467
+	name="Charles de Magon de Médine"
+	type=sea
+	#10
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_FRA_Magon"
+	enable=yes
+}
+leader={
+	id=24468
+	name="Edouard Burgues de Missiessy"
+	type=sea
+	#11
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_FRA_Missiessy"
+	enable=yes
+}
+leader={
+	id=24469
+	name="François de Rosily-Mesros"
+	type=sea
+	#12
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_FRA_RosilyMesros"
+	enable=yes
+}
+leader={
+	id=24471
+	name="Louis Villaret de Joyeuse"
+	type=sea
+	#1
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_FRA_Villaret"
+	enable=yes
+}
+leader={
+	id=24472
+	name="Pierre de Villeneuve"
+	type=sea
+	#3
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=dispirited_leader
+	picture="Unit_FRA_Villeneuve"
+	enable=yes
+}
+leader={
+	id=24473
+	name="François Louis Dedon-Duclos"
+	type=land
+	#63
+	maneuver=3
+	offensive=2
+	defensive=1
+	picture="Unit_FRA_Dedon-Duclos"
+	enable=yes
+}

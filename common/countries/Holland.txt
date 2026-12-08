@@ -1,0 +1,58 @@
+#Country Name: Please see filename.
+
+color = { 228  96  24 }
+
+graphical_culture = westerngfx
+
+#Starting
+land_dominance = 434 #Utrecht
+land_dominance = 435 #Den Helder
+
+#From Denmark
+land_dominance = 523 #Hamburg
+
+#From France
+land_dominance = 412 #Bruges
+land_dominance = 420 #Namur
+land_dominance = 421 #Liege
+land_dominance = 423 #Bruxelles
+land_dominance = 443 #Köln
+land_dominance = 454 #Minden
+land_dominance = 456 #Wesel
+
+#From Prussia
+land_dominance = 436 #Münster
+
+#Starting
+naval_dominance = 430 #Vlissingen
+naval_dominance = 439 #Groningen
+
+#Expand coastline East
+naval_dominance = 452 #Emden
+naval_dominance = 467 #Bremen
+
+#English Toe hold
+naval_dominance = 75 #Yarmouth
+
+#Gateway to North America
+naval_dominance = 2110 #Reykjavik
+
+#North America port outside the Channel
+naval_dominance = 98 #Oporto
+naval_dominance = 103 #La Coruña
+
+#Stretch Goals
+naval_dominance = 394 #Valetta
+naval_dominance = 1083 #Corfu
+naval_dominance = 2092 #Rodos
+
+ship_names = { 
+	"Doggerbank" "Dapperheid" "Admiral Tromp" "Admiraal Eversteen" "Chatham" "Kronprintz" "Prince" "Admiraal de Ruyter" "Admiraal Zoutman" "Admiraal Piet Heyn" "Admiraal Generaal" "Amsterdam" "Neptunus" "Cato" "Jupiter" "Vrijheid" "Wilhem de Eerste" "Staten Generaal" "Hezee"
+	"Prints Maurits" "Stad en Land" "Brutus" "Washington" "Prints Frederick" "Revolutie" "Utrecht" "Hercules" "Wassenaar" "Gelderland" "Overijssel" "Goes" "Westfriesland" "De Witt" "Mars" "Dordrecht" "Rotterdam" "Bato" "Zeeland" "Korkenaar"
+	"Hersteller" "Noor" "Holland" "Vervachting" "Zevenvolder" "Cerberus" "Texel" "Pluto" "Haarlam" "Gelijkheid" "Leijden" "Henkhuisen" "Schickverwekker" "Ouden Barnevedlt" "Prins Paulus" "Delft" "Batavier" "Beschermer" "Brakel" "Monikendam" "Belle Antoinette" "Castor" "Constitutie" "Duif" "Expeditie" "Hector" "Unie" "Frise" "Minerve" "Amfitrite" "Braave" "Eendracht" "Medea" "Pollux" "Tholen" "Alliante" "Amazon" "Argo" "Brunswijk" "Ceres" "Eensgezinheid" "Fenix" "Furie" "Jager" "Jason" "Juno" "Medemblick" "Zefir" "Maria Regensbergen" "Kenau Vasselaar" "Diana" "Pallas" "Embuscade" "Helden" "Proserpine" "Daphne" "Espion" "Zeepaard" "Euridice" "Iriene" "Orpheus" "Aurora" "Iris" "Koningin" "Koningin Wilhelmina" "Meuse" "Friesland" "Vlaams" "Duits" "Rusthof" "Dogger Bank" "Andromede" "Staaten Generaal" "Kortenaer" "Schrikverwekker" "Eendragt" "Phoenix" "Maria Reygersbergh" "Victoria" "Patriot" 
+}
+
+army_names = { "Dutch Army" }
+
+fleet_names = { "Dutch Fleet" }
+

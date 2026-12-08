@@ -1,0 +1,70 @@
+leader={
+	id=38007
+	name="M. Carascosa"
+	type=land
+	#17
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_NAP_Carascosa"
+	enable=yes
+}
+leader={
+	id=38015
+	name="Mathieu Dumas"
+	type=land
+	#22
+	maneuver=3
+	offensive=4
+	defensive=3
+	#add_trait=good_admin_army
+	picture="Unit_NAP_Dumas"
+	enable=no
+}
+leader={
+	id=38017
+	name="Joseph Bonaparte"
+	type=land
+	#5
+	maneuver=2
+	offensive=2
+	defensive=1
+	picture="Unit_NAP_Joseph"
+	enable=no
+}
+leader={
+	id=38018
+	name="Giuseppe Lecchi"
+	type=land
+	#35
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=pillager_pop
+	picture="Unit_NAP_Lecchi"
+	enable=no
+}
+leader={
+	id=38021
+	name="Charles Manhes"
+	type=land
+	#19
+	maneuver=4
+	offensive=1
+	defensive=1
+	#add_trait=irregular_fighter
+	picture="Unit_NAP_Manhes"
+	enable=no
+}
+leader={
+	id=38023
+	name="Joachim Murat"
+	type=land
+	#5
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=charismatic
+	picture="Unit_NAP_Murat"
+	enable=no
+}

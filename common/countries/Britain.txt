@@ -1,0 +1,93 @@
+#Country Name: Please see filename.
+
+color = { 225  23  32 }
+
+graphical_culture = westerngfx
+
+#NEW
+land_dominance = 467 #Bremen
+
+#A free Indpendent British Satellited Tuscany and Genoa
+land_dominance = 338 #Genova
+land_dominance = 360 #Firenze
+
+#A free Indpendent British Satellited Holland
+land_dominance = 434 #Amseterdam
+land_dominance = 423 #Brussels
+
+#A free Indpendent British Satellited Hanover
+land_dominance = 471 #Hanover
+
+#A free Indpendent British Satellited Greece
+land_dominance = 1076 #Athense
+land_dominance = 2090 #Crete
+
+#A free Indpendent British Satellited Two Scilies
+land_dominance = 389 #Palermo
+land_dominance = 376 #Naples
+
+#Starting 7
+naval_dominance = 74 #London
+naval_dominance = 39 #Glasgow
+naval_dominance = 45 #Liverpool
+naval_dominance = 62 #Cardif
+naval_dominance = 12 #Dublin
+naval_dominance = 129 #Gibraltar
+naval_dominance = 394 #Malta
+
+#The Channel Ports
+naval_dominance = 412 #Brugges
+naval_dominance = 425 #Antwerp
+
+#The Eastern Med
+naval_dominance = 1083 #Corfu
+naval_dominance = 2094 #Magusa
+land_dominance = 1339 #Alexandria
+
+ship_names = { 
+	"Hibernia" "Ocean" "Caledonia" "Howe" "Victory" "Royal Sovereign" "Royal George" "Queen Charlotte" "Impregnable" "Boyne" "Union" "Britannia" "Princess Royal" "London" "Barfleur" "Queen" "Prince George" "Duke" "Formidable" "Atlas"
+	"St George" "Glory" "Prince" "Windsor Castle" "Prince of Wales" "Neptune" "Temeraire" "Dreadnough" "Namur" "Sandwich" "Blenheim" "Caesar" "Foudroyant" "Rochfort" "Cambridge" "Valiant" "Triumph" "Mars" "Centaur" "Kent"
+	"Colossus" "Revenge" "Bulwark" "Warspite" "Milford" "Chatham" "Superb" "Achilles" "Norhumberland" "Renown" "Spencer" "Conqueror" "Plantagenet" "Fame" "Bellona" "Arrogant" "Defence" "Albion" "Robust"
+	"Russell" "Canada" "Invincible" "Monarch" "Suffolk" "Magnificent" "Marlborough" "Egmont" "Elizabeth" "Resolution" "Grafton" "Cumberland" "Hector" "Vengeance" "Bedford" "Berwick" "Sultan" "Culloden" "Alfred" "Alexander" "Montague" "Alcide" "Edgar" "Fortitude" "Warrior" "Goliath" "Bombay" "Castle" "Irresistible" "Ganges" "Powerful" "Thunderer" "Carnatic" "Venerable" "Tremendous" "Terrible" "Victorious" 
+	"Zealous" "Audacious" "Majestic" "Ramillies" "Hannibal" "Theseus" "Elephant" "Bellerophon" "Saturn" "Swiftsure" "Vanguard" "Excellent" "Orion" "Captain" "Illustrious" "Brunswick" "Leviathan" "Minotaur" "Dragon"
+	"Courageux" "Sceptre" "Hero" "Repulse" "Eagle" "Aboukir" "York"
+	"Blake" "Royal Oak" "San Domingo" "Ajax" "Rodney" "Poitiers" "Minden" "Vigo" "Cressy" "Armada" "America" "Vengeur" "Conquistador" "Edinburgh" "Barham" "Hogue" "Duncan"
+	"Stirling Castle" "Mulgrave" "Cornwall" "Dublin" "Gloucester" "Scarborough" "Clarence" "Anson" "Penbrocke" "Rippon" "Devonshire" "Medway" "Indus" "Cornwallis" "Vindictive" "Redoubtable"
+	"Hercules" "Wellesley" "Asia" "St Albans" "Prudent" "Trident" "Raisonnable" "Intrepid" "Defiance" "Mommouth" "Nonsuch" "Ruby" "Viligant" "Lion"
+	"Magnanime" "Inflexible" "Belliqueux" "Sampson" "Africa" "Agamemnon" "Ardent" "Diadem" "Polyphemus" "Standart" "Crown" "Scipio" "Dictator" "Stately" "Indefatigable" "Director" "Nassau" "Veteran" "Agincourt" "Lancaster" "Romney" "Salisbury" "Portland" "Centurion" "Isis" "Bristol" "Jupiter" "Adamant" "Leander" "Assistance" "Cato" "Grampus"
+	"Trusty" "Europa" "Medusa" "Leopard" "Diomede" "Antelope" "Tiger"
+	"Newcastle" "Java" "Endymion" "Forte" "Egyptienne" "Surveillante" "Liffey" "Severn" "Glasgow" "Liverpool" "Acasta" "Cambrian" "Amphitrite" "Livinia"
+	"Euryalus" "Amelia" "Niobe" "Africaine" "Clorinde" "Hamadryad" "Lively" "Apollo" "Milan" "Resistance" "Alceste" "Armide" "Gloire" "Guerriere" "President" "Rhin" "Spartan" "Volontaire" "Freya"
+	"Horatio" "Iris" "Nayaden" "Nymphen" "Pearlen" "Rota" "Statira" "Undauted" "Venus" "Brune" "Piemontaise" "Alcmene" "Furieuse" "Laurel" "Niemen" "Crescent" "Junon" "Macedonian"
+	"Nisus" "Pomone" "Madagascar" "Nymphe" "Chesapeake" "Sirius" "Trave" "Weser" "Aurora" "Seine" "Sultane" "Topaze" "Arethusa" "Latona" "Hebe"
+	"Phaeton" "Thetis" "Beaulieu" "Amethyst" "Arethuse" "Artois" "Diamond" "Diana" "Melpomene" "Révolutionnaire" "Seahorse" "Sybille" "Minerve" "Tamer" "Virginie" "Boadicea"
+	"Hydra" "Naiad" "Urania" "Immortalité" "Loire" "Hussar" "Leda" "Didon" "Clyde" "Shannon" "Leonidas" "Briton" "Lacedemonian" "Surprise"
+	"Tenedos" "Araxes" "Cydnus" "Euroras" "Meander" "Niger" "Pactolus" "Tanais" "Tiber" "Modeste" "Fisgard" "Charlotte" "Desiree" "Pique" "Ethalion" "Pyramus" "Ephrates" "Eridanus" "Granicus"
+	"Hebrus" "Ister" "Orontes" "Scamonder" "Tagus" "Tigris" "Alpheus" "Fiorenzo" "Emerald" "Trent" "Penelope" "Blanche" "Jason" "Aigle" "Glendower" "Semiramis" "Belvidera"
+	"Curacao" "Malacca" "Manilla" "Orpheus" "Saldanha" "Theban" "Astrea" "Galatea" "Hotspur" "Havannah" "Maidstone" "Barrosa" "Magicienne" "Stag" "Creole" "Dartmouth" "Brilliant" "Flora"
+	"Perseverance" "Thalia" "Inconstant" "Phenix" "Melampus" "Romulus" "Caroline" "Doris" "Dryad" "Phoebe" "Fortunee" "Tribune" "Meleager" "Salsette" "Iphigenia"
+	"Orlando" "Lutine" "Prevoyante" "Nereide" "Ambuscade" "Decade" "Dorothea" "Wilhelmina" "Clara" "Pallas" "Leocadia" "Convert" "Proselyte" "Reunion" "Alliance" "Mahonesa"
+	"Florentina" "Alexandria" "Antigua" "Alcemene" "Cerberus" "Amphion" "Eolus" "Narcissus" "Hyperion" "Proserpine" "Bucephalus" "Cornelia" "Nereus" "Unicorn" "Margarita"
+	"Oiseau" "Renommée" "Unité" "Teresa" "Chiffone" "Dedaigneuse" "Franchise" "Barbadoes" "Circes" "Gertruda" "Minerva" "Psyché"
+	"Cuba" "Frederickstein" "Frederickswaern" "Helder" "Southampton" "Alarm" "Cescent" "Lowestoffe" "Pearl" "Winchelsea" "Amazon" "Cleopatra" "Prudente" "Active"
+	"Dedalus" "Fox" "Juno" "Andomache" "Ceres" "Quebec" "Success" "Aimable" "Hermione" "Siren" "Concorde" "Druid" "Greyhound" "Heroine" "Andromeda" "Mermaid"
+	"Castor" "Solebay" "Terpsichore" "Aquilon" "Blonde" "Aurore" "Espion" "Eurus" "Janus" "Courageuse" "Heldin" "Medee" "Amsterdam"
+	"Haslarr" "Tartar" "Lizard" "Carysfort" "Triton" "Boreas" "Medea" "Pomona" "Sibyl" "Brillant" "Resource" "Mercury" "Cyclops" "Vestal" "Pegasus" "Rose" "Thisbe"
+	"Dido" "Hund" "Circe" "Lapwing" "Alligator"
+	"Wicklow" "Bird" "Galloway" "Upton" "Sidell" "Garnett" "Stratford" "Harriett" "Beatrice" "Sylvia" "Pennines" "Cork" "Sutton" "Yarmouth" "Goose" "Willard" "Holborne" "Essex"
+	"Seagull" "Spear" "Javelin" "Winslow" "Cardiff" "Swansea" "Jersey" "Camilla" "Hazard" "Choke" "Howard" "Oakland" "Loews"
+	"Halmark" "Adelaïde" "Solent" "Tyne" "Elbe" "Perth" "Curfew" "Ward" "Guardian" "Balmoral" "Euphrates" "James" "St Croix" "Whirlwind" "Rome" "Blow" "Actaeon"
+	"Calypso" "Eurydice" "Morpheus" "Poseidon" "Shark" "Benbow" "Bloom" "Jameson" "Ulster" "Connaught" "Bear" "Jones" "Forth" "Oriflam" "Sword" "Culpeper"
+	"Madras" "Shield" "Volage" "William" "Menelaus" "Nile" "Thames" "Bacchante" "Sumatra" "Scilly" "Imperieuse" "Caernavon" "Pickle" "Entreprenante" "Uxbridge"
+	"Stirling" "Falkirk" "Montrose" "Kinsale" "Glamorgan"
+	"Solar" "Danube" "Saint Albans" "Dover" "Pembroke" "Nereid" "Catwalk" "Virginia" "Saint George" "Whale" "Tempest" "Skull" "Boston" "Raisonable" "Northumberland" "Perseus" "Archimedes" "Eryx" "Cambrion" "Chichester" "Colchester" "Norwich" "Cassiopea" "Brittany" "Flanders" "Exeter" "Westminster" "Hastings" "Caldwell" "Monmouth" "Vigilant" "Altea" "Daphne" "Cliff" "Conqeror" "Malabar" "Glatton" "Weymouth" "Coromandel" "Sonia" "Trivandrum" "Piémontaise" "Wolsely" "Cheltenham" "Wexmouth" "Galway" "Wexford" "Londonderry" "Gosport" "Gorgon" "Impétueuse" "Moon" "Altair" "Resistante" "Doniphan" "Sunderland" "Brighton" "Bornemouth" "Kirkwall" "Surrey" "Téméraire" "Athena" "Dreadnought" "Wolf" "Agamenon" "Jonas" "Ballinock" "Dorset" "Lindum" "Gordon" "Wentworth"
+}
+
+army_names = { 
+	"English Home Army" "Peninsular Army" "Anglo Allied Army" "British Army"
+}
+
+fleet_names = { 
+	"Home Fleet" "Channel Fleet" "Irish Fleet" "Mediterranean Fleet" "American Squadron" "West Indies Squadron" "Indian Squadron" "North Sea Squadron" "Blue Squadron" "White Squadron" "Red Squadron" "Atlantic Fleet" "Thames Fleet" "Medway Fleet"
+}
+

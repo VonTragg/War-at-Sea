@@ -1,0 +1,33 @@
+leader={
+	id=19001
+	name="Niklaus Franz von Bachmann"
+	type=land
+	#1
+	maneuver=4
+	offensive=1
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=19002
+	name="Augustin Keller"
+	type=land
+	#1
+	maneuver=4
+	offensive=1
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=19003
+	name="Alexis Balthazar Henri Schauenburg"
+	type=land
+	#1
+	maneuver=4
+	offensive=1
+	defensive=1
+	picture="Unit_CMN_General1"
+	enable=yes
+}

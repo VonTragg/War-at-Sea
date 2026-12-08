@@ -1,0 +1,144 @@
+leader=
+{
+	id=51001
+	name="Anhalt-Bernburg"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=51002
+	name="Anhalt-Dessau"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=51003
+	name="Anhalt-Coethen"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=51004
+	name="Prince de Waldeck"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=51005
+	name="Lippe-Detmold"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=51006
+	name="Schaumburg-Lippe"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=51007
+	name="Schwarzburg-Rudolstadt"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=51008
+	name="Schwarzburg-Sondershausen"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=51009
+	name="Reuss-Greitz"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=51010
+	name="Reuss-Ebersdorf"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=51011
+	name="Reuss-Schleitz"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=51012
+	name="Reuss-Lobenstein"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}

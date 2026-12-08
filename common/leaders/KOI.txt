@@ -1,0 +1,60 @@
+leader={
+	id=32003
+	name="Eugène de Beauharnais"
+	type=land
+	#6
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=strong_morale
+	picture="Unit_KOI_Eugene"
+	enable=yes
+}
+leader={
+	id=32009
+	name="Giuseppe Lecchi"
+	type=land
+	#35
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=pillager_pop
+	picture="Unit_KOI_Lecchi"
+	enable=yes
+}
+leader={
+	id=32013
+	name="Domenico Pino"
+	type=land
+	#39
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=strong_morale
+	picture="Unit_KOI_Pino"
+	enable=yes
+}
+leader={
+	id=32014
+	name="Nicola Pasqualigo"
+	type=sea
+	#39
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=strong_morale
+	picture="Unit_CMN_Admiral1"
+	enable=yes
+}  
+leader={
+	id=32015
+	name="Pedro Palicuccia"
+	type=sea
+	#39
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=strong_morale
+	picture="Unit_CMN_Admiral2"
+	enable=yes
+}  

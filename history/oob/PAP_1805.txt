@@ -1,0 +1,41 @@
+# Papal States 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+# setup 
+
+# Army 
+
+
+army = {
+	name = "Armata Pontificale"
+	location = "Roma"
+	leader = "Ugo Foscolo"
+
+	reserves = {
+		name = "Guardia Pontificale"
+		type = PAP_Swiss_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Corpo de Ancona"
+	location = "Ancona"
+
+	reserves = {
+		name = "Brigata de Linea"
+		type = PAP_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigata di Riserva"
+		type = PAP_Infantry_Brigade_1805
+		experience = 0
+	}
+}
+
+# Garrisons
+
+# End of file

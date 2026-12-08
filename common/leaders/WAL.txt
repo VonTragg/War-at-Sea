@@ -1,0 +1,22 @@
+leader={
+	id=65001
+	name="Constantin Ypsilanti"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=65002
+	name="Ioan Caragea"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}

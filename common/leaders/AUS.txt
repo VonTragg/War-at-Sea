@@ -1,0 +1,604 @@
+leader={
+	id=12001
+	name="József Alvinczy von Borberek"
+	type=land
+	#6
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=slow_move
+	picture="Unit_AUS_Alvinczy"
+	enable=yes
+}
+leader={
+	id=12010
+	name="Heinrich von Bellegarde"
+	type=land
+	#7
+	maneuver=3
+	offensive=2
+	defensive=3
+	#add_trait=fire_discipline
+	picture="Unit_AUS_Bellegarde"
+	enable=yes
+}
+leader={
+	id=12012
+	name="Vinzenz von Bianchi"
+	type=land
+	#12
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=defensive_commander
+	picture="Unit_AUS_Bianchi"
+	enable=yes
+}
+leader={
+	id=12014
+	name="Ferdinand von Bubna-Littitz"
+	type=land
+	#13
+	maneuver=3
+	offensive=4
+	defensive=4
+	#add_trait=skirmisher
+	picture="Unit_AUS_Bubna"
+	enable=yes
+}
+leader={
+	id=12015
+	name="Johann von Chasteler de Courcelles"
+	type=land
+	#15
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=strong_morale
+	#add_trait=screener
+	picture="Unit_AUS_Chasteler"
+	enable=yes
+}
+leader={
+	id=12018
+	name="Hieronymus von Colloredo-Mansfeld"
+	type=land
+	#14
+	maneuver=4
+	offensive=2
+	defensive=2
+	#add_trait=artillerist
+	picture="Unit_AUS_Colloredo"
+	enable=yes
+}
+leader={
+	id=12023
+	name="Peter von Duka"
+	type=land
+	#22
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_AUS_Duka"
+	enable=yes
+}
+leader={
+	id=12026
+	name="Ferdinand"
+	type=land
+	#6
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_AUS_Ferdinand"
+	enable=yes
+}
+leader={
+	id=12027
+	name="Franz Conrad von Hötzendorf"
+	type=land
+	#5
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=charismatic
+	picture="Unit_AUS_Franz"
+	enable=yes
+}
+leader={
+	id=12029
+	name="Johann de Frimont von Palota"
+	type=land
+	#8
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=skirmisher
+	#add_trait=cavalryman
+	picture="Unit_AUS_Frimont"
+	enable=yes
+}
+leader={
+	id=12036
+	name="Ignaz Gyulay von Maros-Németh"
+	type=land
+	#16
+	maneuver=3
+	offensive=4
+	defensive=4
+	#add_trait=infantryman
+	picture="Unit_AUS_Gyulai"
+	enable=yes
+}
+leader={
+	id=12039
+	name="Ferdinand Heinrich Prinz zu Hessen-Homburg"
+	type=land
+	#5
+	maneuver=4
+	offensive=3
+	defensive=4
+	#add_trait=cavalryman
+	picture="Unit_AUS_Hessen"
+	enable=yes
+}
+leader={
+	id=12041
+	name="Johann von Hiller"
+	type=land
+	#9
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=skirmisher
+	picture="Unit_AUS_Hiller"
+	enable=yes
+}
+leader={
+	id=12043
+	name="Friedrich Anton Fürst von Hohenzollern-Echingen"
+	type=land
+	#2
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=defensive_commander
+	picture="Unit_AUS_Hohenzollern"
+	enable=yes
+}
+leader={
+	id=12045
+	name="Franz von Jellachich de Buzin"
+	type=land
+	#17
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=over_cautious
+	picture="Unit_AUS_Jellachich"
+	enable=yes
+}
+leader={
+	id=12046
+	name="Johann"
+	type=land
+	#7
+	maneuver=3
+	offensive=2
+	defensive=3
+	#add_trait=defensive_engineer
+	picture="Unit_AUS_Jean"
+	enable=yes
+}
+leader={
+	id=12047
+	name="Josef Philipp Vukassovich"
+	type=land
+	#12
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=cavalryman
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+leader={
+	id=12048
+	name="Karl von Österreich-Teschen"
+	type=land
+	#5
+	maneuver=5
+	offensive=3
+	defensive=4
+	#add_trait=superior_tactician
+	#add_trait=good_admin_army
+	picture="Unit_AUS_Charles"
+	enable=yes
+}
+leader={
+	id=12050
+	name="Michael von Kienmayer"
+	type=land
+	#18
+	maneuver=3
+	offensive=1
+	defensive=2
+	#add_trait=cavalryman
+	picture="Unit_AUS_Kienmayer"
+	enable=yes
+}
+leader={
+	id=12052
+	name="Johann von Klenau"
+	type=land
+	#23
+	maneuver=3
+	offensive=4
+	defensive=4
+	#add_trait=cavalryman
+	#add_trait=adept_raider
+	picture="Unit_AUS_Klenau"
+	enable=yes
+}
+leader={
+	id=12055
+	name="Johann-Karl Kollowrath-Krakowsky"
+	type=land
+	#19
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=artillerist
+	picture="Unit_AUS_Kollowrath"
+	enable=yes
+}
+leader={
+	id=12062
+	name="Prinz Johann von Liechtenstein"
+	type=land
+	#3
+	maneuver=4
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=superior_tactician
+	picture="Unit_AUS_Liechtenstein"
+	enable=yes
+}
+leader={
+	id=12066
+	name="Ludwig von Benedek"
+	type=land
+	#8
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_AUS_Ludwig"
+	enable=yes
+}
+leader={
+	id=12068
+	name="Karl Mack von Leiberich"
+	type=land
+	#10
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_AUS_Mack"
+	enable=yes
+}
+leader={
+	id=12071
+	name="Maximilian von Merveldt"
+	type=land
+	#30
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=cavalryman
+	picture="Unit_AUS_Merveldt"
+	enable=yes
+}
+leader={
+	id=12078
+	name="Armand von Nordmann"
+	type=land
+	#20
+	maneuver=4
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=skirmisher
+	picture="Unit_AUS_Nordmann"
+	enable=yes
+}
+leader={
+	id=12079
+	name="Johann von Nostitz-Rieneck"
+	type=land
+	#24
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=cavalryman
+	picture="Unit_AUS_Nostitz"
+	enable=yes
+}
+leader={
+	id=12080
+	name="Andreas O'Reilly"
+	type=land
+	#29
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=patroler
+	picture="Unit_AUS_OReilly"
+	enable=yes
+}
+leader={
+	id=12081
+	name="Heinrich von Reuss-Plauen"
+	type=land
+	#26
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_AUS_Plauen"
+	enable=yes
+}
+leader={
+	id=12083
+	name="Johann Radetzky von Radetz"
+	type=land
+	#25
+	maneuver=5
+	offensive=4
+	defensive=4
+	#add_trait=good_admin_army
+	#add_trait=charismatic
+	picture="Unit_AUS_Radetzky"
+	enable=yes
+}
+leader={
+	id=12087
+	name="Johann von Riesch"
+	type=land
+	#27
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=cavalryman
+	picture="Unit_AUS_Riesch"
+	enable=yes
+}
+leader={
+	id=12089
+	name="Franz Seraph von Rosenberg-Orsini"
+	type=land
+	#21
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	picture="Unit_AUS_Rosenberg"
+	enable=yes
+}
+leader={
+	id=12096
+	name="von Schwarzenberg"
+	type=land
+	#4
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=cavalryman
+	#add_trait=defensive_commander
+	picture="Unit_AUS_Schwarzenberg"
+	enable=yes
+}
+leader={
+	id=12113
+	name="Franz von Werneck"
+	type=land
+	#28
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_AUS_Werneck"
+	enable=yes
+}
+leader={
+	id=12116
+	name="von Wurtemberg"
+	type=land
+	#11
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_AUS_Wurtemberg"
+	enable=yes
+}
+
+leader={ #NEW
+	id=12117
+	name="Joseph von L'espine"
+	type=sea
+	#3
+	maneuver=3
+	offensive=2
+	defensive=3
+	picture="Unit_CMN_Admiral1"
+	enable=yes
+}
+
+leader={ #NEW
+	id=12118
+	name="Silvestro Dandolo"
+	type=sea
+	#3
+	maneuver=3
+	offensive=3
+	defensive=2
+	picture="Unit_CMN_Admiral1"
+	enable=yes
+}
+
+leader={ #NEW
+	id=12119
+	name="Johann von Österreich"
+	type=land
+	#11
+	maneuver=2
+	offensive=2
+	defensive=2
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+leader={ #NEW
+	id=12120
+	name="Albert Gyulay von Maros-Németh"
+	type=land
+	#16
+	maneuver=3
+	offensive=3
+	defensive=4
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+leader={ #NEW
+	id=12121
+	name="Konstantin Karl d’Aspre"
+	type=land
+	#16
+	maneuver=3
+	offensive=4
+	defensive=1
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+leader={ #NEW
+	id=12122
+	name="Andreas O'Reilly von Ballinlough"
+	type=land
+	#16
+	maneuver=4
+	offensive=4
+	defensive=1
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+
+leader={ #NEW
+	id=12123
+	name="Ferdinand Karl von Österreich-Este"
+	type=land
+	#16
+	maneuver=2
+	offensive=2
+	defensive=1
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+leader={ #NEW
+	id=12124
+	name="Eugène-Guillaume Argenteau"
+	type=land
+	#16
+	maneuver=2
+	offensive=2
+	defensive=1
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+leader={ #NEW
+	id=12125
+	name="Karl Friedrich von Lindenau"
+	type=land
+	#16
+	maneuver=2
+	offensive=3
+	defensive=2
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+leader={ #NEW
+	id=12126
+	name="Paul Davidowich"
+	type=land
+	#16
+	maneuver=2
+	offensive=3
+	defensive=2
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+leader={ #NEW
+	id=12127
+	name="Ludwig von Vogelsang"
+	type=land
+	#16
+	maneuver=3
+	offensive=3
+	defensive=4
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+leader={ #NEW
+	id=12128
+	name="Joseph Alvinczy von Berberek"
+	type=land
+	#16
+	maneuver=3
+	offensive=4
+	defensive=2
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+leader={ #NEW
+	id=12129
+	name="Anton Ferdinand Mittrowsky"
+	type=land
+	#16
+	maneuver=3
+	offensive=2
+	defensive=4
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+leader={ #NEW
+	id=12130
+	name="Franz Joseph de Lusignan"
+	type=land
+	#16
+	maneuver=4
+	offensive=3
+	defensive=1
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+leader={ #NEW
+	id=12131
+	name="Alois von Gavasini"
+	type=land
+	#16
+	maneuver=3
+	offensive=3
+	defensive=2
+	picture="Unit_AUS_General2"
+	enable=yes
+}
+leader={ #NEW
+	id=12132
+	name="Anton von Zach"
+	type=land
+	#16
+	maneuver=1
+	offensive=1
+	defensive=1
+	picture="Unit_AUS_General2"
+	enable=yes
+}

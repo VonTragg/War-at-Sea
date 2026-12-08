@@ -1,0 +1,732 @@
+leader={
+	id=55001
+	name="Don Francisco Abadia"
+	type=land
+	#12
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_SPA_Abadia"
+	enable=yes
+}
+leader={
+	id=55002
+	name="Miguel Ricardo de Álava y Esquivel"
+	type=land
+	#8
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_SPA_MAlava"
+	enable=yes
+}
+leader={
+	id=55005
+	name="Manuel de Negrete Campo Alange"
+	type=land
+	#33
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=good_admin_army
+	picture="Unit_SPA_Alange"
+	enable=yes
+}
+leader={
+	id=55010
+	name="Don Mariano Alvarez de Castro"
+	type=land
+	#29
+	maneuver=3
+	offensive=2
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=fort_defender
+	picture="Unit_SPA_Alvarez"
+	enable=yes
+}
+leader={
+	id=55012
+	name="Don Juan de Areizaga"
+	type=land
+	#30
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=slow_move
+	picture="Unit_SPA_Areizaga"
+	enable=yes
+}
+leader={
+	id=55013
+	name="Francisco Ballesteros"
+	type=land
+	#32
+	maneuver=5
+	offensive=2
+	defensive=2
+	#add_trait=adept_raider
+	#add_trait=deep_raider
+	picture="Unit_SPA_Ballesteros"
+	enable=yes
+}
+leader={
+	id=55017
+	name="Jose Galluzzo Conde de Belvedere"
+	type=land
+	#9
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=cavalryman
+	#add_trait=hothead
+	picture="Unit_SPA_Belvedere"
+	enable=yes
+}
+leader={
+	id=55020
+	name="Don Joaquin Blake y Joyes"
+	type=land
+	#4
+	maneuver=4
+	offensive=3
+	defensive=3
+	picture="Unit_SPA_Blake"
+	enable=yes
+}
+leader={
+	id=55027
+	name="F. de Quiros de Camposagrado"
+	type=land
+	#6
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_SPA_Camposagrado"
+	enable=yes
+}
+leader={
+	id=55030
+	name="Don Juan Caraffa"
+	type=land
+	#36
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_SPA_Caraffa"
+	enable=yes
+}
+leader={
+	id=55034
+	name="Tomás de Morla Conde de Cartaojal"
+	type=land
+	#31
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_SPA_Cartaojal"
+	enable=yes
+}
+leader={
+	id=55036
+	name="Don Francisco Castanos y Aragorri"
+	type=land
+	#2
+	maneuver=4
+	offensive=3
+	defensive=4
+	#add_trait=good_admin_army
+	picture="Unit_SPA_Castanos"
+	enable=yes
+}
+leader={
+	id=55040
+	name="Joaquín Gayoso Conde de San Roman"
+	type=land
+	#43
+	maneuver=3
+	offensive=1
+	defensive=0
+	#add_trait=dispirited_leader
+	picture="Unit_SPA_Cervellon"
+	enable=yes
+}
+leader={
+	id=55042
+	name="Mateo de Toro Conde de la Conquista"
+	type=land
+	#13
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=good_admin_army
+	picture="Unit_SPA_Conquista"
+	enable=yes
+}
+leader={
+	id=55044
+	name="Don Francisco Copons y Navia"
+	type=land
+	#75
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_SPA_Copons"
+	enable=yes
+}
+leader={
+	id=55045
+	name="Antoine Malet de Coupigny"
+	type=land
+	#42
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_SPA_Coupigny"
+	enable=yes
+}
+leader={
+	id=55046
+	name="Francisco Javier Castaños"
+	type=land
+	#42
+	maneuver=4
+	offensive=5
+	defensive=3
+	picture="Unit_SPA_Castanos"
+	enable=yes
+}
+leader={
+	id=55050
+	name="Don Gregorio de la Cuesta"
+	type=land
+	#3
+	maneuver=4
+	offensive=1
+	defensive=2
+	#add_trait=dispersed_move
+	#add_trait=hothead
+	picture="Unit_SPA_Cuesta"
+	enable=yes
+}
+leader={
+	id=55053
+	name="Charles Dumouriez"
+	type=land
+	#99
+	maneuver=5
+	offensive=3
+	defensive=4
+	#add_trait=irregular_fighter
+	#add_trait=superior_tactician
+	picture="Unit_SPA_Dumouriez"
+	enable=yes
+}
+leader={
+	id=55056
+	name="Don Francisco de Eguia Letona"
+	type=land
+	#34
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=cavalryman
+	#add_trait=good_admin_army
+	picture="Unit_SPA_Espana"
+	enable=yes
+}
+leader={
+	id=55057
+	name="Pedro de Alcántara Prince Anglona"
+	type=land
+	#38
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_SPA_Alcantara"
+	enable=yes
+}
+leader={
+	id=55062
+	name="Fernando VII"
+	type=land
+	#1
+	maneuver=1
+	offensive=1
+	defensive=1
+	#add_trait=charismatic
+	#add_trait=dispersed_move
+	picture="Unit_SPA_Fernando"
+	enable=yes
+}
+leader={
+	id=55064
+	name="Don Manuel Freire de Andrade"
+	type=land
+	#37
+	maneuver=4
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	picture="Unit_SPA_Freire"
+	enable=yes
+}
+leader={
+	id=55066
+	name="Don Jose Galluzo"
+	type=land
+	#41
+	maneuver=2
+	offensive=1
+	defensive=1
+	#add_trait=strong_morale
+	picture="Unit_SPA_Galluzo"
+	enable=yes
+}
+leader={
+	id=55069
+	name="Don Pedro Giron"
+	type=land
+	#33
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_SPA_Giron"
+	enable=yes
+}
+leader={
+	id=55070
+	name="Principe Manuel de Godoy"
+	type=land
+	#2
+	maneuver=2
+	offensive=1
+	defensive=1
+	picture="Unit_SPA_Godoy"
+	enable=yes
+}
+leader={
+	id=55072
+	name="Don Jorge Juan Guillelmi"
+	type=land
+	#35
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=artillerist
+	#add_trait=good_admin_army
+	picture="Unit_SPA_Guillelmi"
+	enable=yes
+}
+leader={
+	id=55073
+	name="Don Juan de Henestrosa"
+	type=land
+	#14
+	maneuver=5
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=superior_tactician
+	picture="Unit_SPA_Henestrosa"
+	enable=yes
+}
+leader={
+	id=55074
+	name="Don Joseph Heredia"
+	type=land
+	#15
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_SPA_Heredia"
+	enable=yes
+}
+leader={
+	id=55077
+	name="Duque de Infantado"
+	type=land
+	#16
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=dispirited_leader
+	#add_trait=good_admin_army
+	picture="Unit_SPA_Infantado"
+	enable=yes
+}
+leader={
+	id=55082
+	name="Don Luis Lacy y Gautier"
+	type=land
+	#40
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=infantryman
+	picture="Unit_SPA_Lacy"
+	enable=yes
+}
+leader={
+	id=55087
+	name="Marques de Lazan"
+	type=land
+	#18
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_SPA_Lazan"
+	enable=yes
+}
+leader={
+	id=55095
+	name="Nicolas Mahy"
+	type=land
+	#19
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=infantryman
+	picture="Unit_SPA_Mahy"
+	enable=yes
+}
+leader={
+	id=55101
+	name="Don Gabriel de Mendizabal Iraeta"
+	type=land
+	#35
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=skirmisher
+	picture="Unit_SPA_Mendizabal"
+	enable=yes
+}
+leader={
+	id=55113
+	name="Don Enrique O'Donnell"
+	type=land
+	#20
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=superior_tactician
+	#add_trait=adept_raider
+	picture="Unit_SPA_EODonnel"
+	enable=yes
+}
+leader={
+	id=55115
+	name="Don Gonzalo O'Farrill y Herrera"
+	type=land
+	#21
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=artillerist
+	#add_trait=good_admin_army
+	picture="Unit_SPA_OFarrill"
+	enable=yes
+}
+leader={
+	id=55119
+	name="Marques del Palacio"
+	type=land
+	#23
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_SPA_Palacio"
+	enable=yes
+}
+leader={
+	id=55120
+	name="Jose Palafox y Melci"
+	type=land
+	#22
+	maneuver=3
+	offensive=4
+	defensive=4
+	#add_trait=good_admin_army
+	#add_trait=entrencher
+	picture="Unit_SPA_Palafox"
+	enable=yes
+}
+leader={
+	id=55121
+	name="Duque del Parque"
+	type=land
+	#24
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=cavalryman
+	#add_trait=fast_move
+	picture="Unit_SPA_Parque"
+	enable=yes
+}
+leader={
+	id=55123
+	name="Don Miguel de La Pena"
+	type=land
+	#17
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=slow_move
+	picture="Unit_SPA_Pena"
+	enable=yes
+}
+leader={
+	id=55125
+	name="Don Juan de Pignatelli"
+	type=land
+	#47
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=good_admin_army
+	#add_trait=patriot
+	picture="Unit_SPA_Pignatelli"
+	enable=yes
+}
+leader={
+	id=55130
+	name="Teodoro Reding von Biberegg"
+	type=land
+	#25
+	maneuver=4
+	offensive=4
+	defensive=4
+	#add_trait=good_admin_army
+	#add_trait=militiaman
+	picture="Unit_SPA_Reding"
+	enable=yes
+}
+leader={
+	id=55138
+	name="Pedro Caro Marques de La Romana"
+	type=land
+	#5
+	maneuver=4
+	offensive=1
+	defensive=2
+	#add_trait=charismatic
+	#add_trait=adept_raider
+	picture="Unit_SPA_Romana"
+	enable=yes
+}
+leader={
+	id=55141
+	name="Jose de Mazarredo y Salazar"
+	type=sea
+	#51
+	maneuver=5
+	offensive=6
+	defensive=5
+	#add_trait=charismatic
+	picture="Unit_SPA_Salazar"
+	enable=yes
+}
+leader={
+	id=55142
+	name="Don Jose Salcedo"
+	type=land
+	#17
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=good_admin_army
+	picture="Unit_SPA_Salcedo"
+	enable=no
+}
+leader={
+	id=55143
+	name="Benito San Juan"
+	type=land
+	#145
+	maneuver=2
+	offensive=1
+	defensive=1
+	#add_trait=brave
+	picture="Unit_SPA_General2"
+	enable=yes
+}
+leader={
+	id=55145
+	name="Don Juan de Santoclides"
+	type=land
+	#10
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_SPA_Santoclides"
+	enable=yes
+}
+leader={
+	id=55148
+	name="Francisco Solano y Ruiz"
+	type=land
+	#27
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_SPA_Solano"
+	enable=yes
+}
+leader={
+	id=55155
+	name="Don Francisco Venegas de Saavedra"
+	type=land
+	#39
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_SPA_Venegas"
+	enable=yes
+}
+leader={
+	id=55162
+	name="Juan Miguel de Vives"
+	type=land
+	#11
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_SPA_Vives"
+	enable=yes
+}
+leader={
+	id=55187
+	name="Baltasar Hidalgo de Cisneros"
+	type=sea
+	#1
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_SPA_Cisneros"
+	enable=yes
+}
+leader={
+	id=55189
+	name="Don Jose de Cordova"
+	type=sea
+	#2
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_SPA_Cordova"
+	enable=yes
+}
+leader={
+	id=55192
+	name="Federico Carlos Gravina y Nápoli"
+	type=sea
+	#3
+	maneuver=5
+	offensive=5
+	defensive=5
+	picture="Unit_SPA_Gravina"
+	enable=yes
+}
+leader={
+	id=55193
+	name="Enrique Macdonell"
+	type=sea
+	#3
+	maneuver=4
+	offensive=4
+	defensive=4
+	picture="Unit_SPA_Macdonell"
+	enable=yes
+} 
+leader={
+	id=55194
+	name="Cayetano Valdés"
+	type=sea
+	#3
+	maneuver=5
+	offensive=2
+	defensive=2
+	picture="Unit_SPA_Valdes"
+	enable=yes
+} 
+leader={
+	id=55195
+	name="Don Jose Salcedo"
+	type=sea
+	#3
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_SPA_Salcedo"
+	enable=yes
+}
+leader={
+	id=55196
+	name="Ignacio Maria de Álava"
+	type=sea
+	#4
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=good_admin_army
+	picture="Unit_SPA_IAlava"
+	enable=yes
+}
+leader={
+	id=55197
+	name="José de Bustamante y Guerra"
+	type=sea
+	#5
+	maneuver=3
+	offensive=2
+	defensive=1
+	picture="Unit_SPA_Bustamante"
+	enable=yes
+}
+leader={
+	id=55198
+	name="Francisco de Eliza"
+	type=sea
+	#6
+	maneuver=5
+	offensive=2
+	defensive=1
+	picture="Unit_CMN_General6"
+	enable=yes
+}
+leader={
+	id=55199
+	name="Dionisio Alcalá Galiano"
+	type=sea
+	#7
+	maneuver=5
+	offensive=2
+	defensive=2
+	picture="Unit_SPA_Galiano"
+	enable=yes
+}
+leader={
+	id=55200
+	name="José Antonio Pareja"
+	type=sea
+	#7
+	maneuver=3
+	offensive=2
+	defensive=3
+	picture="Unit_SPA_Pareja"
+	enable=yes
+}
+leader={
+	id=55201
+	name="Retrato de Francisco Xavier"
+	type=sea
+	#7
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_SPA_FranciscoXavier"
+	enable=yes
+}

@@ -1,0 +1,138 @@
+# Tunisia 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+# setup 
+
+# Army 
+
+army = {
+	name = "Tuniz Army"
+	location = "Bizerte"
+	leader = "Slimane-Kahia"
+
+	left = {
+		name = "Tunis Levy"
+		type = TUN_Militia_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Kairwan Levy"
+		type = TUN_Militia_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Arad Cavalry"
+		type = TUN_Levy_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Pacha Guards"
+		type = TUN_Janissary_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Maktar Levy"
+		type = TUN_Militia_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Bizerte Levy"
+		type = TUN_Militia_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Kebili Levy"
+		type = TUN_Militia_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "Tozeur Levy"
+		type = TUN_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Beja Levy"
+		type = TUN_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Tunizian Garnison"
+	location = "Tunis"
+	leader = "Youssof Sahab-el-Taba"
+
+	left = {
+		name = "Tabarka Levy"
+		type = TUN_Militia_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Hammamet Levy"
+		type = TUN_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Tunis Levy"
+		type = TUN_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Tuniz Reinforcements"
+	location = "Tunis"
+	leader = "Moustafa-Englitz-bey"
+
+	reserves = {
+		name = "Tunis Reinforcement"
+		type = TUN_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Tunisian Fleet"
+	location = "Tunis"
+	
+	squadron = {
+		name = "Beber Sq. #1"
+		type = TUN_Xebec_1805
+		experience = 30
+	}
+	squadron = {
+		name = "Beber Sq. #2"
+		type = TUN_Xebec_1805
+		experience = 20
+	}
+	squadron = {
+		name = "Beber Sq. #3"
+		type = TUN_Xebec_1805
+		experience = 10
+	}
+}
+navy = {
+	name = "Tunisian Transport"
+	location = "Tunis"
+	squadron = {
+		name = "El-Transporte Sq."
+		type = TUN_Troop_Transport_1805
+		experience = 0
+	}
+}
+# Garrisons
+
+# End of file

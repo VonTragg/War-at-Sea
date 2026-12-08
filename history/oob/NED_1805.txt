@@ -1,0 +1,182 @@
+# Holland 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+# Setup 
+
+# Army 
+
+army = {
+	name = "Walkeren Camp"
+	location = "Antwerpen"
+	leader = "Julius van Zuylen van Nijevelt"
+
+	left = {
+		name = "Brigade Osten"
+		type = NED_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Brigade Arnaud"
+		type = NED_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "Brigade Godinot"
+		type = NED_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Art. Pied 1 & 2 Bat."
+		type = NED_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Art. Pied 3 & 4 Bat."
+		type = NED_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "2 Bie Che."
+		type = NED_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Escadre du Texel"
+	location = "Amsterdam"
+	leader = "Carel Hendrik Verhuell"
+
+	squadron = {
+		name = "Wreker Sq."
+		type = NED_Second_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Johan de Witt Sq."
+		type = NED_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Korteneaer Sq."
+		type = NED_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Korteneaer Sq."
+		type = NED_Fourth_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Eendracht Sq."
+		type = NED_Frigate_1805
+		experience = 30
+	}
+
+	squadron = {
+		name = "Phoenix Sq."
+		type = NED_Frigate_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Pallas Sq."
+		type = NED_Frigate_1805
+		experience = 10
+	}
+}
+navy = {
+	name = "Merchants du Amsterdam"
+	location = "Amsterdam"
+
+	squadron = {
+		name = "Transport Sq."
+		type = NED_Troop_Transport_1805
+		experience = 20
+	}
+}
+
+
+# Garrisons
+
+garrison_unit = {
+	name = "Garnison d'Anvers"
+	location = "Antwerpen"
+
+	reserves = {
+		name = "Brigade Van Dien"
+		type = NED_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie d'Antwerp"
+		type = NED_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Flessingue"
+	location = "Vlissingen"
+
+	reserves = {
+		name = "Brigade Herring"
+		type = NED_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie de Vlissingen"
+		type = NED_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison d'Amsterdam"
+	location = "Amsterdam"
+
+	reserves = {
+		name = "Brigade Vlaminck"
+		type = NED_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie d'Amsterdam"
+		type = NED_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Breda"
+	location = "Breda"
+
+	reserves = {
+		name = "Brigade Duisberg"
+		type = NED_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bie Den Haag"
+		type = NED_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+# End of File

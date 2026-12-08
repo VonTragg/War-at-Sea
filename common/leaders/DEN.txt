@@ -1,0 +1,277 @@
+leader={
+	id=22001
+	name="Karl von Hesse-Kassel"
+	type=land
+	#3
+	maneuver=2
+	offensive=1
+	defensive=2
+	picture="Unit_DEN_von_Hessen-Kassel"
+	enable=yes
+}
+leader={
+	id=22002
+	name="Carl Johann Georg von Düring"
+	type=land
+	#76
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_DEN_During"
+	enable=yes
+}
+leader={
+	id=22003
+	name="Christopher Frederik Lowzow"
+	type=land
+	#55
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_DEN_Lowzow"
+	enable=yes
+}
+leader={
+	id=22004
+	name="Fredrik von Hessen"
+	type=land
+	#38
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="DEN_Prince_Frederick"
+	enable=yes
+}
+leader={
+	id=22005
+	name="Heinrich Ernst Peymann"
+	type=land
+	#27
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_DEN_Peymann"
+	enable=yes
+}
+leader={
+	id=22006
+	name="W.F. Philip von Württemberg"
+	type=land
+	#76
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_DEN_von_Wuerttemberg"
+	enable=yes
+}
+leader={ #NEW
+	id=22009
+	name="Christian August von Augustenborg"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=3
+	picture="Unit_DEN_von_Augustenborg"
+	enable=yes
+}
+leader={ #NEW
+	id=22010
+	name="Christian von Hessen"
+	type=land
+	#75
+	maneuver=5
+	offensive=1
+	defensive=1
+	picture="Unit_DEN_Hessen"
+	enable=yes
+}
+leader={ #NEW
+	id=22011
+	name="Joachim Melchior Holten Castenschiold"
+	type=land
+	maneuver=2
+	offensive=2
+	defensive=2
+	picture="Unit_DEN_Castenschiold"
+	enable=yes
+}
+leader={ #NEW
+	id=22012
+	name="Johann von Ewald"
+	type=land
+	maneuver=5
+	offensive=5
+	defensive=5
+	picture="Unit_DEN_Ewald"
+	enable=yes
+}
+leader={
+	id=22007
+	name="Steen Andersen Bille"
+	type=sea
+	#1
+	maneuver=4
+	offensive=3
+	defensive=3
+	picture="Unit_DEN_Bille"
+	enable=yes
+}
+leader={
+	id=22008
+	name="Johann Olfert Fisher"
+	type=sea
+	#3
+	maneuver=5
+	offensive=4
+	defensive=4
+	picture="Unit_DEN_Fisher"
+	enable=yes
+}
+leader={
+	id=22017
+	name="Hans Peter Holm"
+	type=sea
+	#88
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_DEN_Holm"
+	enable=yes
+}
+leader={
+	id=22018
+	name="Bernhard Ditlef von Staffeldt"
+	type=land
+	#67
+	maneuver=4
+	offensive=3
+	defensive=3
+	picture="Unit_DEN_Staffeldt"
+	enable=yes
+}
+leader={
+	id=22019
+	name="Peter Lotharius Oxholm"
+	type=land
+	#44
+	maneuver=3
+	offensive=2
+	defensive=4
+	picture="Unit_DEN_Oxholm"
+	enable=yes
+}
+
+leader={ #NEW
+	id=22013
+	name="Michael Johannes Petronius Bille"
+	type=sea
+	#3
+	maneuver=5
+	offensive=3
+	defensive=3
+	picture="Unit_CMN_General4"
+	enable=yes
+}
+
+leader={ #NEW
+	id=22014
+	name="Jochum Nicolay Müller"
+	type=sea
+	#44
+	maneuver=3
+	offensive=3
+	defensive=4
+	#add_trait=naval_galley_i
+	picture="Unit_DEN_Muller"
+	enable=yes
+}
+
+leader={ #NEW
+	id=22015
+	name="Peter Frederik Wulff"
+	type=sea
+	#50
+	maneuver=4
+	offensive=3
+	defensive=2
+	picture="Unit_DEN_Wulff"
+	enable=yes
+}
+leader={ 
+	id=22016
+	name="Carl Wilhelm Jessen"
+	type=sea
+	#29
+	maneuver=4
+	offensive=3
+	defensive=3
+	picture="Unit_DEN_Jessen"
+	enable=yes
+}
+leader={ 
+	id=22020
+	name="Søren Adolph Bille"
+	type=sea
+	#35
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=naval_galley_i
+	picture="Unit_CMN_Admiral1"
+	enable=yes
+}
+leader={ 
+	id=22021
+	name="Daniel Ernst Bille"
+	type=sea
+	#30
+	maneuver=4
+	offensive=2
+	defensive=4
+	picture="Unit_CMN_General5"
+	enable=yes
+}
+leader={ 
+	id=22022
+	name="Peter Norden Solling"
+	type=sea
+	#25
+	maneuver=4
+	offensive=3
+	defensive=4
+	picture="Unit_DEN_Solling"
+	enable=yes
+}
+leader={ 
+	id=22023
+	name="Jorgen Balthazar Wintherfeldt"
+	type=sea
+	#2
+	maneuver=4
+	offensive=4
+	defensive=4
+	picture="Unit_DEN_Wintherfeldt"
+	enable=yes
+}
+leader={ 
+	id=22024
+	name="Frederik Christian Riisbrigh"
+	type=sea
+	#8
+	maneuver=3
+	offensive=3
+	defensive=4
+	picture="Unit_DEN_Riisbrigh"
+	enable=yes
+}
+leader={ 
+	id=22025
+	name="Johan Cornelius Krieger"
+	type=sea
+	#19
+	maneuver=4
+	offensive=4
+	defensive=2
+	picture="Unit_DEN_Krieger"
+	enable=yes
+}

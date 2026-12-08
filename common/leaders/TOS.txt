@@ -1,0 +1,22 @@
+leader={
+	id=60001
+	name="Antonio Brunelli"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=60002
+	name="Antonio Brunelli"
+	type=Sea
+	#1
+	maneuver=5
+	offensive=4
+	defensive=4
+	picture="Unit_TOS_Malaspina"
+	enable=yes
+}

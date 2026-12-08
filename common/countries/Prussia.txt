@@ -1,0 +1,64 @@
+#Country Name: Prussia - PRU
+
+color = { 90  89  85 }
+
+full_name = "Kingdom of Prussia"
+
+#status = great_power
+
+graphical_culture = northerngfx
+
+
+
+#region = prussia
+
+#NEW
+land_dominance = 776 #Zamosch
+
+#Into Western Germany
+land_dominance = 552 # Leipzig
+land_dominance = 476 # Brunswick
+land_dominance = 471 # Hanover
+land_dominance = 460 # Kassel
+
+#In the East
+land_dominance = 783 #Warsaw
+land_dominance = 1355 #Kowno
+land_dominance = 1386 #Vilnius
+land_dominance = 1404 #Dvinsk
+
+#In the South
+land_dominance = 503 #Nurnberg
+land_dominance = 518 #Munich
+
+#The Southern Batlic
+naval_dominance = 527 #Rostock
+naval_dominance = 522 #Kiel
+naval_dominance = 533 #Stralsund
+
+#Controlling the Sound
+naval_dominance = 837 #Copenhagen
+naval_dominance = 873 #Malmo
+
+#The Eastern Baltic 
+naval_dominance = 1343 #Libau
+naval_dominance = 1345 #Windau
+naval_dominance = 1397 #Riga
+
+#Into the North Sea
+naval_dominance = 434 #Amsterdam
+naval_dominance = 412 #Brugge
+naval_dominance = 71 #Norwich
+
+
+
+ship_names = {
+	"Stettin" "Hamburg" "Kustrin" "Kolberg" "Kœnig von Preussen" "Prinz von Preussen" "Kœnig Heinrich" "Kœnig Wilhelm" "Jupiter" "Mars" "Neptunus" "Merkurius" "Lübeck" "Franklin" "Eckernförde" "Barbarossa" "Frankfurt" "Hansa" "Diana"
+}
+
+army_names = { 
+	"Preußen Armee" "Elbe Armee" "Schlesien Armee" "Nord Armee" "Niederrhein Armee"
+}
+
+fleet_names = { "Nordsee Schwadron" "Ostsee Flotte" }
+

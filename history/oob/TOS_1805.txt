@@ -1,0 +1,34 @@
+# Regno di Etruria (Tuscany) 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+# setup 
+
+# Army 
+
+army = {
+	name = "Armata d'Etruria"
+	location = "Firenze"
+
+	reserves = {
+		name = "Brigata Reale Toscano"
+		type = TOS_Infantry_Brigade_1805
+		experience = 30
+	}
+}
+
+army = {
+	name = "Corpo de Livorno"
+	location = "Livorno"
+
+	reserves = {
+		name = "Brigata Livorno"
+		type = TOS_Infantry_Brigade_1805
+		experience = 10
+	}
+}
+
+# Garrisons
+
+
+# End of file

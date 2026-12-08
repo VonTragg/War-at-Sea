@@ -1,0 +1,57 @@
+#Country Name: Persia - PER
+
+color = { 158  206  0 }
+
+#Starting 1
+land_dominance = 2201 #Ardabil
+land_dominance = 2109 #Bokan
+
+#Advance the Caucasian Frontier
+land_dominance = 1968 #Vadlikarkaz
+land_dominance = 1947 #Pyatigorsk
+land_dominance = 1955 #Ustargardoy
+land_dominance = 1980 #Tiflis
+
+#Turkish expansion
+land_dominance = 1191 #Kars
+land_dominance = 1213 #Van
+land_dominance = 1227 #Erbil
+land_dominance = 1246 #Bagdat
+land_dominance = 1268 #Kuwait
+
+#Starting 1
+naval_dominance = 1265 #Al Bazra
+
+#Black Sea Access
+naval_dominance = 1930 #Novorossiysk
+naval_dominance = 1962 #Sochi
+naval_dominance = 1973 #Batum
+
+#Trade up the Suez
+naval_dominance = 1318 #Taba
+naval_dominance = 1327 #Suez
+naval_dominance = 1339 #Alexandria
+naval_dominance = 1337 #Damietta
+
+#Central Med Trade
+naval_dominance = 387 #Cagliari
+naval_dominance = 2053 #Tunis
+
+#Caspian Sea
+naval_dominance = 1900 #Astrakhan
+
+
+graphical_culture = muslimgfx
+
+army_names = { "Persian Army" }
+
+fleet_names = { "Persian Fleet" }
+
+ship_names = {
+	"Agas" "Ahurani" "Allatum" "Anahita" "Apam-natat" "Armaiti" "Asto Vidatu" "Bahram" "Camros" "Dahhak" "Drug" "Drvaspa" "Gao-kerena" "Geus-Urvan" "Hvar" "Izha" "Kavi" "Mah" "Manuchihir" "Menog" "Neriosang" "Rapithwin" "Simurgh" "Tawrich" "Vanant" "Vouruskasha" "Yezidi" "Zam-Armatay"
+	"Abathur" "Ahriman" "Aka Manah" "Amashaspan" "Angra Mainyu" "Apaosa" "Arsaces" "Astvat-Ereta"
+	"Atar" "Burijas" "Daena" "Dev" "Frashegird" "Gayomard" "Haoma" "Hvarekhshaeta" "Jamshid" "Khara" "Mahre" "Mao" "Mithra" "Ormazd" "Rashnu" "Spenta Mainyu" "Thunaupa" "Vata" "Yam" "Yima" "Zarathustra"
+	"Adamn Kasia" "Ahura" "Airyaman" "Ameratat" "Anjuman" "Aredvi" "Asha vahista"
+	"Azi Dahaka" "Bushyasta" "Daevas" "Diwe" "Fravashis" "Gayomart" "Haurvatat" "Indar" "Jeh" "Khshathra vairya" "Mahrianag" "Mashyane" "Nairyosangha" "Peris" "Rustam" "Sraosa" "Tistrya" "Verethragna" "Yasht" "Zal" "Zarich" "Aesma Daeva" "Ahura Mazda" "Aladdin" "Amesha Spentas" "Arishtat" "Asman"
+	"Baga" "Buyasta" "Ahaka" "Dena" "Gandarewa" "Geus-Tasan" "Humay" "Indra" "Karshipta" "Kundrav" "Manu" "Mashye" "Nanghaithya" "Peshdadians" "Saurva" "Srosh" "Tushnamatay" "Vohu Manah" "Yazata" "Zam" "Zend-Avesta" "Zurvan"
+}

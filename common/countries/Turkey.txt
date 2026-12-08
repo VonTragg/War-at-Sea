@@ -1,0 +1,69 @@
+#Country Name: Please see filename.
+
+color = { 149  178  78 }
+
+graphical_culture = muslimgfx
+
+#The Balkan Border Fortresses
+land_dominance = 704 #Termesvar
+land_dominance = 680 #Peterwardein
+
+#The Adriatic
+land_dominance = 954 #Ragusa
+land_dominance = 952 #Split
+
+#Egypt
+land_dominance = 1334 #Cario
+land_dominance = 1339 #Alexandria
+
+#Advance the Caucasian Frontier
+land_dominance = 1968 #Vadlikarkaz
+
+#Regain Persian Gulf port
+land_dominance = 1265 #Al Bazra
+
+#Montenegro once and for all
+land_dominance = 976 #Skhodra
+
+#Defend the Danube
+land_dominance = 1551 #Nemirov
+land_dominance = 1545 #Nikolaiev
+
+#Reassert Vasalage
+land_dominance = 1337 #Damietta
+land_dominance = 2019 #Fez
+
+#NEW
+naval_dominance = 390 #Messina
+
+#The Black Sea
+naval_dominance = 1543 #Odessa
+naval_dominance = 1760 #Sevastopol
+naval_dominance = 1762 #Kerch
+
+#The Eastern Med
+naval_dominance = 1083 #Corfu 
+
+
+#Central Med
+naval_dominance = 394 #Malta
+
+#Reassert Vasalage
+naval_dominance = 2041 #Alger
+naval_dominance = 2053 #Tunis
+naval_dominance = 2070 #Tripoli
+
+ship_names = { 
+	"Masudiya" "Sadd al Bahri" "Ankay i Barhi" "Taus i Barhi" "Tevfik Nyuma" "Bisharet Nyuma" "Killid i Barhi" "Heybetendaz" "Melek i Barhi" "Sayyad i Barhi" "Gulbang i Nusret" "Jebel Andaz" "Malbaik Nesuret" "Bedr-i-Zafar" "Meskeni Ghazi" "Fakim-i-Zaffar" "Nessim"
+	"Iskenderiya" "Badere-i-Zaffer" "Mahubey Subham" "Metelin" "Denyuvet" "Rahbar i Alam"
+	"Messudie" "Seimije" "Yildiz" "Auni Allah" "Selimier" "Caudan Pasha" "Osman" "Barbarossa" "Sakarya" "Preveze" "Selim" "Arni-Illah" "Rhodos" "Metlin" "Fazli Allah" "Istanbul" "Smyrna" "Samsun" "Sinop"
+}
+
+army_names = { 
+	"Ottoman Army" "Army of the Caucasus" "Army of Syria" "Army of Egypt" "Army of the Balkans"
+}
+
+fleet_names = { 
+	"Ottoman Fleet" "Black Sea Squadron" "Levant Squadron"
+}
+

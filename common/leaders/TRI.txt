@@ -1,0 +1,82 @@
+leader={
+	id=61001
+	name="Yusuf Karamanli"
+	type=land
+	#5
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="TRI_Mahmoud_Bey"
+	enable=yes
+}
+leader={
+	id=61002
+	name="Hassan Bey"
+	type=land
+	#22
+	maneuver=2
+	offensive=0
+	defensive=1
+	picture="Unit_MAR_General1"
+	enable=yes
+}
+leader={
+	id=61003
+	name="Mustafa Bey"
+	type=land
+	#30
+	maneuver=2
+	offensive=1
+	defensive=0
+	#add_trait=nulltrait
+	picture="Unit_TUR_General2"
+	enable=yes
+}
+leader={
+	id=61004
+	name="Said Bey"
+	type=land
+	#40
+	maneuver=4
+	offensive=3
+	defensive=1
+	#add_trait=nulltrait
+	picture="Unit_MAR_General2"
+	enable=yes
+}
+leader={
+	id=61005
+	name="Mustafi Bey"
+	type=land
+	#50
+	maneuver=3
+	offensive=2
+	defensive=3
+	#add_trait=nulltrait
+	picture="Unit_MAR_General3"
+	enable=yes
+}
+leader={
+	id=61006
+	name="Mustifa Bey"
+	type=sea
+	#30
+	maneuver=2
+	offensive=1
+	defensive=1
+	#add_trait=nulltrait
+	picture="Unit_MAR_General2"
+	enable=yes
+}
+leader={
+	id=61007
+	name="Raïs Mahomet Rous"
+	type=sea
+	#20
+	maneuver=4
+	offensive=3
+	defensive=2
+	#add_trait=nulltrait
+	picture="Unit_MAR_General5"
+	enable=yes
+}

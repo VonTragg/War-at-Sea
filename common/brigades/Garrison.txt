@@ -1,0 +1,8 @@
+--- = {
+	brigade = {
+		name = Garrison
+		count = 3000
+		type = infantry_brigade
+		picture = Garrison
+	}
+}

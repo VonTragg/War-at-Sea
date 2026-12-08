@@ -1,0 +1,22 @@
+leader={
+	id=37001
+	name="Alexandru Moruzi"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=37002
+	name="Scarlat Callimachi"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}

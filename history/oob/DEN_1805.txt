@@ -1,0 +1,386 @@
+# Denmark 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+HRE = { military_access = yes }
+MEK = { military_access = yes }
+
+# Setup 
+
+# Army 
+
+army = {
+	name = "Holstein Corps"
+	location = "Kiel"
+	leader = "W.F. Philip von Württemberg"
+
+	left = {
+		name = "Advanced Guard"
+		type = DEN_Infantry_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Leth Brigade"
+		type = DEN_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Kristian Brigade"
+		type = DEN_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Bielfeld Brigade"
+		type = DEN_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "1st Division Art."
+		type = DEN_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "1st Cavalry Brigade"
+		type = DEN_Guard_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "2nd Cavalry Brigade"
+		type = DEN_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "2nd Division Art."
+		type = DEN_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Lepel Brigade"
+		type = DEN_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Holstein Brigade"
+		type = DEN_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "3rd Cavalry Brigade"
+		type = DEN_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Holstein Train"
+		type = DEN_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Home Corps"
+	location = "Kobenhavn"
+	leader = "Heinrich Ernst Peymann"
+
+	left = {
+		name = "Bechtolsheim Brigade"
+		type = DEN_Guard_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Waldeck Brigade"
+		type = DEN_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Schulenburg Brigade"
+		type = DEN_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Lesson Brigade"
+		type = DEN_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "1st Division Art."
+		type = DEN_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Lützow Brigade"
+		type = DEN_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Marine Brigade"
+		type = DEN_Marine_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Holstein Brigade"
+		type = DEN_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Sjaelland Train"
+		type = DEN_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Norwegian Corps"
+	location = "Fredrikstad"
+	leader = "Fredrik von Hessen"
+
+	left = {
+		name = "Norge Guard Brigade"
+		type = DEN_Guard_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Agerhus Brigade"
+		type = DEN_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Nordenfeld Brigade"
+		type = DEN_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Bergen Brigade"
+		type = DEN_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Askold Brigade"
+		type = DEN_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "4th Cavalry Brigade"
+		type = DEN_Dragoon_Brigade_1805
+		experience = 10
+	}
+
+	right = {
+		name = "Norge Brigade"
+		type = DEN_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Norge Art."
+		type = DEN_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Norge Train"
+		type = DEN_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Dansk Flotte"
+	location = "Kobenhavn"
+	leader = "Steen Andersen Bille"
+
+	squadron = {
+		name = "Christian VII Sq."
+		type = DEN_Second_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Neptune Sq."
+		type = DEN_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+
+	squadron = {
+		name = "Waldemar Sq."
+		type = DEN_Third_Rank_SOL_1805
+		experience = 10
+
+	}
+
+	squadron = {
+		name = "Odin Sq."
+		type = DEN_Third_Rank_SOL_1805
+		experience = 10
+
+	}
+
+	squadron = {
+		name = "Pr. Wilhelmine Caroline Sq."
+		type = DEN_Fourth_Rank_SOL_1805
+		experience = 10
+	}
+
+
+	squadron = {
+		name = "Mars Sq."
+		type = DEN_Fourth_Rank_SOL_1805
+		experience = 10
+	}
+
+
+	squadron = {
+		name = "Perlen Sq."
+		type = DEN_Frigate_1805
+		experience = 10
+
+	}
+
+	squadron = {
+		name = "Diana Sq."
+		type = DEN_Frigate_1805
+		experience = 10
+
+	}
+
+	squadron = {
+		name = "Triton Sq."
+		type = DEN_Frigate_1805
+		experience = 10
+	}
+
+}
+
+navy = {
+	name = "Dansk Transport Flotte"
+	location = "Kobenhavn"
+	
+	squadron = {
+		name = "1st Transport Sq."
+		type = DEN_Troop_Transport_1805
+		experience = 10
+	}
+}
+
+navy = {
+	name = "Fredrikstad Flottan"
+	location = "Fredrikstad"
+	leader = "Jochum Nicolay Müller"
+
+	squadron = {
+		name = "1st Kust Sq."
+		type = DEN_Xebec_1805
+		experience = 20
+	}
+}
+
+navy = {
+	name = "Bergen Flottan"
+	location = "Bergen"
+	leader = "Peter Frederik Wulff"
+
+	squadron = {
+		name = "2nd Kust Sq."
+		type = DEN_Xebec_1805
+		experience = 20
+	}
+}
+
+navy = {
+	name = "Fredericia Flottan"
+	location = "Fredericia"
+	leader = "Søren Adolph Bille"
+
+	squadron = {
+		name = "3rd Kust Sq."
+		type = DEN_Xebec_1805
+		experience = 20
+	}
+}
+
+# Garrisons
+
+garrison_unit = {
+	name = "Copenhagen Garrison"
+	location = "Kobenhavn"
+
+	center = {
+		name = "Kobenhavn Rgt"
+		type = DEN_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Kobenhavn Gar."
+		type = DEN_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Kobenhavn Batteries"
+		type = DEN_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Fredericia Garrison"
+	location = "Fredericia"
+
+	reserves = {
+		name = "Fredericia Rgt"
+		type = DEN_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Fredrikstad Garrison"
+	location = "Fredrikstad"
+
+	center = {
+		name = "Fredrikstad Rgt"
+		type = DEN_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Fredrikstad Gar."
+		type = DEN_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Fredrikstad Batteries"
+		type = DEN_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+# End of File

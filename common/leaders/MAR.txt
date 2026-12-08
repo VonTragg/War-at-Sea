@@ -1,0 +1,55 @@
+leader={
+	id=35001
+	name="Moulay Slimane Ibn Mohammed"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="MAR_King2"
+	enable=yes
+}
+leader={
+	id=35002
+	name="Caïd El-Hakmaouï"
+	type=land
+	#1
+	maneuver=2
+	offensive=1
+	defensive=1
+	picture="Unit_MAR_General3"
+	enable=yes
+}
+leader={
+	id=35003
+	name="Dahmane-es-Soueïdi"
+	type=land
+	#1
+	maneuver=2
+	offensive=2
+	defensive=1
+	picture="Unit_MAR_General1"
+	enable=yes
+}
+leader = {
+	id=35004
+	name="Caïd Ed-doukhan"
+	type=sea
+	#2
+	maneuver=2
+	offensive=2
+	defensive=1
+	picture="Unit_MAR_General2"
+	enable=yes
+}
+leader = {
+	id=35005
+	name="Khodjet el Bandjek"
+	type=sea
+	#5
+	maneuver=4
+	offensive=3
+	defensive=1
+	picture="Unit_MAR_General4"
+	enable=yes
+}

@@ -1,0 +1,61 @@
+#Country Name: Please see filename.
+
+color = { 249  174  187 }
+
+graphical_culture = southerngfx
+
+#Owned
+naval_dominance = 92 #Lisbon
+naval_dominance = 98 #Oporto
+
+#Spain
+land_dominance = 121 #Santander
+land_dominance = 122 #Bilbao
+land_dominance = 127 #San Sebastián
+
+#France
+land_dominance = 199 #Bayonne
+
+#Gibraltar
+land_dominance = 129 #Gibraltar
+
+#Egypt
+land_dominance = 1327 #Suez
+
+#North Africa
+land_dominance = 2019 #Fes 
+land_dominance = 2007 #Marrakech
+land_dominance = 2041 #Algeries
+land_dominance = 2021 #Melilla
+land_dominance = 2053 #Tunis
+
+#Sardinia
+naval_dominance = 196 #Palma
+
+#North Africa
+naval_dominance = 1337 #Damietta
+naval_dominance = 2002 #Safi
+naval_dominance = 2015 #Tangier
+naval_dominance = 2028 #Mers El Kebir
+naval_dominance = 2048 #Annaba
+
+#More Spain
+naval_dominance = 103 #La Coruña
+naval_dominance = 2090 #Candia
+
+#Bit of Holland
+naval_dominance = 430 #Vlissingen
+
+
+ship_names = { 
+	"NS da Conceiçao" "Príncipe Real" "Vasco de Gama" "NS do Pilar" "Conde Dom Henrique" "Rainha de Portugal" "Cabo de Sao Vicente" "Príncipe do Brasil" "NS do Monte do Carmo" "Conceiçao do Jesus" "Maria Primeira" "NS de Ajuda e Sâo Pedro de Alcantara" "Pr. de Beira" "Sâo José e NS des Mercès" "NS Madre de Deus e Sâo José" "Santo Antonio e Sâo José" "Infante Dom Pedro Carlos" "Martin de Freitas" "NS de Don Sucesso" "Sâo Sebastiao"
+	"NS dos Prazeres" "Alfonso de Albuquerque" "NS de Belem e Sâo José"
+	"Minerva" "Perola" "Tritao" "Amazonia" "Princessa Carlotta" "Therisa" "Golfinho" "Uranie" "Ulisses" "Cisne" "Princessa de Brazil" "Thetis" "Torta" "Venus" "Active" "San Antonio e Asia Felis" "Andorinha" "Real Fonsor"
+	"Nossa Senhora do Livramento" "D. João de Castro" "Princesa da Beira" "Nossa Senhora das Necessidades" "Nossa Senhora da Vitória" "S. João" "Urânia" "Vasco da Gama" "D. Maria I" "Nossa Senhora da Graça" 
+	"São Sebastião"  "Amazona" "Activo" "Princesa Carlota" "Vénus" "Pérola" "Príncipe de Beira" "S. Carlos Augusto" "S. João Magnânimo" "Princesa Real" "Medusa" "Temível Portuguesa"
+}
+
+army_names = { "Portuguese Army" }
+
+fleet_names = { "Portuguese Fleet" }
+

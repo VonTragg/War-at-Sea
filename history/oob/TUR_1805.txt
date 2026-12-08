@@ -1,0 +1,811 @@
+# Ottoman Empire 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+EGY = { military_access = yes }
+TUN = { military_access = yes }
+ALG = { military_access = yes }
+TRI = { military_access = yes }
+
+# Army
+
+
+army = {
+	name = "Sultan"
+	location = "Kostantiniyye"
+	leader = "Sultan Selim III"
+
+	reserves = {
+		name = "1. Sipahi Brigade"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 10
+	}
+	
+	left = {
+		name = "1. Yeni-Ceri Brigade"
+		type = TUR_Janissary_Brigade_1805
+		experience = 10
+	}
+
+	flank_leader = {
+		leader = "Kör Yusuf Ziyaüddin Pasha"
+		flank = center
+	}
+
+	center = {
+		name = "2. Yeni-Ceri Brigade"
+		type = TUR_Janissary_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "3. Yeni-Ceri Brigade"
+		type = TUR_Janissary_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "1. Topçu Alayi"
+		type = TUR_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+	
+	right = {
+		name = "4. Yeni-Ceri Brigade"
+		type = TUR_Janissary_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "5. Yeni-Ceri Brigade"
+		type = TUR_Janissary_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "1. Miktar Treni"
+		type = TUR_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Birinci Kolordu"
+	location = "Uskudar"
+	leader = "Ibrahim Bushat Pasha"
+
+	left = {
+		name = "1. Nizam-i-Cedid Brigade"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	left = {
+		name = "1. Suvarileri Brigade"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 10
+	}
+
+	flank_leader = {
+		leader = "Hursid Pasha"
+		flank = center
+	}
+	
+	center = {
+		name = "2. Sipahi Brigade"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "2. Suvarileri Brigade"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 10
+	}
+	
+	right = {
+		name = "2. Topçu Alayi"
+		type = TUR_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "3. Suvarileri Brigade"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 10
+	}
+	
+	reserves = {
+		name = "2. Miktar Treni"
+		type = TUR_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "4. Suvarileri Brigade"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 10
+	}
+
+	reserves = {
+		name = "4. Topçu Alayi"
+		type = TUR_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Bosna"
+	location = "Bosna-Saray"
+	leader = "Hadzi-Mustafa"
+
+	reserves = {
+		name = "Bosna Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Birinci Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Serbia"
+	location = "Belgrad"
+	leader = "Mehmet Pasha"
+
+	reserves = {
+		name = "Serbia Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Ikinci Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Bolgaria"
+	location = "Sofya"
+
+	reserves = {
+		name = "Bulgaria Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Üçüncü Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Rumelia"
+	location = "Varna"
+
+	center = {
+		name = "Rumelia Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Dördüncü Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Besinci Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Yedinci Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Makedonia"
+	location = "Thessaloniki"
+
+	reserves = {
+		name = "Makedonia Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Sekicinci Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Albania"
+	location = "Tiran"
+
+	reserves = {
+		name = "Albania Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Dokuzuncu Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Anatolia"
+	location = "Angora"
+	leader = "Ali Pasha"
+
+	reserves = {
+		name = "5. Suvarileri Brigade"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Angora Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Konya Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Sivas Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "3. Topçu Alayi"
+		type = TUR_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "3. Miktar Treni"
+		type = TUR_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Asya"
+	location = "Smyrna"
+
+	center = {
+		name = "Izmir Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "On Üçüncü Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "5. Topçu Alayi"
+		type = TUR_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Sinope"
+	location = "Sinope"
+
+	reserves = {
+		name = "Sinope Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Onuncu Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+	
+	reserves = {
+		name = "1. Marine Brigade"
+		type = TUR_Marine_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Kavkaz"
+	location = "Kars"
+
+	center = {
+		name = "Kars Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "On Dördüncü Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "On Besinci Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "On Yedinci Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "On Sekicinci Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "5. Topçu Alayi"
+		type = TUR_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Trapzon"
+	location = "Trapzon"
+
+	reserves = {
+		name = "Trabzon Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "On Birinci Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Adalia"
+	location = "Adalia"
+
+	reserves = {
+		name = "Adalia Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "On Ikinci Bashi-bazouk"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Djezzire"
+	location = "Aleppo"
+
+	reserves = {
+		name = "Alep Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Alep Akinci"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Kurdiya"
+	location = "Mosul"
+
+	reserves = {
+		name = "Mosul Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Mosul Akinci"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Iraqya"
+	location = "Baghdad"
+
+	reserves = {
+		name = "Bagdad Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Bagdad Akinci"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "6. Topçu Alayi"
+		type = TUR_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Surya"
+	location = "Dimashq"
+
+	reserves = {
+		name = "Dimashq Timar"
+		type = TUR_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Dimashq Akinci"
+		type = TUR_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "7. Topçu Alayi"
+		type = TUR_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Ottoman Mediterenean Navy"
+	location = "Kostantiniyye"
+	leader = "Said Ali"
+
+	squadron = {
+		name = "Messudieh Sq."
+		type = TUR_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Selimier Sq."
+		type = TUR_Xebec_1805
+		experience = 30
+	}
+
+	squadron = {
+		name = "Sakarya Sq."
+		type = TUR_Xebec_1805
+		experience = 30
+	}
+
+	squadron = {
+		name = "Sakarya Sq."
+		type = TUR_Xebec_1805
+		experience = 30
+	}
+
+	squadron = {
+		name = "Preveze Sq."
+		type = TUR_Xebec_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Preveze Sq."
+		type = TUR_Xebec_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Rhodos Sq."
+		type = TUR_Xebec_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Nessim Sq."
+		type = TUR_Xebec_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Nessim Sq."
+		type = TUR_Xebec_1805
+		experience = 10
+	}
+}
+
+navy = {
+	name = "Ottoman Black Sea Navy"
+	location = "Sinope"
+	leader = "Bekir"
+
+	squadron = {
+		name = "Selimier Sq."
+		type = TUR_Xebec_1805
+		experience = 30
+	}
+
+	squadron = {
+		name = "Rhodos Sq."
+		type = TUR_Xebec_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Nessim Sq."
+		type = TUR_Xebec_1805
+		experience = 10
+	}
+}
+navy = {
+	name = "Ottoman Transport"
+	location = "Bursa"
+	
+	squadron = {
+		name = "1 Transport Sq."
+		type = TUR_Troop_Transport_1805
+	}
+	squadron = {
+		name = "2 Transport Sq."
+		type = TUR_Troop_Transport_1805
+	}
+	squadron = {
+		name = "3 Transport Sq."
+		type = TUR_Troop_Transport_1805
+	}
+	squadron = {
+		name = "4 Transport Sq."
+		type = TUR_Troop_Transport_1805
+	}
+	squadron = {
+		name = "5 Transport Sq."
+		type = TUR_Troop_Transport_1805
+	}
+}
+
+# Garrisons
+
+garrison_unit = {
+	name = "Kostantiniyye Garrison"
+	location = "Kostantiniyye"
+
+	reserves = {
+		name = "Kostantiniyye Garnizon"
+		type = TUR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Golden Horn Batteries"
+		type = TUR_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Smyrna Garnizon"
+	location = "Smyrna"
+
+	reserves = {
+		name = "Kostantiniyye Garnizon"
+		type = TUR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Smyrna Batteries"
+		type = TUR_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Akka Garnizon"
+	location = "Akka"
+
+	reserves = {
+		name = "Akka Garnizon"
+		type = TUR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Akka Batteries"
+		type = TUR_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Candia Garnizon"
+	location = "Candia"
+
+	reserves = {
+		name = "Candia Garnizon"
+		type = TUR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Candia Batteries"
+		type = TUR_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Rodos Garnizon"
+	location = "Rodos"
+
+	reserves = {
+		name = "Rodos Garnizon"
+		type = TUR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Rodos Batteries"
+		type = TUR_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Magusa Garnizon"
+	location = "Magusa"
+
+	reserves = {
+		name = "Magusa Garnizon"
+		type = TUR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Magusa Batteries"
+		type = TUR_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Belgrad Garnizon"
+	location = "Belgrad"
+
+	reserves = {
+		name = "Belgrad Garnizon"
+		type = TUR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Ismail Garnizon"
+	location = "Ismail"
+
+	reserves = {
+		name = "Ismail Garnizon"
+		type = TUR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Rushuk Garnizon"
+	location = "Rushuk"
+
+	reserves = {
+		name = "Rushuk Garnizon"
+		type = TUR_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Tuzla Garnizon"
+	location = "Tuzla"
+
+	reserves = {
+		name = "Tuzla Garnizon"
+		type = TUR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Galatz Garnizon"
+	location = "Galatz"
+
+	reserves = {
+		name = "Galatz Garnizon"
+		type = TUR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Silistre Garnizon"
+	location = "Silistre"
+
+	reserves = {
+		name = "Silistre Garnizon"
+		type = TUR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Kutlofça Garnizon"
+	location = "Kutlofça"
+
+	reserves = {
+		name = "Kutlofça Garnizon"
+		type = TUR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Edirne Garnizon"
+	location = "Edirne"
+
+	reserves = {
+		name = "Edirne Garnizon"
+		type = TUR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Kars Garnizon"
+	location = "Kars"
+
+	reserves = {
+		name = "Kars Garnizon"
+		type = TUR_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+
+# End of file

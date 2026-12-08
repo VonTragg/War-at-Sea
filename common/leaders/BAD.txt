@@ -1,0 +1,70 @@
+leader={
+	id=14001
+	name="Karl-Friedrich von Baden"
+	type=land
+	#16
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=brave
+	picture="Unit_BAD_Baden"
+	enable=yes
+}
+leader={
+	id=14002
+	name="von Clossman"
+	type=land
+	#49
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=14003
+	name="von Harrant"
+	type=land
+	#75
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_BAD_Harrant"
+	enable=yes
+}
+leader={
+	id=14004
+	name="von Hochberg"
+	type=land
+	#45
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=charismatic
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=14005
+	name="C. von Neuenstein"
+	type=land
+	#50
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=14006
+	name="C. R. von Schaeffer"
+	type=land
+	#76
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_CMN_General1"
+	enable=yes
+}

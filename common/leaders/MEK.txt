@@ -1,0 +1,12 @@
+leader=
+{
+	id=36001
+	name="Friedriech-Franz von Mecklenburg-Schwerin"
+	type=land
+	#1
+	maneuver=3
+	offensive=0
+	defensive=0
+	picture="Unit_CMN_General1"
+	enable=yes
+}

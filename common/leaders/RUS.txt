@@ -1,0 +1,922 @@
+leader={
+	id=53001
+	name="Alexander I"
+	type=land
+	#1
+	maneuver=2
+	offensive=2
+	defensive=3
+	#add_trait=charismatic
+	#add_trait=guard_commit
+	picture="Unit_RUS_AlexanderI"
+	enable=yes
+}
+leader={
+	id=53007
+	name="Karl Fedorovich Baggovut"
+	type=land
+	#12
+	maneuver=4
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=superior_tactician
+	picture="Unit_RUS_Baggovut"
+	enable=yes
+}
+leader={
+	id=53008
+	name="Pyotr Ivanovich Bagration"
+	type=land
+	#4
+	maneuver=4
+	offensive=4
+	defensive=5
+	#add_trait=charismatic
+	picture="Unit_RUS_Bagration"
+	enable=yes
+}
+leader={
+	id=53013
+	name="Mikhail Bogdanovich Barclay de Tolly"
+	type=land
+	#1
+	maneuver=3
+	offensive=4
+	defensive=5
+	#add_trait=good_admin_army
+	#add_trait=fire_discipline
+	picture="Unit_RUS_Barclay"
+	enable=yes
+}
+leader={
+	id=53016
+	name="Leonty Leontievich Bennigsen"
+	type=land
+	#2
+	maneuver=3
+	offensive=2
+	defensive=3
+	#add_trait=cavalryman
+	picture="Unit_RUS_Bennigsen"
+	enable=yes
+}
+leader={
+	id=53021
+	name="Mikhail Mikhailovich Borozdin"
+	type=land
+	#19
+	maneuver=3
+	offensive=1
+	defensive=3
+	picture="Unit_RUS_Borozdin"
+	enable=yes
+}
+leader={
+	id=53023
+	name="Frederick Wilhelm Buxhowden"
+	type=land
+	#10
+	maneuver=3
+	offensive=3
+	defensive=4
+	picture="Unit_RUS_Buxhowden"
+	enable=yes
+}
+leader={
+	id=53032
+	name="Nickolay Ivanovich Depreradovich"
+	type=land
+	#16
+	maneuver=3
+	offensive=1
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=brave
+	picture="Unit_RUS_Depreradovich"
+	enable=yes
+}
+leader={
+	id=53034
+	name="Dmitri Sergeivich Dokhturov"
+	type=land
+	#20
+	maneuver=3
+	offensive=3
+	defensive=4
+	#add_trait=infantryman
+	picture="Unit_RUS_Doctorov"
+	enable=yes
+}
+leader={
+	id=53039
+	name="Fedor Fedorovich Ertell"
+	type=land
+	#33
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Ertel"
+	enable=yes
+}
+leader={
+	id=53040
+	name="Ivan Nikolaevich Essen I"
+	type=land
+	#17
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_NEssen"
+	enable=yes
+}
+leader={
+	id=53041
+	name="Peter Kirillovich Essen III"
+	type=land
+	#17
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Essen"
+	enable=yes
+}
+leader={
+	id=53048
+	name="Dmitriy Vladimirovich Golitsyn"
+	type=land
+	#18
+	maneuver=4
+	offensive=3
+	defensive=4
+	#add_trait=cavalryman
+	#add_trait=good_admin_army
+	picture="Unit_RUS_Gollitzin"
+	enable=yes
+}
+leader={
+	id=53049
+	name="Andrey Ivanovich Gorchakov"
+	type=land
+	#34
+	maneuver=2
+	offensive=2
+	defensive=3
+	#add_trait=artillerist
+	picture="Unit_RUS_Gorchakov"
+	enable=yes
+}
+leader={
+	id=53050
+	name="Ivan Vasylievich Gudovich"
+	type=land
+	#125
+	maneuver=3
+	offensive=1
+	defensive=2
+	picture="Unit_RUS_Gudivich"
+	enable=yes
+}
+leader={
+	id=53061
+	name="Mikhail Fedotovich Kamenski"
+	type=land
+	#5
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_RUS_MKamensky"
+	enable=yes
+}
+leader={
+	id=53062
+	name="Nikolay Mikhailovich Kamenski"
+	type=land
+	#55
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_RUS_NKamensky"
+	enable=yes
+}
+leader={
+	id=53063
+	name="Sergei Mikhailovich Kamensky"
+	type=land
+	#35
+	maneuver=3
+	offensive=1
+	defensive=3
+	picture="Unit_RUS_Kamensky"
+	enable=yes
+}
+leader={
+	id=53064
+	name="Peter Mikhailovich Kaptsevich"
+	type=land
+	#41
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Kapzevich"
+	enable=yes
+}
+leader={
+	id=53065
+	name="Akim Akimovich Karpov"
+	type=land
+	#36
+	maneuver=4
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=deep_raider
+	picture="Unit_RUS_Karpov"
+	enable=yes
+}
+leader={
+	id=53071
+	name="Grand Duke Constantine Pavlovich"
+	type=land
+	#9
+	maneuver=3
+	offensive=1
+	defensive=2
+	#add_trait=guard_commit
+	picture="Unit_RUS_Constantin"
+	enable=yes
+}
+leader={
+	id=53072
+	name="Fyodor Korff"
+	type=land
+	#39
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	picture="Unit_RUS_Korff"
+	enable=yes
+}
+leader={
+	id=53080
+	name="Alexander Ivanovich Kutaisov"
+	type=land
+	#37
+	maneuver=3
+	offensive=2
+	defensive=4
+	#add_trait=artillerist
+	#add_trait=siege_expert
+	picture="Unit_RUS_Kutaisov"
+	enable=yes
+}
+leader={
+	id=53081
+	name="Mikhail Illarionovich Golenishchev-Kutuzov"
+	type=land
+	#3
+	maneuver=3
+	offensive=2
+	defensive=4
+	#add_trait=defensive_commander
+	picture="Unit_RUS_Kutuzov"
+	enable=yes
+}
+leader={
+	id=53083
+	name="Alexandre Louis Andrault de Langeron"
+	type=land
+	#5
+	maneuver=3
+	offensive=3
+	defensive=4
+	#add_trait=surpriser
+	#add_trait=good_admin_army
+	picture="Unit_RUS_Langeron"
+	enable=yes
+}
+leader={
+	id=53094
+	name="Maltits"
+	type=land
+	#38
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Maltits"
+	enable=yes
+}
+leader={
+	id=53098
+	name="Mikhail Andreevich Miloradovich"
+	type=land
+	#13
+	maneuver=3
+	offensive=2
+	defensive=4
+	#add_trait=superior_tactician
+	picture="Unit_RUS_Miloradovich"
+	enable=yes
+}
+leader={
+	id=53099
+	name="Jean-Victor Moreau"
+	type=land
+	#30
+	maneuver=5
+	offensive=3
+	defensive=2
+	#add_trait=superior_tactician
+	picture="Unit_RUS_Moreau"
+	enable=no
+}
+leader={
+	id=53102
+	name="Zakhar Dmitrievich Olsufiev"
+	type=land
+	#14
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_RUS_Olsufiev"
+	enable=yes
+}
+leader={
+	id=53103
+	name="Vasily Vasilievich Orlov-Denisov"
+	type=land
+	#21
+	maneuver=4
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	picture="Unit_RUS_OrlovDenisov"
+	enable=yes
+}
+leader={
+	id=53104
+	name="Joseph Kornilovich O'Rourke"
+	type=land
+	#40
+	maneuver=3
+	offensive=1
+	defensive=3
+	picture="Unit_RUS_ORourke"
+	enable=yes
+}
+leader={
+	id=53105
+	name="Fabian Wilhelm von Osten-Sacken"
+	type=land
+	#8
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=infantryman
+	picture="Unit_RUS_OstenSacken"
+	enable=yes
+}
+leader={
+	id=53107
+	name="Paul von der Pahlen"
+	type=land
+	#22
+	maneuver=4
+	offensive=2
+	defensive=3
+	#add_trait=cavalryman
+	#add_trait=very_fast_cavalryman
+	picture="Unit_RUS_Pahlen"
+	enable=yes
+}
+leader={
+	id=53112
+	name="Matvey Ivanovich Platov"
+	type=land
+	#23
+	maneuver=5
+	offensive=4
+	defensive=3
+	#add_trait=cavalryman
+	#add_trait=charismatic
+	picture="Unit_RUS_Platov"
+	enable=yes
+}
+leader={
+	id=53115
+	name="Alexander Alexandrovich Prozorovsky"
+	type=land
+	#131
+	maneuver=3
+	offensive=1
+	defensive=3
+	picture="Unit_RUS_Prozorovsky"
+	enable=yes
+}
+leader={
+	id=53117
+	name="Nickolay Nickolaevich Raevsky"
+	type=land
+	#42
+	maneuver=3
+	offensive=4
+	defensive=4
+	#add_trait=cavalryman
+	#add_trait=screener
+	picture="Unit_RUS_Raevsky"
+	enable=yes
+}
+leader={
+	id=53121
+	name="Gregor von Rosen"
+	type=land
+	#24
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Rosen"
+	enable=yes
+}
+leader={
+	id=53124
+	name="Guillaume Emmanuel de Saint-Priest"
+	type=land
+	#11
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_RUS_SaintPriest"
+	enable=yes
+}
+leader={
+	id=53126
+	name="Alexey Grigorievich Scherbatov"
+	type=land
+	#25
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	#add_trait=brave
+	picture="Unit_RUS_Scherbatov"
+	enable=yes
+}
+leader={
+	id=53127
+	name="Dmitry Dmitrievich Shepelov"
+	type=land
+	#26
+	maneuver=4
+	offensive=2
+	defensive=2
+	#add_trait=cavalryman
+	picture="Unit_RUS_Shepelov"
+	enable=yes
+}
+leader={
+	id=53128
+	name="Egor Karlovich Sivers"
+	type=land
+	#27
+	maneuver=3
+	offensive=1
+	defensive=3
+	#add_trait=siege_expert
+	picture="Unit_RUS_EKSivers"
+	enable=yes
+}
+leader={
+	id=53134
+	name="Fabian Gotthard von Steinheil"
+	type=land
+	#28
+	maneuver=3
+	offensive=1
+	defensive=2
+	picture="Unit_RUS_Steinheil"
+	enable=yes
+}
+leader={
+	id=53136
+	name="Alexander Vasilievich Suvorov"
+	type=land
+	#1
+	maneuver=5
+	offensive=4
+	defensive=5
+	#add_trait=siege_expert
+	picture="Unit_RUS_Suvorov"
+	enable=no
+}
+leader={
+	id=53141
+	name="Peter Aleksandrovich Tolstoy"
+	type=land
+	#43
+	maneuver=3
+	offensive=2
+	defensive=3
+	#add_trait=infantryman
+	picture="Unit_RUS_Tolstoy"
+	enable=yes
+}
+leader={
+	id=53142
+	name="Alexander Petrovich Tormasov"
+	type=land
+	#7
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=cavalryman
+	#add_trait=dispersed_move
+	picture="Unit_RUS_Tormasov"
+	enable=yes
+}
+leader={
+	id=53143
+	name="Nikolay Tuchkov"
+	type=land
+	#45
+	maneuver=3
+	offensive=1
+	defensive=3
+	picture="Unit_RUS_Tuchkov"
+	enable=yes
+}
+leader={
+	id=53149
+	name="Fedor Petrovich Uvarov"
+	type=land
+	#29
+	maneuver=4
+	offensive=1
+	defensive=3
+	#add_trait=cavalryman
+	picture="Unit_RUS_Uvarov"
+	enable=yes
+}
+leader={
+	id=53150
+	name="Illarion Vasilievich Vasilchikov"
+	type=land
+	#44
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Vasilchikov"
+	enable=yes
+}
+leader={
+	id=53152
+	name="Alexander Voinov"
+	type=land
+	#46
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Voinov"
+	enable=yes
+}
+leader={
+	id=53154
+	name="Michail Semenovich Vorontsov"
+	type=land
+	#31
+	maneuver=3
+	offensive=2
+	defensive=3
+	#add_trait=infantryman
+	picture="Unit_RUS_Vorontsov"
+	enable=yes
+}
+leader={
+	id=53156
+	name="Ferdinand Ferdinandovich Wintzingerode"
+	type=land
+	#11
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=partisan
+	#add_trait=cavalryman
+	picture="Unit_RUS_Wintzingerode"
+	enable=yes
+}
+leader={
+	id=53157
+	name="Petr Christianovich Wittgenstein"
+	type=land
+	#6
+	maneuver=4
+	offensive=3
+	defensive=4
+	picture="Unit_RUS_Wittgenstein"
+	enable=yes
+}
+leader={
+	id=53158
+	name="Alexander of Wurttemberg"
+	type=land
+	#8
+	maneuver=3
+	offensive=1
+	defensive=3
+	#add_trait=cavalryman
+	#add_trait=superior_tactician
+	picture="Unit_RUS_Wurtemberg"
+	enable=yes
+}
+leader={
+	id=53162
+	name="Alexey Petrovich Yermolov"
+	type=land
+	#15
+	maneuver=4
+	offensive=2
+	defensive=4
+	#add_trait=artillerist
+	#add_trait=superior_tactician
+	picture="Unit_RUS_Ermolov"
+	enable=yes
+}
+leader={
+	id=53163
+	name="Yegor Meller-Zakomelsky"
+	type=land
+	#32
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Zakomelsky"
+	enable=yes
+}
+leader={
+	id=53168
+	name="Pavel Vasilievich Chichagov"
+	type=sea
+	#1
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_RUS_Chichagov"
+	enable=yes
+}
+leader={
+	id=53173
+	name="Armand-Emmanuel de Vignerot"
+	type=sea
+	#1
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_CMN_Admiral1"
+	enable=yes
+}
+leader={
+	id=53174
+	name="Jean-Baptiste Prévot de Sansac"
+	type=sea
+	#2
+	maneuver=3
+	offensive=3
+	defensive=2
+	picture="Unit_RUS_Sansac"
+	enable=yes
+}
+leader={
+	id=53175
+	name="Dmitry Nickolaevich Senyavin"
+	type=sea
+	#2
+	maneuver=3
+	offensive=3
+	defensive=2
+	picture="Unit_RUS_Senyavin"
+	enable=yes
+}
+leader={
+	id=53176
+	name="Aleksandr Andreevich Sorokin"
+	type=sea
+	#1
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_CMN_Admiral2"
+	enable=yes
+}
+leader={
+	id=53177
+	name="Fedor Fedorovich Ushakov"
+	type=sea
+	#3
+	maneuver=4
+	offensive=2
+	defensive=4
+	picture="Unit_RUS_Ushakov"
+	enable=yes
+}
+leader={ #NEW
+	id=53178
+	name="Cyprian Antonovich von Kreutz"
+	type=land
+	maneuver=4
+	offensive=2
+	defensive=1
+	picture="Unit_RUS_Kreutz"
+	enable=yes
+}
+
+leader={ #NEW
+	id=53179
+	name="Yevgeni Ivanovich Markov"
+	type=land
+	maneuver=3
+	offensive=4
+	defensive=3
+	picture="Unit_RUS_Markov"
+	enable=yes
+}
+
+leader={ #NEW
+	id=53180
+	name="Charles de Lambert"
+	type=land
+	#3
+	maneuver=3
+	offensive=3
+	defensive=4
+	picture="Unit_RUS_Lambert"
+	enable=yes
+}
+
+leader={ #NEW
+	id=53181
+	name="Andrei Semenovich Kologrivov"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Kologrivov"
+	enable=yes
+}
+
+
+leader={ #NEW
+	id=53182
+	name="Eugen Friedrich von Württemberg"
+	type=land
+	maneuver=3
+	offensive=2
+	defensive=4
+	picture="Unit_RUS_Wurttemberg"
+	enable=yes
+}
+
+leader={ #NEW
+	id=53183
+	name="Carl Magnus von der Pahlen"
+	type=land
+	maneuver=2
+	offensive=2
+	defensive=1
+	picture="Unit_RUS_Pahlen"
+	enable=yes
+}
+leader={
+	id=53184
+	name="Armand-Emmanuel de Vignerot"
+	type=land
+	#1
+	maneuver=3
+	offensive=3
+	defensive=2
+	picture="Unit_RUS_Vignerot"
+	enable=yes
+}
+leader={
+	id=53185
+	name="Ivan Nikitich Inzov"
+	type=land
+	#1
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Inzov"
+	enable=yes
+}
+leader={
+	id=53186
+	name="Alexei Samuelovich Greig"
+	type=sea
+	#1
+	maneuver=5
+	offensive=4
+	defensive=3
+	picture="Unit_RUS_Greig"
+	enable=yes
+}
+leader={
+	id=53187
+	name="Dmitry Nikolayevich Senyavin"
+	type=sea
+	#1
+	maneuver=6
+	offensive=4
+	defensive=5
+	picture="Unit_RUS_Senyavin"
+	enable=yes
+}
+leader={
+	id=53188
+	name="I.A. Ignatyev"
+	type=sea
+	#1
+	maneuver=4
+	offensive=4
+	defensive=3
+	picture="Unit_RUS_Admiral"
+	enable=yes
+} 
+leader={
+	id=53189
+	name="Pavel Saltanov"
+	type=sea
+	#1
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_Admiral3"
+	enable=yes
+} 
+leader={
+	id=53190
+	name="Belli"
+	type=sea
+	#1
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_CMN_ArtGeneral1"
+	enable=yes
+} 
+leader={
+	id=53191
+	name="I.A. Baratynsky"
+	type=sea
+	#1
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Baratynsky"
+	enable=yes
+} 
+leader={
+	id=53192
+	name="Pyotr Khanykov"
+	type=sea
+	#1
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Admiral"
+	enable=yes
+}
+leader={
+	id=53193
+	name="Adam Johann von Krusenstern"
+	type=sea
+	#1
+	maneuver=5
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Krusenstern"
+	enable=yes
+}
+leader={
+	id=53194
+	name="Yuri Lisyansky"
+	type=sea
+	#1
+	maneuver=5
+	offensive=2
+	defensive=2
+	picture="Unit_RUS_Lisyansky"
+	enable=yes
+}
+leader={
+	id=53195
+	name="Lodewijk Sigismund Vincent Gustaaf van Heiden"
+	type=sea
+	#1
+	maneuver=2
+	offensive=1
+	defensive=1
+	picture="Unit_RUS_Heiden"
+	enable=yes
+}
+

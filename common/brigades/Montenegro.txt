@@ -1,0 +1,26 @@
+MON = {
+	brigade={
+		name="MON_Mountaineers_Brigade_1805"
+		type=light_infantry_brigade
+		count=1000
+		picture="Army_GRK_Mountaineers"
+	}
+	brigade={
+		name="MON_Levy_Cavalry_Brigade_1805"
+		type=light_cavalry_brigade
+		count=500
+		picture="Army_GRK_Cavalry1"
+	}
+	squadron={
+		name="MON_Xebec_1805"
+		type=xebec
+		count=1
+		picture="Fleet_CMN_Xebec"
+	}
+	squadron={
+		name="MON_Troop_Transport_1805"
+		type=transport_brigade
+		count=1
+		picture="Fleet_CMN_Transport"
+	}
+}

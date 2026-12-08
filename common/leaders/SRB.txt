@@ -1,0 +1,104 @@
+leader=
+{
+	id=56001
+	name="Petar Dobrnjac"
+	type=land
+	#1
+	maneuver=4
+	offensive=1
+	defensive=1
+	#add_trait=partisan
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=56002
+	name="Karaorde Petrovic"
+	type=land
+	#1
+	maneuver=5
+	offensive=2
+	defensive=2
+	#add_trait=partisan
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=56003
+	name="Tomo Milinovic"
+	type=land
+	#1
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=partisan
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=56004
+	name="Mladen Milovanovic"
+	type=land
+	#1
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=partisan
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=56005
+	name="Jakov Nenadovic"
+	type=land
+	#1
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=partisan
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=56006
+	name="Milos Obrenovic"
+	type=land
+	#1
+	maneuver=4
+	offensive=1
+	defensive=2
+	#add_trait=partisan
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=56007
+	name="Veljko Petrovic"
+	type=land
+	#1
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=partisan
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=56008
+	name="Milenko Stojkovic"
+	type=land
+	#1
+	maneuver=5
+	offensive=1
+	defensive=1
+	#add_trait=partisan
+	picture="Unit_CMN_General1"
+	enable=yes
+}

@@ -1,0 +1,82 @@
+leader={
+	id=67001
+	name="Friedrich von Franquemont"
+	type=land
+	#114
+	maneuver=4
+	offensive=3
+	defensive=4
+	#add_trait=infantryman
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=67002
+	name="Hugel"
+	type=land
+	#49
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=67003
+	name="Koch"
+	type=land
+	#95
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=67004
+	name="Neubronn"
+	type=land
+	#107
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	#add_trait=skirmisher
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=67005
+	name="Seeger"
+	type=land
+	#121
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=67006
+	name="Woelwrath"
+	type=land
+	#79
+	maneuver=4
+	offensive=3
+	defensive=4
+	#add_trait=cavalryman
+	picture="Unit_CMN_CavGeneral1"
+	enable=yes
+}
+leader={
+	id=67007
+	name="Karl Eugen von Württemberg"
+	type=land
+	#45
+	maneuver=4
+	offensive=4
+	defensive=4
+	picture="Unit_WUR_Wurtemberg"
+	enable=yes
+}

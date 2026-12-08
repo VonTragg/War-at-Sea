@@ -1,0 +1,88 @@
+#Country Name: Please see filename.
+
+color = { 50  39  210 }
+
+
+graphical_culture = westerngfx
+
+
+
+
+#Starting 7
+land_dominance = 423 #Brusselles
+land_dominance = 434 #Amsterdam
+land_dominance = 331 #Torino 
+land_dominance = 344 #Milano 
+land_dominance = 399 #Zurich
+land_dominance = 360 #Florence
+land_dominance = 370 #Rome
+
+#Set up a Chain of German Satellites to cement your dominance
+land_dominance = 471 #Hanover
+land_dominance = 460 #Kassel
+land_dominance = 486 #Frankfurt
+
+#Can France be complete without Poland?
+land_dominance = 783 #Warsaw
+ 
+#From Austria 
+naval_dominance = 352 #Venice
+naval_dominance = 355 #Triest
+
+#Northern Germany
+naval_dominance = 523 #Hamburg
+naval_dominance = 525 #Lubeck
+
+#In Iberia
+naval_dominance = 193 #Barcelona
+
+#Break Russia in the Baltic
+naval_dominance = 1426 #Reval
+naval_dominance = 1432 #Kronstad
+
+#Freeing Ireland by Making it French
+naval_dominance = 12 #Dublin
+
+#Supply port for invasion of England
+naval_dominance = 86 #Dover
+
+#Gateway to India
+naval_dominance = 1339 # Alexandria
+
+#North Africa
+naval_dominance = 2029 #Oran
+
+
+ship_names = { 
+	"Bourgogne" "Montagne" "Océan" "Héros" "Vengeur" "Impérial" "Orient" "Austerlitz" "Wagram" "Montebello" "Bretagne" "Invincible" "Terrible" "Majestueux" "Paris" "Angouleme" "Iéna" "Peuple" "Caton" "St Esprit"
+	"Scipion" "Languedoc" "Victoire" "Auguste" "Triomphant" "Juste" "Tonnant" "Indomptable" "Sans Pareil" "Formidable" "Guillaume Tell" "Franklin" "Foudroyant" "Indivisible" "Alexandre" "Neptune" "Bucentaure" "Robuste" "Illustre" "Danzig"
+	"Achille" "Saturne" "Eylau" "Donauwerth" "Friedland" "Sceptre" "Tilsitt" "Mars" "Tibre" "Pacificateur" "Diadème" "Atlas" "Conquérant" "Fougueux" "Zélandais"
+	"Duquesne" "Hollandais" "Magnifique" "Diademe" "Brutus" "Souverain" "Peuple Souverain" "Citoyen" "Zélé" "Marseillais" "Vengeur du Peuple" "Montpellier" "Antifédéraliste" "Destin" "Pluton" "Dugommier" "Annibal"
+	"Hercule" "Hydre" "Magnanime" "Northumberland" "Convention" "Marengo" "Argonaute" "Flibustier" "Brave" "Scevola" "Dictateur" "Liberté" "Alcide" "Censeur" "Puissant" "Suffisant" "Téméraire" "Centaure" "Heureux"
+	"Séduisant" "Pelletier" "Mercure" "Superbe" "Audacieux" "Borée" "Agricola" "Bordeaux" "Bonnet Rouge" "Timoléon" "Ferme" "Phocion" "Généreux" "Patriote" "Lys" "Tricolore" "Orion" "Mucius" "Entreprenant"
+	"Léopard" "Impétueux" "America" "Tourville" "Duguay-Trouin" "Apollon" "Gasparin" "Marceau" "Eole" "Jupiter" "Montagnard" "Démocrate" "Batave" "Aquilon" "Jean Bart" "Thésée" "Révolution" "Finisterre"
+	"Thémistocle" "Pyrrhus" "Montblanc" "Suffren" "Redoutable" "Trajan" "Gaulois" "Pompée" "Jemmapes" "Tigre" "Tyrannicide" "Desaix" "Nestor" "Cisalpin" "Lion" "Marat" "Barra" "Pégase"
+	"Hoche" "Droit de l'Homme" "Wattignies" "Viala" "Voltaire" "Constitution" "Dix Aout" "Cassard" "J.J.Rousseau" "Spartiate" "Harpe" "Quatorze JuilletArgonaute" "Union" "Diomède" "Alliance" "Atlante"
+	"Aigle" "Intrépide" "Saint Antoine" "Ulysse" "Conquistador" "Vétéran" "Glorieux" "Algésiras" "Couronne" "Génois" "Régulus" "Ajax" "Pultusk"
+	"Ville de Berlin" "Anversois" "César" "Charlemagne" "Lyon" "Du Guesclin" "Golymin" "Tonnerre" "Albanais" "Dalmate" "Hector" "Breslau" "Danube" "Ulm" "Belliqueux" "Mont St Bernard" "Rivoli"
+	"Trident" "Agamemnon" "Castiglione" "Polyphême" "Romulus" "Colosse" "Brillant" "Montenotte" "Provence" "Broglie" "Sphinx" "Minerve" "Banel" "Beyrand" "Causse" "Dego"
+	"Dubois" "Frontin" "Robert" "Sandos" "Stengel" "Athénien" "Auvergne"	
+	"Pomone" "Endymion" "Forte" "Egyptienne" "Surveillante" "Dédale" "Amphitrite" "Impérieuse" "Niobée" "Africaine" "Clorinde" "Milan" "Résistante" "Alceste" "Armide" "Gloire" "Guerrière" "Président" "Rhin" "Spartane"
+	"Volontaire" "Brune" "Piémontaise" "Alcmene" "Furieuse" "Niemen" "Junon" "Bacchante" "Java" "Madagascar" "Nymphe" "Sirius" "Aurore" "Seine" "Sultane" "Topaze" "Aréthuse" "Hébée" "Phaeton"
+	"Thétis" "Beaulieu" "Améthyste" "Unité" "Apollo" "Artois" "Diamant" "Diane" "Muirion" "Jason" "Melpomène" "Révolutionnaire" "Sybille" "Virginie" "Urania" "Immortalité" "Loire"
+	"Active" "Amazone" "Hussard" "Vengeance" "Didon" "Surprise" "Modeste" "Désirée" "Pique" "Emeraude" "Pénélope" "Blanche" "Euryalus" "Semiramis"
+	"Belvédère" "Curacao" "Malacca" "Manille" "Orphée" "Galatée" "Magicienne" "Créole" "Floré" "Persévérance" "Inconstante" "Phenix" "Caroline" "Doris" "Fortunée" "Tribune" "Iphigénie" "Lutine" "Prévoyante" "Néréide" "Embuscade" "Décade" "Convertie" "Prosélyte" "Réunion" "Alexandrie" "Antigua" "Cerbère" "Méduse" "Narcisse" "Proserpine" "Bucéphale" "Pallas" "Oiseau"
+	"Renommée" "Triton" "Chiffone" "Dédaigneuse" "Franchise" "Circée" "Psyché" "Prudente" "Céres" "Québec" "Aimable" "Hermione" "Sirène" "Concorde" "Druide"
+	"Héroïne" "Andromède" "Castor" "Blonde" "Espionne" "Janus" "Courageuse" "Belle Poule"
+	"Cornélie" "Argus" "Furet" "Protée" "Loup" "Goëland" "Meuse" "Abeille"
+	"Fougeux" "Mont-Blanc" "Dugay-Trouin" "Switfsure" "Achilles" "Berwick" "Hortense" "Dijon" "Nevers" "Toulon" "Invicible" "Cornette" "Républicain" "Félicité" "Jean-Bart" "Ulysses" "Wattigny" "Indienne" "Ardent" "Violent" "Preste" "Blois" "Honorable" "Flamande" "Médée" "Cygne" "Nisus" "Vénus" "Sémillante" "Cannonière"
+}
+
+army_names = { 
+	"Grande Armée" "Armée d'Italie" "Armée d'Allemagne" "Armée du Nord" "Armée du Sud" "Armée d'Espagne" "Armée de Dalmatie" "Aile Droite" "Aile Gauche" "Garde Imperiale"
+}
+
+fleet_names = { 
+	"Flotte de l'Atlantique" "Flotte de Méditerranée" "Escadre du Levant" "Escadre du Ponant" "Escade des Antilles" "Flotille de Boulogne" "Escadre de Rochefort" "Escadre de Brest" "Escadre de Toulon"
+}
+

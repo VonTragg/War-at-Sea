@@ -1,0 +1,693 @@
+leader={
+	id=26001
+	name="Carl von Alten"
+	type=land
+	#18
+	maneuver=4
+	offensive=2
+	defensive=3
+	#add_trait=fire_discipline
+	#add_trait=skirmisher
+	picture="Unit_GBR_Alten"
+	enable=yes
+}
+leader={
+	id=26004
+	name="Sir Samuel Auchmuty"
+	type=land
+	#34
+	maneuver=3
+	offensive=3
+	defensive=2
+	#add_trait=defensive_engineer
+	#add_trait=artillerist
+	picture="Unit_GBR_Auchmuty"
+	enable=yes
+}
+leader={
+	id=26005
+	name="Sir David Baird"
+	type=land
+	#17
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=colonial
+	picture="Unit_GBR_Baird"
+	enable=yes
+}
+leader={
+	id=26007
+	name="Lord William Bentick"
+	type=land
+	#16
+	maneuver=3
+	offensive=1
+	defensive=1
+	picture="Unit_GBR_Bentick"
+	enable=yes
+}
+leader={
+	id=26008
+	name="William Carr Beresford"
+	type=land
+	#9
+	maneuver=4
+	offensive=3
+	defensive=4
+	#add_trait=good_admin_army
+	picture="Unit_GBR_Beresford"
+	enable=yes
+}
+#leader={
+#	id=26011
+#	name="Sir Isaac Brock" #Canada
+#	type=land
+	#2
+#	maneuver=6
+#	offensive=5
+#	defensive=5
+	#add_trait=very_fast_move
+	#add_trait=charismatic
+#	picture="Unit_GBR_Brock"
+#	enable=yes
+#}
+leader={
+	id=26014
+	name="Sir Harry Burrard"
+	type=sea
+	#33
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=slow_move
+	picture="Unit_GBR_Burrard"
+	enable=yes
+}
+leader={
+	id=26019
+	name="Lord Cathcart"
+	type=land
+	#15
+	maneuver=4
+	offensive=2
+	defensive=3
+	#add_trait=infantryman
+	#add_trait=slow_move
+	picture="Unit_GBR_Cathcart"
+	enable=yes
+}
+leader={
+	id=26025
+	name="Eyre Coote"
+	type=land
+	#33
+	maneuver=4
+	offensive=1
+	defensive=2
+	picture="Unit_GBR_Coote"
+	enable=yes
+}
+leader={
+	id=26026
+	name="Sir Stapleton Cotton"
+	type=land
+	#32
+	maneuver=3
+	offensive=4
+	defensive=3
+	#add_trait=cavalryman
+	picture="Unit_GBR_Cotton"
+	enable=yes
+}
+leader={
+	id=26027
+	name="Sir John Francis Cradock"
+	type=land
+	#31
+	maneuver=3
+	offensive=1
+	defensive=2
+	picture="Unit_GBR_Cradock"
+	enable=yes
+}
+leader={
+	id=26028
+	name="Sir James Henry Craig"
+	type=land
+	#19
+	maneuver=4
+	offensive=1
+	defensive=2
+	#add_trait=colonial
+	picture="Unit_GBR_Craig"
+	enable=yes
+}
+leader={
+	id=26030
+	name="Robert Craufurd"
+	type=land
+	#20
+	maneuver=5
+	offensive=4
+	defensive=5
+	#add_trait=very_fast_move
+	#add_trait=fire_discipline
+	picture="Unit_GBR_RCraufurd"
+	enable=yes
+}
+leader={
+	id=26031
+	name="Earl of Dalhousie"
+	type=land
+	#21
+	maneuver=4
+	offensive=2
+	defensive=2
+	#add_trait=colonial
+	#add_trait=infantryman
+	picture="Unit_GBR_Dalhousie"
+	enable=yes
+}
+leader={
+	id=26032
+	name="Sir Hew Dalrymple"
+	type=land
+	#5
+	maneuver=3
+	offensive=0
+	defensive=0
+	#add_trait=slow_move
+	picture="Unit_GBR_Dalrymple"
+	enable=yes
+}
+leader={
+	id=26033
+	name="Gustav von der Decken"
+	type=land
+	#27
+	maneuver=4
+	offensive=2
+	defensive=2
+	picture="Unit_GBR_General1"
+	enable=yes
+}
+leader={
+	id=26034
+	name="Sir George Don"
+	type=land
+	#22
+	maneuver=3
+	offensive=1
+	defensive=2
+	picture="Unit_GBR_Don"
+	enable=yes
+}
+leader={
+	id=26042
+	name="Sir David Dundas"
+	type=land
+	#29
+	maneuver=5
+	offensive=2
+	defensive=3
+	#add_trait=cavalryman
+	picture="Unit_GBR_DDundas"
+	enable=yes
+}
+leader={
+	id=26044
+	name="Sir William Erskine"
+	type=land
+	#23
+	maneuver=4
+	offensive=2
+	defensive=2
+	#add_trait=dispersed_move
+	picture="Unit_GBR_Erskine"
+	enable=yes
+}
+leader={
+	id=26049
+	name="Alexander Mackenzie Fraser"
+	type=land
+	#26
+	maneuver=4
+	offensive=1
+	defensive=2
+	#add_trait=fast_move
+	#add_trait=fire_discipline
+	picture="Unit_GBR_Fraser"
+	enable=yes
+}
+leader={
+	id=26053
+	name="Sir Thomas Graham"
+	type=land
+	#24
+	maneuver=4
+	offensive=2
+	defensive=3
+	#add_trait=charismatic
+	picture="Unit_GBR_Graham"
+	enable=yes
+}
+leader={
+	id=26059
+	name="Sir Rowland Hill"
+	type=land
+	#10
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=good_admin_army
+	#add_trait=strong_morale
+	picture="Unit_GBR_Hill"
+	enable=yes
+}
+leader={
+	id=26061
+	name="Sir John Hope"
+	type=land
+	#25
+	maneuver=4
+	offensive=3
+	defensive=3
+	picture="Unit_GBR_Hope"
+	enable=yes
+}
+leader={
+	id=26072
+	name="Sir Peregrine Maitland"
+	type=land
+	#27
+	maneuver=3
+	offensive=1
+	defensive=2
+	#add_trait=fire_discipline
+	#add_trait=strong_morale
+	picture="Unit_GBR_Maitland"
+	enable=yes
+}
+leader={
+	id=26075
+	name="Sir John Moore"
+	type=land
+	#7
+	maneuver=5
+	offensive=3
+	defensive=4
+	#add_trait=skirmisher
+	#add_trait=fast_move
+	picture="Unit_GBR_Moore"
+	enable=yes
+}
+leader={
+	id=26076
+	name="Sir George Murray"
+	type=land
+	#28
+	maneuver=3
+	offensive=1
+	defensive=1
+	#add_trait=slow_move
+	#add_trait=over_cautious
+	picture="Unit_GBR_Murray"
+	enable=yes
+}
+leader={
+	id=26079
+	name="Sir Edward Paget"
+	type=land
+	#11
+	maneuver=4
+	offensive=1
+	defensive=2
+	#add_trait=infantryman
+	#add_trait=fire_discipline
+	picture="Unit_GBR_EPaget"
+	enable=yes
+}
+leader={
+	id=26080
+	name="Sir Henry Paget"
+	type=land
+	#12
+	maneuver=4
+	offensive=3
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=very_fast_cavalryman
+	picture="Unit_GBR_HPaget"
+	enable=yes
+}
+leader={
+	id=26081
+	name="Sir Edward Pakenham"
+	type=land
+	#13
+	maneuver=4
+	offensive=1
+	defensive=1
+	picture="Unit_GBR_Pakenham"
+	enable=yes
+}
+leader={
+	id=26083
+	name="Sir Thomas Picton"
+	type=land
+	#14
+	maneuver=5
+	offensive=4
+	defensive=5
+	#add_trait=fire_discipline
+	#add_trait=strong_morale
+	picture="Unit_GBR_Picton"
+	enable=yes
+}
+leader={
+	id=26089
+	name="Robert Ross"
+	type=land
+	#5
+	maneuver=5
+	offensive=4
+	defensive=3
+	#add_trait=superior_tactician
+	#add_trait=fort_defender
+	picture="Unit_GBR_General2"
+	enable=yes
+}
+leader={
+	id=26091
+	name="Francis de Rottenburg"
+	type=land
+	#3
+	maneuver=5
+	offensive=3
+	defensive=3
+	#add_trait=fast_move
+	#add_trait=defensive_engineer
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader={
+	id=26092
+	name="Robert Scheaffe"
+	type=land
+	#7
+	maneuver=5
+	offensive=2
+	defensive=3
+	#add_trait=entrencher
+	picture="Unit_GBR_General1"
+	enable=yes
+}
+leader={
+	id=26096
+	name="Sir Brent Spencer"
+	type=land
+	#11
+	maneuver=4
+	offensive=1
+	defensive=2
+	#add_trait=over_cautious
+	picture="Unit_GBR_Spencer"
+	enable=yes
+}
+leader={
+	id=26101
+	name="Lord Uxbridge"
+	type=land
+	#22
+	maneuver=5
+	offensive=3
+	defensive=2
+	#add_trait=cavalryman
+	#add_trait=very_fast_cavalryman
+	picture="Unit_GBR_Uxbridge"
+	enable=yes
+}
+leader={
+	id=26106
+	name="Sir Arthur Wellesley"
+	type=land
+	#8
+	maneuver=6
+	offensive=5
+	defensive=6
+	#add_trait=genius_wellington
+	#add_trait=beloved_by_army
+	picture="Unit_GBR_Wellesley"
+	enable=yes
+}
+leader={
+	id=26110
+	name="John Whitelocke"
+	type=land
+	#11
+	maneuver=2
+	offensive=2
+	defensive=2
+	#add_trait=colonial
+	picture="Unit_GBR_Whitelocke"
+	enable=yes
+}
+leader={
+	id=26112
+	name="Duke of York"
+	type=land
+	#2
+	maneuver=2
+	offensive=1
+	defensive=1
+	#add_trait=good_admin_army
+	picture="Unit_GBR_York"
+	enable=yes
+}
+#leader={
+#	id=26119
+#	name="Tecumseh"
+#	type=land
+	#8
+#	maneuver=6
+#	offensive=5
+#	defensive=4
+	#add_trait=very_fast_move
+	#add_trait=skirmisher
+#	picture="Unit_IND_Tecumseh"
+#	enable=no
+#}
+leader={
+	id=26120
+	name="Sir Alexander Ball"
+	type=sea
+	#15
+	maneuver=5
+	offensive=3
+	defensive=3
+	picture="Unit_GBR_Ball"
+	enable=yes
+}
+leader={
+	id=26122
+	name="Sir Robert Calder"
+	type=sea
+	#10
+	maneuver=5
+	offensive=4
+	defensive=4
+	picture="Unit_GBR_Calder"
+	enable=yes
+}
+leader={
+	id=26123
+	name="Lord Alexander Cochrane"
+	type=sea
+	#9
+	maneuver=5
+	offensive=3
+	defensive=3
+	picture="Unit_GBR_Cochrane"
+	enable=yes
+}
+leader={
+	id=26125
+	name="Cuthbert Collingwood"
+	type=sea
+	#8
+	maneuver=5
+	offensive=6
+	defensive=6
+	#add_trait=nulltrait
+	picture="Unit_GBR_Collingwood"
+	enable=yes
+}
+leader={
+	id=26126
+	name="Sir William Cornwallis"
+	type=sea
+	#7
+	maneuver=5
+	offensive=3
+	defensive=3
+	picture="Unit_GBR_Cornwallis"
+	enable=yes
+}
+leader={
+	id=26129
+	name="Sir John Duckworth"
+	type=sea
+	#6
+	maneuver=5
+	offensive=4
+	defensive=4
+	picture="Unit_GBR_Duckworth"
+	enable=yes
+}
+leader={
+	id=26130
+	name="Sir George Elphinstone"
+	type=sea
+	#14
+	maneuver=5
+	offensive=3
+	defensive=3
+	picture="Unit_GBR_Elphinstone"
+	enable=yes
+}
+leader={
+	id=26131
+	name="Sir James Gambier"
+	type=sea
+	#13
+	maneuver=5
+	offensive=3
+	defensive=3
+	picture="Unit_GBR_Gambier"
+	enable=yes
+}
+leader={
+	id=26132
+	name="Sir Edward Gardner"
+	type=sea
+	#12
+	maneuver=5
+	offensive=3
+	defensive=3
+	picture="Unit_GBR_Gardner"
+	enable=yes
+}
+leader={
+	id=26133
+	name="Sir Samuel Hood"
+	type=sea
+	#11
+	maneuver=5
+	offensive=3
+	defensive=3
+	picture="Unit_GBR_Hood"
+	enable=yes
+}
+leader={
+	id=26134
+	name="Sir John Jervis"
+	type=sea
+	#3
+	maneuver=5
+	offensive=6
+	defensive=6
+	picture="Unit_GBR_Jervis"
+	enable=yes
+}
+leader={
+	id=26135
+	name="Lord Keith"
+	type=sea
+	#1
+	maneuver=6
+	offensive=5
+	defensive=5
+	picture="Unit_GBR_Keith"
+	enable=yes
+}
+leader={
+	id=26136
+	name="Lord Horatio Nelson"
+	type=sea
+	#2
+	maneuver=6
+	offensive=6
+	defensive=6
+	#add_trait=genius_nelson
+	#add_trait=beloved_by_army
+	picture="Unit_GBR_Nelson"
+	enable=yes
+}
+leader={
+	id=26138
+	name="Sir Hyde Parker"
+	type=sea
+	#4
+	maneuver=5
+	offensive=5
+	defensive=5
+	picture="Unit_GBR_Parker"
+	enable=yes
+}
+leader={
+	id=26139
+	name="Sir Edward Pellew"
+	type=sea
+	#17
+	maneuver=5
+	offensive=3
+	defensive=3
+	picture="Unit_CMN_Admiral1"
+	enable=yes
+}
+leader={
+	id=26141
+	name="Sir James Saumarez"
+	type=sea
+	#17
+	maneuver=5
+	offensive=3
+	defensive=3
+	picture="Unit_GBR_Saumarez"
+	enable=yes
+}
+leader={
+	id=26142
+	name="William Sydney Smith"
+	type=sea
+	#5
+	maneuver=5
+	offensive=4
+	defensive=5
+	#add_trait=seaman
+	picture="Unit_GBR_Smith"
+	enable=yes
+}
+leader={
+	id=26143
+	name="Richard Strachan"
+	type=sea
+	#16
+	maneuver=6
+	offensive=5
+	defensive=4
+	picture="Unit_GBR_Strachan"
+	enable=yes
+}
+leader={
+	id=26145
+	name="Samuel Sutton"
+	type=sea
+	#18
+	maneuver=5
+	offensive=3
+	defensive=3
+	picture="Unit_GBR_Sutton"
+	enable=yes
+}

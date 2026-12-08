@@ -1,0 +1,60 @@
+REB = {
+	brigade = {
+		name = "SpanishRebelInfantry"
+		count = 1000
+		type = light_infantry_brigade
+		picture = Army_REB_SpanishGuerrillas
+	}
+	brigade={
+		name="SpanishRebelCavalry"
+		type=light_cavalry_brigade
+		count=1000
+		picture="Army_REB_SPanishLancers"
+	}
+	
+	brigade = {
+		name = "CaucasianRebelInfantry"
+		count = 1000
+		type = light_infantry_brigade
+		picture = Army_REB_CaucasianGuerrillas
+	}
+	brigade={
+		name="CaucasianRebelCavalry"
+		type=light_cavalry_brigade
+		count=1000
+		picture="Army_REB_CaucasianLancers"
+	}
+	
+	brigade = {
+		name = "TyroleanRebelInfantry"
+		count = 2000
+		type = militia_brigade
+		picture = Army_REB_TyroleanGuerrillas
+	}
+	
+	brigade = {
+		name = "SerbianRebelInfantry"
+		count = 2000
+		type = militia_brigade
+		picture = Army_REB_SerbianGuerrillas
+	}
+	brigade={
+		name="SerbianRebelCavalry"
+		type=light_cavalry_brigade
+		count=1000
+		picture="Army_REB_SerbianLancers"
+	}
+	
+	brigade={
+		name="LudditeRebelInfantry"
+		count = 2000
+		type = militia_brigade
+		picture = Army_REB_CaucasianGuerrillas
+	}
+	brigade={
+		name="LudditeRebelCavalry"
+		type=light_cavalry_brigade
+		count=1000
+		picture="Army_REB_CaucasianLancers"
+	}
+}

@@ -1,0 +1,131 @@
+# Algeria 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+# setup 
+
+# Army 
+
+
+army = {
+	name = "Armée d'Alger"
+	location = "Alger"
+	leader = "El-Hadj-Moustafa-el-Mamzali Bey"
+
+	center = {
+		name = "Alger Militia"
+		type = ALG_Militia_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Alger Cavalry"
+		type = ALG_Levy_Cavalry_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Armée d'Oran"
+	location = "Oran"
+	leader = "Mohammed-Boukabous Bey"
+
+	center = {
+		name = "1st Oran Militia"
+		type = ALG_Militia_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "2nd Oran Militia"
+		type = ALG_Militia_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Armée de Constantine"
+	location = "Constantine"
+	leader = "Omar Agha"
+
+	right = {
+		name = "Constantine Cavalry"
+		type = ALG_Levy_Cavalry_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "1st Constantine Militia"
+		type = ALG_Militia_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "2nd Constantine Militia"
+		type = ALG_Militia_Brigade_1805
+		experience = 10
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Algerian Fleet"
+	location = "Alger"
+	leader = "Raïs Hamidou"
+
+	squadron = {
+		name = "El-Portekiza Sq."
+		type = ALG_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Beber Sq. #1"
+		type = ALG_Xebec_1805
+		experience = 20
+	}
+	squadron = {
+		name = "Beber Sq. #2"
+		type = ALG_Xebec_1805
+		experience = 20
+	}
+	squadron = {
+		name = "Beber Sq. #3"
+		type = ALG_Xebec_1805
+		experience = 20
+	}
+}
+navy = {
+	name = "Algerian Transport"
+	location = "Alger"
+	squadron = {
+		name = "El-Transporte Sq."
+		type = ALG_Troop_Transport_1805
+		experience = 0
+	}
+}
+# Garrisons
+
+garrison_unit = {
+	name = "Garnison d'Alger"
+	location = "Alger"
+
+	center = {
+		name = "Alger Gar."
+		type = ALG_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Constantine"
+	location = "Constantine"
+
+	center = {
+		name = "Constantine Gar."
+		type = ALG_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+# End of File

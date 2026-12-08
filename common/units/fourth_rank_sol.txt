@@ -1,0 +1,25 @@
+fourth_rank_sol = {
+	type = light_ship
+
+	build_cost = 50
+	build_cost_manpower = 370
+	build_time = 200
+	speed = 5
+		
+	attack_bombard = 60
+	attack_combat = 60
+	
+	defense_bombard = 30
+	defense_combat = 30
+	
+	rate_of_fire_bombard = 1
+	rate_of_fire_combat = 1
+
+	initiative_bombard = 2
+	initiative_combat = 1
+
+	morale = 25
+	frontage = 0.6				#used for positioning cap in navies.
+
+	evasion = 7
+}

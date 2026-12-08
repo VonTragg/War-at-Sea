@@ -1,0 +1,94 @@
+# Kingdom of Italy 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+# Setup 
+
+# Army 
+
+# Navy
+
+# Garrisons
+
+garrison_unit = {
+	name = "Garnison de Milan"
+	location = "Milano"
+
+	reserves = {
+		name = "Brigade Carlo"
+		type = KOI_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Garnison de Mantoue"
+	location = "Mantua"
+
+	reserves = {
+		name = "Brigade Petrini"
+		type = KOI_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Réserve Artillerie de Mantoue"
+		type = KOI_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Réserves de Mantoue"
+		type = KOI_Brigade_Depot_1805
+		experience = 0
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Escadre di Mantua"
+	location = "Bologna"
+	leader = "Nicola Pasqualigo"
+
+	squadron = {
+		name = "Bank Sq."
+		type = KOI_Frigate_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Gato Sq."
+		type = KOI_Frigate_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Prince Luigi Sq."
+		type = KOI_Galley_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Castor Sq."
+		type = KOI_Galley_1805
+		experience = 20
+	}
+	squadron = {
+		name = "Castrato Sq."
+		type = KOI_Galley_1805
+		experience = 20
+	}
+}
+navy = {
+	name = "Merchants du Italy"
+	location = "Bologna"
+
+	squadron = {
+		name = "Transport Sq."
+		type = KOI_Troop_Transport_1805
+		experience = 20
+	}
+}
+
+# End of File

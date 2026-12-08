@@ -1,0 +1,13 @@
+leader={
+	id=17001
+	name="Friedrich-Wilhelm von Braunschweig"
+	type=land
+	#65
+	maneuver=6
+	offensive=1
+	defensive=2
+	#add_trait=charismatic
+	#add_trait=recruiting_officer
+	picture="Unit_BRU_Braunschweig"
+	enable=yes
+}

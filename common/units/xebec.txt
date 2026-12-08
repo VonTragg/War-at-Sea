@@ -1,0 +1,25 @@
+xebec = {
+	type = galley
+
+	build_cost = 30
+	build_cost_manpower = 150
+	build_time = 150
+	speed = 8.5
+	
+	attack_bombard = 35
+	attack_combat = 35
+	
+	defense_bombard = 35
+	defense_combat = 35
+	
+	initiative_bombard = 3
+	initiative_combat = 1
+	
+	rate_of_fire_bombard = 1
+	rate_of_fire_combat = 1
+
+	morale = 17
+	frontage = 0.5					#used for positioning cap in navies.
+
+	evasion = 10
+}

@@ -1,0 +1,266 @@
+leader=
+{
+	id=47001
+	name="Lukasz Bieganski"
+	type=land
+	#75
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47002
+	name="Jan Henryk Dombrowsky"
+	type=land
+	#56
+	maneuver=4
+	offensive=4
+	defensive=4
+	#add_trait=charismatic
+	#add_trait=good_admin_army
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47003
+	name="Stanislaw Fiszer"
+	type=land
+	#77
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=good_admin_army
+	#add_trait=master_logistician
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47004
+	name="Ignazy Geilgutt"
+	type=land
+	#84
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47005
+	name="Maurycy Hauke"
+	type=land
+	#79
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=siege_engineer
+	#add_trait=good_admin_army
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47006
+	name="Ludwik Kamienecki"
+	type=land
+	#78
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=dispersed_move
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47007
+	name="Karol Kniacziewicz"
+	type=land
+	#80
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=cavalryman
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47008
+	name="Antoni Amilkar Kosinski"
+	type=land
+	#104
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47009
+	name="Izydor Krasinski"
+	type=land
+	#101
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47010
+	name="Jan Krukowiecki"
+	type=land
+	#100
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47011
+	name="Josef Antoni Poniatowski"
+	type=land
+	#19
+	maneuver=4
+	offensive=4
+	defensive=4
+	picture="Unit_POL_Poniatowski"
+	enable=yes
+}
+leader=
+{
+	id=47012
+	name="Michal Gedeon Radziwill"
+	type=land
+	#99
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=infantryman
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47013
+	name="Jozef Rautenstrauch"
+	type=land
+	#77
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47014
+	name="Aleksander Rozniecki"
+	type=land
+	#107
+	maneuver=4
+	offensive=3
+	defensive=3
+	#add_trait=cavalryman
+	picture="Unit_CMN_CavGeneral1"
+	enable=yes
+}
+leader=
+{
+	id=47015
+	name="E. Sanguszko"
+	type=land
+	#83
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47016
+	name="Michal Sokolnicki"
+	type=land
+	#81
+	maneuver=4
+	offensive=4
+	defensive=4
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47017
+	name="Antoni Pawel Sulkowski"
+	type=land
+	#79
+	maneuver=4
+	offensive=4
+	defensive=4
+	#add_trait=cavalryman
+	picture="Unit_CMN_CavGeneral2"
+	enable=yes
+}
+leader=
+{
+	id=47018
+	name="Jan Nepomucen Uminski"
+	type=land
+	#99
+	maneuver=3
+	offensive=4
+	defensive=4
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47019
+	name="Josef Wielhorski"
+	type=land
+	#94
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=good_admin_army
+	#add_trait=recruiting_officer
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47020
+	name="Stanislas Woyczynski"
+	type=land
+	#103
+	maneuver=3
+	offensive=2
+	defensive=2
+	picture="Unit_CMN_General1"
+	enable=yes
+}
+leader=
+{
+	id=47021
+	name="Josef Zayonchek"
+	type=land
+	#78
+	maneuver=3
+	offensive=4
+	defensive=4
+	#add_trait=master_spy
+	picture="Unit_POL_Zayonchek"
+	enable=yes
+}

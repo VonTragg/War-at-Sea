@@ -1,0 +1,25 @@
+galley_ship = {
+	type = galley
+
+	build_cost = 20
+	build_cost_manpower = 350
+	build_time = 90
+	speed = 2
+	
+	attack_bombard = 15
+	attack_combat = 25
+	
+	defense_bombard = 20
+	defense_combat = 25
+	
+	rate_of_fire_bombard = 1
+	rate_of_fire_combat = 1
+
+	initiative_bombard = 0
+	initiative_combat = 1
+
+	morale = 20
+	frontage = 0.25					#used for positioning cap in navies.
+
+	evasion = 4
+}

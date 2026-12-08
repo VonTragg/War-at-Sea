@@ -1,0 +1,175 @@
+# Egypt 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+# Setup 
+
+# Army 
+
+army = {
+	name = "Beylik of Egypt"
+	location = "Cairo"
+	leader = "Mehemet Ali Pasha"
+
+	center = {
+		name = "Albanian Brigade"
+		type = EGY_Janissary_Brigade_1805
+		experience = 30
+	}
+
+	reserves = {
+		name = "Suvarileri Brigade"
+		type = EGY_Mamluks_Brigade_1805
+		experience = 10
+	}
+}
+
+army = {
+	name = "Egyptian Army"
+	location = "Cairo"
+	leader = "Ibrahim Ali Pasha"
+
+	left = {
+		name = "1. Cairo Brigade"
+		type = EGY_Militia_Brigade_1805
+		experience = 10
+	}
+
+	center = {
+		name = "2. Cairo Brigade"
+		type = EGY_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "3. Cairo Brigade"
+		type = EGY_Militia_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "4. Cairo Brigade"
+		type = EGY_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "5. Cairo Brigade"
+		type = EGY_Militia_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "1. Cairo Cavalry"
+		type = EGY_Levy_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "2. Cairo Cavalry"
+		type = EGY_Levy_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "3. Cairo Cavalry"
+		type = EGY_Levy_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Mamluk Brigade"
+		type = EGY_Mamluks_Brigade_1805
+		experience = 20
+	}
+
+	center = {
+		name = "1. Topçu Alayi"
+		type = EGY_Foot_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "1. Miktar Treni"
+		type = EGY_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Alexandria Force"
+	location = "Alexandrie"
+	leader = "Tusun Ali Pasha"
+	left = {
+		name = "1. Alexandria Brigade"
+		type = EGY_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "2. Alexandria Brigade"
+		type = EGY_Militia_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "1. Alexandria Cavalry"
+		type = EGY_Levy_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Damietta Force"
+	location = "Damietta"
+	leader = "Soliman Pasha al-Faransawi"
+
+	left = {
+		name = "1. Damietta Brigade"
+		type = EGY_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "1. Damietta Cavalry"
+		type = EGY_Levy_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "2. Damietta Brigade"
+		type = EGY_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy 
+navy = {
+	name = "Egyptian Fleet"
+	location = "Alexandrie"
+	leader = "Khosrew Pasha"
+
+	squadron = {
+		name = "El-Albaniana Sq."
+		type = EGY_Frigate_1805
+		experience = 10
+	}
+	squadron = {
+		name = "Beber Sq. #1"
+		type = EGY_Xebec_1805
+		experience = 20
+	}
+}
+navy = {
+	name = "Egyptian Transport"
+	location = "Alexandrie"
+	squadron = {
+		name = "El-Transporte Sq."
+		type = EGY_Troop_Transport_1805
+		experience = 0
+	}
+}
+# Garrisons
+
+# End of File 
+

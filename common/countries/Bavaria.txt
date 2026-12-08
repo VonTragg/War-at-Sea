@@ -1,0 +1,53 @@
+#Country Name: Bavaria - BAV
+
+color = { 83  151  213 }
+
+graphical_culture = westerngfx
+
+#From Austria
+land_dominance = 636 #Innsbruck
+land_dominance = 639 #Trient
+land_dominance = 649 #Salzburg
+
+#From German States
+land_dominance = 458 #Dortmund
+land_dominance = 460 #Kassel
+land_dominance = 464 #Nassau
+land_dominance = 485 #Aschaffenburg
+land_dominance = 486 #Frankfurt
+land_dominance = 490 #Freiburg
+land_dominance = 495 #Stuttgart
+
+#From Prussia
+land_dominance = 436 #Münster
+
+#Access to Mediterenean
+naval_dominance = 350 #Padua
+naval_dominance = 352 #Venezia
+naval_dominance = 355 #Trieste
+
+#Sardinia
+naval_dominance = 387 #Cagliari
+
+#Access to Atlantic
+naval_dominance = 439 #Groningen
+naval_dominance = 452 #Emden
+naval_dominance = 454 #Minden
+naval_dominance = 467 #Bremen
+
+#Stretch Goals
+naval_dominance = 394 #Valetta
+naval_dominance = 1083 #Corfu
+naval_dominance = 2092 #Rodos
+
+army_names = { "Bayern Armee" }
+
+fleet_names = { "Bayern Flotte" }
+
+ship_names = {
+	"Imperator" "Potosi" "Passat" "Pamir" "Pangani" "Petschili" "Peking" "Priwall" "Pola" "Padua"
+	"Preussen" "Pisagua" "Placilla" "Ponape" "Parma" "Mneme" "Eos" "Baden" "Ägir"
+	"Bayern" "Beowulf" "Brandenburg" "Bussard" "Freya" "Iltis" "Odin" "Frithjof" "Gazelle" "Gefion"
+	"Hagen" "Hansa" "Heimdall" "Tor" "Hela" "Hertha"
+}
+

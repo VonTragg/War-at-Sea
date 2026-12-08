@@ -1,0 +1,326 @@
+leader={
+	id=57001
+	name="Carl Johan Adlercreutz"
+	type=land
+	#45
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=superior_tactician
+	#add_trait=surpriser
+	picture="Unit_SWE_Adlercreutz"
+	enable=yes
+}
+leader={
+	id=57002
+	name="Georg Adlersparre"
+	type=land
+	#44
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=brave
+	picture="Unit_SWE_Adlersparre"
+	enable=yes
+}
+leader={
+	id=57003
+	name="Gustav Mauritz Armfelt"
+	type=land
+	#37
+	maneuver=3
+	offensive=2
+	defensive=4
+	picture="Unit_SWE_Armfelt"
+	enable=yes
+}
+leader={
+	id=57004
+	name="Magnus Björnstjerna"
+	type=land
+	#90
+	maneuver=2
+	offensive=2
+	defensive=2
+	picture="Unit_SWE_Bjornstjerna"
+	enable=yes
+}
+leader={
+	id=57005
+	name="Charles John Bernadotte"
+	type=land
+	#10
+	maneuver=5
+	offensive=3
+	defensive=2
+	#add_trait=charismatic
+	picture="Unit_SWE_Bernadotte"
+	enable=no
+}
+leader={
+	id=57006
+	name="Hans Henric von Essen"
+	type=land
+	#9
+	maneuver=1
+	offensive=1
+	defensive=1
+	picture="Unit_SWE_von_Essen"
+	enable=yes
+}
+leader={
+	id=57008
+	name="Carl Olof Cronstedt"
+	type=land
+	#60
+	maneuver=3
+	offensive=2
+	defensive=2
+	#add_trait=dispirited_leader
+	#add_trait=over_cautious
+	picture="Unit_SWE_Cronstedt"
+	enable=yes
+}
+leader={
+	id=57009
+	name="Johan Adam Cronstedt"
+	type=land
+	#47
+	maneuver=4
+	offensive=1
+	defensive=1
+	picture="Unit_SWE_JACronstedt"
+	enable=yes
+}
+leader={
+	id=57010
+	name="Georg Carl von Döbeln"
+	type=land
+	#91
+	maneuver=5
+	offensive=3
+	defensive=4
+	#add_trait=fast_marcher
+	#add_trait=charismatic
+	#add_trait=superior_tactician
+	picture="Unit_SWE_Dobeln"
+	enable=yes
+}
+leader={
+	id=57011
+	name="Carl Carlsson Mörner"
+	type=land
+	#12
+	maneuver=1
+	offensive=1
+	defensive=1
+	picture="Unit_SWE_Morner"
+	enable=yes
+}
+leader={
+	id=57012
+	name="Gustav IV Adolph"
+	type=land
+	#1
+	maneuver=2
+	offensive=2
+	defensive=2
+	picture="Unit_SWE_Gustav"
+	enable=yes
+}
+leader={
+	id=57013
+	name="Karl Nathanael af Klercker"
+	type=land
+	#40
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=good_admin_army
+	picture="Unit_SWE_Klercker"
+	enable=yes
+}
+leader={
+	id=57014
+	name="Wilhelm Mauritz Klingspor"
+	type=land
+	#25
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_SWE_Klingspor"
+	enable=yes
+}
+leader={
+	id=57015
+	name="Wilhelm Malte I"
+	type=land
+	#78
+	maneuver=2
+	offensive=1
+	defensive=1
+	#add_trait=defensive_commander
+	picture="Unit_SWE_Malte_I"
+	enable=yes
+}
+leader={
+	id=57016
+	name="Johan August Sandels"
+	type=land
+	#45
+	maneuver=4
+	offensive=3
+	defensive=5
+	#add_trait=entrencher
+	#add_trait=defensive_commander
+	picture="Unit_SWE_Sandels"
+	enable=yes
+}
+leader={
+	id=57017
+	name="Anders Fredrik Skjöldebrand"
+	type=land
+	#22
+	maneuver=4
+	offensive=4
+	defensive=3
+	#add_trait=surpriser
+	picture="Unit_SWE_Skjoldebrand"
+	enable=yes
+}
+leader={
+	id=57018
+	name="Kurt von Stedingk"
+	type=land
+	#38
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_SWE_Stedingk"
+	enable=yes
+}
+leader={
+	id=57019
+	name="Johan Christopher Toll"
+	type=land
+	#14
+	maneuver=3
+	offensive=3
+	defensive=3
+	#add_trait=good_admin_army
+	picture="Unit_SWE_Toll"
+	enable=yes
+}
+leader={
+	id=57020
+	name="Gustav Wachtmeister"
+	type=land
+	#77
+	maneuver=3
+	offensive=1
+	defensive=2
+	#add_trait=defensive_commander
+	picture="Unit_SWE_Wachtmeister"
+	enable=yes
+}
+leader={
+	id=57021
+	name="Olof Rudolf Cederström"
+	type=sea
+	#6
+	maneuver=4
+	offensive=4
+	defensive=2
+	picture="Unit_SWE_Cederstrom"
+	enable=yes
+} 
+leader={
+	id=57022
+	name="Klas Hjelmstjerna"
+	type=sea
+	#6
+	maneuver=5
+	offensive=2
+	defensive=2
+	#add_trait=naval_galley_i
+	picture="Unit_CMN_General4"
+	enable=yes
+}
+leader={
+	id=57023
+	name="Johan af Puke"
+	type=sea
+	#5
+	maneuver=4
+	offensive=3
+	defensive=3
+	picture="Unit_SWE_Puke"
+	enable=yes
+}
+leader={
+	id=57024
+	name="Hertig Karl XIII"
+	type=sea
+	#5
+	maneuver=4
+	offensive=3
+	defensive=3
+	picture="Unit_SWE_KarlXIII"
+	enable=yes
+}
+leader={
+	id=57025
+	name="Eberhard von Vegesack"
+	type=land
+	#6
+	maneuver=3
+	offensive=3
+	defensive=3
+	picture="Unit_SWE_Vegesack"
+	enable=yes
+} 
+leader={
+	id=57026
+	name="Fredrik Henrik af Chapman"
+	type=sea
+	#6
+	maneuver=6
+	offensive=2
+	defensive=1
+	#add_trait=naval_galley_i
+	picture="Unit_SWE_Chapman"
+	enable=yes
+}
+leader={
+	id=57027
+	name="Baltzar von Platen"
+	type=sea
+	#5
+	maneuver=4
+	offensive=4
+	defensive=3
+	picture="Unit_SWE_Platen"
+	enable=yes
+}
+leader={
+	id=57028
+	name="Axel von Fersen"
+	type=land
+	#5
+	maneuver=3
+	offensive=2
+	defensive=1
+	picture="Unit_SWE_Fersen"
+	enable=yes
+}
+leader={
+	id=57029
+	name="ohan Henrik Nauckhoff"
+	type=sea
+	#5
+	maneuver=4
+	offensive=4
+	defensive=3
+	picture="Unit_SWE_Nauckhoff"
+	enable=yes
+}

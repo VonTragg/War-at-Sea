@@ -1,0 +1,1139 @@
+# Spain 1805
+
+# Previous Treaties (access rights - in addition to allies and vassals)
+
+# Setup 
+
+# Army 
+
+army = {
+	name = "Guardia Real"
+	location = "Madrid"
+	leader = "Duque de Infantado"
+
+	left = {
+		name = "Guardia Infanteria"
+		type = SPA_Guard_Brigade_1805
+		experience = 10
+	}
+
+	left = {
+		name = "Guardia Caballeria"
+		type = SPA_Guard_Cavalry_Brigade_1805
+		experience = 10
+	}
+
+	flank_leader = {
+		leader="Conde de Cartaojal"
+		flank = center
+	}
+
+	center = {
+		name = "Brigada Castilla la Nueva"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigada Mil. 4a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Cuerpo Occidental"
+	location = "León"
+	leader = "Don Joaquin Blake y Joyes"
+
+	left = {
+		name = "Brigada Corona"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Brigada Zamora"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigada León"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigada Extremadura"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Brigada Rey"
+		type = SPA_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "1a Batería a Caballo"
+		type = SPA_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "1a Batería"
+		type = SPA_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Provisiones León"
+		type = SPA_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Cuerpo Norte"
+	location = "Burgos"
+	leader = "Jose Palafox y Melci"
+
+	flank_leader = {
+		leader = "Marques de Camposagrado"
+		flank = left
+	}
+	
+	left = {
+		name = "Brigada Cantabria"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Brigada Asturias"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Brigada Aragón"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+	
+	flank_leader = {
+		leader = "Don Gabriel de Mendizabal Iraeta"
+		flank = center
+	}
+	
+	center = {
+		name = "Brigada Navarra"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigada Burgos"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigada Zaragoza"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Brigada Castilla la Vieja"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Brigada Principe"
+		type = SPA_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "2a Batería a Caballo"
+		type = SPA_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2a Batería"
+		type = SPA_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Provisiones Castilla"
+		type = SPA_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Cuerpo Sur"
+	location = "Granada"
+	leader = "Teodoro Reding von Biberegg"
+
+	left = {
+		name = "Brigada Reding"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Brigada Sevilla"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigada Córdoba"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigada Granada"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigada Jaén"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigada Málaga"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Brigada Borbón"
+		type = SPA_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "3a Batería"
+		type = SPA_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Provisiones Andalucia"
+		type = SPA_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Cuerpo Oriental"
+	location = "Valencia"
+	leader = "Benito San Juan"
+
+	left = {
+		name = "Brigada Valencia"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Brigada Murcia"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	flank_leader = {
+		leader = "Don Mariano Alvarez de Castro"
+		flank = center
+	}
+	
+	center = {
+		name = "Brigada Mallorca"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigada Calatrava"
+		type = SPA_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "4a Batería"
+		type = SPA_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Provisiones Valencia"
+		type = SPA_Supply_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigada Mil. 9a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigada Sagunto"
+		type = SPA_Dragoon_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Cuerpo Centro"
+	location = "Toledo"
+	leader = "Don Francisco Castanos y Aragorri"
+
+	left = {
+		name = "1a Brigada Madrid"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "2a Brigada Madrid"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+
+	left = {
+		name = "Brigada Toledo"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigada Guadalajara"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigada Santiago"
+		type = SPA_Cavalry_Brigade_1805
+		experience = 0
+	}
+
+	center = {
+		name = "Brigada Lusitania"
+		type = SPA_Hussars_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "Brigada Villaviciosa"
+		type = SPA_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "3a Batería a Caballo"
+		type = SPA_Horse_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	right = {
+		name = "5a Batería"
+		type = SPA_Artillery_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Provisiones Toledo"
+		type = SPA_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Cuerpo África"
+	location = "Ceuta"
+	leader = "Francisco Ballesteros"
+
+	reserves = {
+		name = "Fixo de Zeuta"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigada Mil. 8a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Provisiones Ceuta"
+		type = SPA_Supply_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Guarnición Badajoz"
+	location = "Badajoz"
+	leader = "Francisco Solano y Ruiz"
+
+	reserves = {
+		name = "Brigada Mil. 1a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigada Almansa"
+		type = SPA_Dragoon_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Guarnición Oviedo"
+	location = "Oviedo"
+
+	reserves = {
+		name = "Brigada Galicia"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigada Mil. 3a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Guarnición Sevilla"
+	location = "Sevilla"
+
+	reserves = {
+		name = "Brigada Andalucia"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigada Mil. 5a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigada Alcántara"
+		type = SPA_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Guarnición Cádiz"
+	location = "Cádiz"
+
+	reserves = {
+		name = "Brigada Marina"
+		type = SPA_Marine_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigada Mil. 6a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Guarnición Córdoba"
+	location = "Córdoba"
+
+	reserves = {
+		name = "Brigada Mil. 6a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigada España"
+		type = SPA_Cavalry_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Guarnición Tarragona"
+	location = "Tarragona"
+
+	reserves = {
+		name = "Brigada Wimpfen"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigada Mil. 10a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Guarnición Palma"
+	location = "Palma"
+
+	reserves = {
+		name = "Brigada Traxler"
+		type = SPA_Infantry_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigada Mil. 11a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Guarnición Palma"
+	location = "Barcelona"
+
+	reserves = {
+		name = "Brigada Dragones"
+		type = SPA_Dragoon_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "Brigada Mil. 12a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Guarnición La Coruña"
+	location = "La Coruña"
+	leader = "Don Enrique O'Donnell"
+
+	reserves = {
+		name = "Brigada Mil. 13a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Guarnición Santander"
+	location = "Santander"
+
+	reserves = {
+		name = "Brigada Mil. 14a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Guarnición Salamanca"
+	location = "Salamanca"
+
+	reserves = {
+		name = "Brigada Mil. 15a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Guarnición San Sebastián"
+	location = "San Sebastián"
+
+	reserves = {
+		name = "Brigada Mil. 16a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+army = {
+	name = "Guarnición Zaragoza"
+	location = "Zaragoza"
+
+	reserves = {
+		name = "Brigada Mil. 17a"
+		type = SPA_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+# Navy
+
+navy = {
+	name = "Escuadra de Cádiz"
+	location = "Cádiz"
+	leader = "Don Federico Gravina"
+
+	squadron = {
+		name = "S. Trinidad Sq."
+		type = SPA_First_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Principe de Asturias Sq."
+		type = SPA_First_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "San Rafael Sq."
+		type = SPA_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "San Juan Bautista Sq."
+		type = SPA_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "San Gabriel Sq."
+		type = SPA_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "San Ramon Sq."
+		type = SPA_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "San Justo Sq."
+		type = SPA_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "San Fermin Sq."
+		type = SPA_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "N. Señora de la O Sq."
+		type = SPA_Frigate_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "Gloria Sq."
+		type = SPA_Frigate_1805
+		experience = 10
+	}
+}
+
+navy = {
+	name = "Escuadra de El Ferrol"
+	location = "La Coruña"
+	leader = "Francisco de Eliza"
+
+	squadron = {
+		name = "San Agustin Sq."
+		type = SPA_Third_Rank_SOL_1805
+		experience = 20
+	}
+
+	squadron = {
+		name = "San Diego de Alcala Sq."
+		type = SPA_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "San Juan Nepomuceno Sq."
+		type = SPA_Third_Rank_SOL_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "San Lorenzo Sq."
+		type = SPA_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Santa Cristina Sq."
+		type = SPA_Frigate_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "Santa Brígida Sq."
+		type = SPA_Frigate_1805
+		experience = 10
+	}
+}
+
+navy = {
+	name = "Esquadra de Cartagena"
+	location = "Cartagena"
+	leader = "Don Jose de Cordova"
+
+	squadron = {
+		name = "San Carlos Sq."
+		type = SPA_Second_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "San Ildefonso Sq."
+		type = SPA_Third_Rank_SOL_1805
+		experience = 10
+	}
+
+	squadron = {
+		name = "N.Señora de las Mercedes Sq."
+		type = SPA_Frigate_1805
+		experience = 20
+	}
+	squadron = {
+		name = "N. Señora del Pilar Sq."
+		type = SPA_Frigate_1805
+		experience = 10
+	}
+
+}
+
+navy = {
+	name = "Transporte Escuadrón"
+	location = "Cartagena"
+	
+	squadron = {
+		name = "1st Transport Sq."
+		type = SPA_Troop_Transport_1805
+		experience = 0
+	}
+	
+	squadron = {
+		name = "2nd Transport Sq."
+		type = SPA_Troop_Transport_1805
+		experience = 0
+	}
+
+	squadron = {
+		name = "3rd Transport Sq."
+		type = SPA_Troop_Transport_1805
+		experience = 0
+	}
+}
+
+# Garrisons
+
+garrison_unit = {
+	name = "Guarnición de El Ferrol"
+	location = "La Coruña"
+
+	reserves = {
+		name = "El Ferrol Gar."
+		type = SPA_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bia de El Ferrol"
+		type = SPA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de San Sebastián"
+	location = "San Sebastián"
+
+	reserves = {
+		name = "San Sebastián Gar."
+		type = SPA_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bia de San Sebastián"
+		type = SPA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Cádiz"
+	location = "Cádiz"
+
+	reserves = {
+		name = "Cádiz Gar."
+		type = SPA_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bia de Cádiz"
+		type = SPA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Cartagena"
+	location = "Cartagena"
+
+	reserves = {
+		name = "Cartagena Gar."
+		type = SPA_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bia de Cartagena"
+		type = SPA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Barcelona"
+	location = "Barcelona"
+
+	reserves = {
+		name = "Barcelona Gar."
+		type = SPA_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bia de Barcelona"
+		type = SPA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Ciudad Rodrigo"
+	location = "Ciudad Rodrigo"
+
+	reserves = {
+		name = "1o Ciudad Rodrigo Gar."
+		type = SPA_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2o Ciudad Rodrigo Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Burgos"
+	location = "Burgos"
+
+	reserves = {
+		name = "1o Burgos Gar."
+		type = SPA_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2o Burgos  Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Sevilla"
+	location = "Sevilla"
+
+	reserves = {
+		name = "1o Sevilla Gar."
+		type = SPA_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2o Sevilla Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Badajoz"
+	location = "Badajoz"
+
+	reserves = {
+		name = "1o Badajoz Gar."
+		type = SPA_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2o Badajoz Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Girona"
+	location = "Gerona"
+
+	reserves = {
+		name = "Girona Gar."
+		type = SPA_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Bilbao"
+	location = "Bilbao"
+
+	reserves = {
+		name = "Bilbao Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de León"
+	location = "León"
+
+	reserves = {
+		name = "León Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Salamanca"
+	location = "Salamanca"
+
+	reserves = {
+		name = "Salamanca Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Córdoba"
+	location = "Córdoba"
+
+	reserves = {
+		name = "Córdoba Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Granada"
+	location = "Granada"
+
+	reserves = {
+		name = "Granada Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+	reserves = {
+		name = "Brigada Mil. 7a"
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Toledo"
+	location = "Toledo"
+
+	reserves = {
+		name = "Toledo Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Ciudad Real"
+	location = "Ciudad Real"
+
+	reserves = {
+		name = "Ciudad Real Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Mérida"
+	location = "Mérida"
+
+	reserves = {
+		name = "Mérida Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Valencia"
+	location = "Valencia"
+	leader="Conde de Cervellon"
+
+	reserves = {
+		name = "Valencia Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Madrid"
+	location = "Madrid"
+
+	reserves = {
+		name = "Madrid Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Guadalajara"
+	location = "Guadalajara"
+
+	reserves = {
+		name = "Guadalajara Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Zaragoza"
+	location = "Zaragoza"
+
+	reserves = {
+		name = "Zaragoza Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Lérida"
+	location = "Lérida"
+
+	reserves = {
+		name = "Lérida Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Tarragona"
+	location = "Tarragona"
+
+	reserves = {
+		name = "Tarragona Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Port Mahon"
+	location = "Port Mahon"
+
+	reserves = {
+		name = "Port Mahon Gar."
+		type = SPA_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bia de Port Mahon"
+		type = SPA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Mallorca"
+	location = "Palma"
+
+	reserves = {
+		name = "Mallorcal Gar."
+		type = SPA_Fortress_Militia_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Ceuta"
+	location = "Ceuta"
+
+	reserves = {
+		name = "Ceuta Gar."
+		type = SPA_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bia de Ceuta"
+		type = SPA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+garrison_unit = {
+	name = "Guarnición de Melilla"
+	location = "Melilla"
+
+	reserves = {
+		name = "Melilla Gar."
+		type = SPA_Fortress_Line_Brigade_1805
+		experience = 0
+	}
+
+	reserves = {
+		name = "2e Bia de Ceuta"
+		type = SPA_Fortress_Coastal_Brigade_1805
+		experience = 0
+	}
+}
+
+# End of File
